@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 22,
+    "graded_gp": 23,
     "graded_stints": 3,
     "confidence": "medium",
     "base_score": 0.67,
@@ -22,10 +22,10 @@
       "swing": 0.07
     },
     "trajectory": {
-      "recent": 1.12,
-      "earlier": 0.41,
-      "delta": 0.71,
-      "direction": "rising"
+      "recent": 0.58,
+      "earlier": 1.1,
+      "delta": -0.52,
+      "direction": "fading"
     }
   },
   "fit": {
@@ -33,7 +33,7 @@
     "gap": -0.32,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (medium confidence): 0.36 P/GP in D (24th pct over 22 GP). Adjustments: +0.01 with-vs-without (-0.60 goal diff/game dressed vs -0.67 without). Trajectory: rising (0.41 \u2192 1.12). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.35 P/GP in D (24th pct over 23 GP). Adjustments: +0.01 with-vs-without (-0.60 goal diff/game dressed vs -0.67 without). Trajectory: fading (1.10 \u2192 0.58). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club",
@@ -63,10 +63,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
-      "assists": 1,
-      "points": 4,
-      "points_per_game": 0.8
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
@@ -83,16 +83,15 @@
       "points_per_game": 0.4
     },
     "All": {
-      "gp": 22,
+      "gp": 23,
       "goals": 5,
       "assists": 3,
       "points": 8,
-      "points_per_game": 0.36
+      "points_per_game": 0.35
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       1,
       0,
@@ -101,32 +100,33 @@
       0,
       0,
       2,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,9.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.75,
-      "label": "+0.75/gm"
+      "direction": "steady",
+      "value": -0.15,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 22,
+      "gp": 23,
       "goals": 5,
       "assists": 3,
       "points": 8,
-      "points_per_game": 0.36,
-      "division_avg_ppg": 0.63,
-      "pct": 24.0
+      "points_per_game": 0.35,
+      "division_avg_ppg": 0.62,
+      "pct": 24.2
     }
   ],
   "seasons": [
     {
       "season_label": "ID Fall 2026",
       "first_date": "2026-07-26",
-      "gp": 17,
+      "gp": 18,
       "points": 5,
       "goals": 3,
       "assists": 2,
@@ -134,7 +134,7 @@
         "Fire Truck Club (Adult D)",
         "Shift Faced Pigeons (Adult D)"
       ],
-      "points_per_game": 0.29
+      "points_per_game": 0.28
     },
     {
       "season_label": "WFall 2026",
@@ -169,17 +169,17 @@
       "pims": 12,
       "points_per_game": 0.6,
       "rank": {
-        "pct": 33.5,
-        "rank": 57,
-        "of": 89,
-        "division_avg_ppg": 0.82,
+        "pct": 36.7,
+        "rank": 56,
+        "of": 91,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-16",
       "last_date": "2026-11-19",
       "graded": true,
-      "rung": 1.0,
-      "weight": 4.99
+      "rung": 1.05,
+      "weight": 4.95
     },
     {
       "team": "Fire Truck Club",
@@ -210,7 +210,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 0.41,
-      "weight": 14.0
+      "weight": 13.91
     },
     {
       "team": "Shift Faced Pigeons",
@@ -224,24 +224,24 @@
         "label": "D"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 1,
       "assists": 1,
       "points": 2,
       "pims": 0,
-      "points_per_game": 0.67,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 71.9,
-        "rank": 28,
+        "pct": 56.8,
+        "rank": 42,
         "of": 97,
         "division_avg_ppg": 0.57,
         "peers": "all skaters"
       },
       "first_date": "2026-07-26",
-      "last_date": "2026-11-01",
+      "last_date": "2026-11-29",
       "graded": true,
-      "rung": 1.33,
-      "weight": 2.94
+      "rung": 1.1,
+      "weight": 4.0
     }
   ],
   "log": [
@@ -574,6 +574,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": 9620,
+      "team": "Shift Faced Pigeons",
+      "opponent": "Shark Attack",
+      "season_label": "ID Fall 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -587,16 +602,16 @@
   ],
   "tenure": {
     "first_date": "2026-07-26",
-    "last_date": "2026-11-22",
-    "days": 119,
+    "last_date": "2026-11-29",
+    "days": 126,
     "seasons": 2
   },
   "league_mix": {
-    "games": 22,
-    "our_league_pct": 23,
+    "games": 23,
+    "our_league_pct": 22,
     "d_pct": 100,
     "by_league": {
-      "ID Adult": 17,
+      "ID Adult": 18,
       "BH Adult": 5
     }
   },

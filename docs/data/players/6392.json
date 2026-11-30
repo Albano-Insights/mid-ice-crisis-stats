@@ -3,14 +3,14 @@
   "name": "Justin Rodriguez",
   "is_ours": false,
   "caliber": {
-    "score": 0.94,
+    "score": 1.01,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 26,
+    "graded_gp": 27,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 0.86,
+    "base_score": 0.93,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": -0.068,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.87,
-      "earlier": 0.59,
-      "delta": 0.28,
-      "direction": "rising"
+      "earlier": 1.06,
+      "delta": -0.19,
+      "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.19,
+    "gap": 0.26,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (medium confidence): 0.50 P/GP in D (41st pct over 26 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.07 with-vs-without (-2.04 goal diff/game dressed vs -1.50 without). Trajectory: rising (0.59 \u2192 0.87). Right where the numbers say they belong.",
+  "verdict": "Solid D (medium confidence): 0.56 P/GP in D (46th pct over 27 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.07 with-vs-without (-2.04 goal diff/game dressed vs -1.50 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Rink Ratz D2",
@@ -52,36 +52,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
-      "assists": 0,
-      "points": 2,
-      "points_per_game": 0.4
+      "goals": 3,
+      "assists": 1,
+      "points": 4,
+      "points_per_game": 0.8
     },
     "L10": {
       "gp": 10,
       "goals": 5,
-      "assists": 3,
-      "points": 8,
-      "points_per_game": 0.8
+      "assists": 4,
+      "points": 9,
+      "points_per_game": 0.9
     },
     "L20": {
       "gp": 20,
-      "goals": 7,
-      "assists": 5,
-      "points": 12,
-      "points_per_game": 0.6
+      "goals": 8,
+      "assists": 6,
+      "points": 14,
+      "points_per_game": 0.7
     },
     "All": {
-      "gp": 26,
-      "goals": 8,
-      "assists": 5,
-      "points": 13,
-      "points_per_game": 0.5
+      "gp": 27,
+      "goals": 9,
+      "assists": 6,
+      "points": 15,
+      "points_per_game": 0.56
     }
   },
   "trend": {
     "sparkline": [
-      1,
       3,
       0,
       0,
@@ -90,25 +89,26 @@
       1,
       0,
       1,
-      0
+      0,
+      2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,2.0 L 13.3,16.0 L 20.0,16.0 L 26.7,6.7 L 33.3,16.0 L 40.0,11.3 L 46.7,16.0 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,6.7 L 26.7,16.0 L 33.3,11.3 L 40.0,16.0 L 46.7,11.3 L 53.3,16.0 L 60.0,6.7\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -0.85,
-      "label": "-0.85/gm"
+      "direction": "steady",
+      "value": -0.15,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 26,
-      "goals": 8,
-      "assists": 5,
-      "points": 13,
-      "points_per_game": 0.5,
+      "gp": 27,
+      "goals": 9,
+      "assists": 6,
+      "points": 15,
+      "points_per_game": 0.56,
       "division_avg_ppg": 0.69,
-      "pct": 41.1
+      "pct": 45.7
     }
   ],
   "seasons": [
@@ -139,14 +139,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-18",
-      "gp": 3,
-      "points": 1,
-      "goals": 1,
-      "assists": 0,
+      "gp": 4,
+      "points": 3,
+      "goals": 2,
+      "assists": 1,
       "teams": [
         "Rink Ratz D2 (Adult D2)"
       ],
-      "points_per_game": 0.33
+      "points_per_game": 0.75
     }
   ],
   "stints": [
@@ -162,24 +162,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 3,
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
+      "gp": 4,
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
       "pims": 0,
-      "points_per_game": 0.33,
+      "points_per_game": 0.75,
       "rank": {
-        "pct": 39.2,
-        "rank": 46,
-        "of": 75,
-        "division_avg_ppg": 0.65,
+        "pct": 70.7,
+        "rank": 23,
+        "of": 76,
+        "division_avg_ppg": 0.63,
         "peers": "all skaters"
       },
       "first_date": "2026-10-18",
-      "last_date": "2026-11-04",
+      "last_date": "2026-11-29",
       "graded": true,
-      "rung": 0.59,
-      "weight": 3.0
+      "rung": 1.06,
+      "weight": 4.0
     },
     {
       "team": "Frozen Ratz",
@@ -210,7 +210,7 @@
       "last_date": "2026-05-17",
       "graded": true,
       "rung": 1.46,
-      "weight": 8.5
+      "weight": 8.3
     },
     {
       "team": "Frozen Ratz",
@@ -241,7 +241,7 @@
       "last_date": "2026-01-21",
       "graded": true,
       "rung": 0.42,
-      "weight": 9.9
+      "weight": 9.67
     }
   ],
   "log": [
@@ -634,6 +634,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": 9072,
+      "team": "Rink Ratz D2",
+      "opponent": "The Regulars",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 1,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": null,
@@ -647,16 +662,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-02",
-    "last_date": "2026-11-04",
-    "days": 398,
+    "last_date": "2026-11-29",
+    "days": 423,
     "seasons": 3
   },
   "league_mix": {
-    "games": 26,
+    "games": 27,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 26
+      "BH Adult": 27
     }
   },
   "vs_us": {

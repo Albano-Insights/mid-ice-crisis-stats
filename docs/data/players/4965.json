@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 78,
+    "graded_gp": 79,
     "graded_stints": 7,
     "confidence": "high",
     "base_score": 1.46,
@@ -22,9 +22,9 @@
       "swing": -0.06
     },
     "trajectory": {
-      "recent": 1.43,
-      "earlier": 1.5,
-      "delta": -0.07,
+      "recent": 1.45,
+      "earlier": 1.47,
+      "delta": -0.02,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.05,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.14 P/GP in C3 (18th pct over 14 GP); 1.20 P/GP in D (84th pct over 59 GP); 0.71 P/GP in C4 (56th pct over 7 GP). Adjustments: -0.01 with-vs-without (-1.81 goal diff/game dressed vs -1.75 without). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.14 P/GP in C3 (18th pct over 14 GP); 1.18 P/GP in D (84th pct over 60 GP); 0.71 P/GP in C4 (56th pct over 7 GP). Adjustments: -0.01 with-vs-without (-1.81 goal diff/game dressed vs -1.75 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Ice Dogs",
@@ -70,10 +70,10 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 13,
-      "assists": 8,
-      "points": 21,
-      "points_per_game": 2.1
+      "goals": 10,
+      "assists": 5,
+      "points": 15,
+      "points_per_game": 1.5
     },
     "L20": {
       "gp": 20,
@@ -83,16 +83,15 @@
       "points_per_game": 1.6
     },
     "All": {
-      "gp": 80,
+      "gp": 81,
       "goals": 58,
       "assists": 20,
       "points": 78,
-      "points_per_game": 0.97
+      "points_per_game": 0.96
     }
   },
   "trend": {
     "sparkline": [
-      6,
       1,
       6,
       1,
@@ -101,13 +100,14 @@
       0,
       2,
       4,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,13.7 L 13.3,2.0 L 20.0,13.7 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,11.3 L 53.3,6.7 L 60.0,13.7\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,13.7 L 6.7,2.0 L 13.3,13.7 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,11.3 L 46.7,6.7 L 53.3,13.7 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -1.55,
-      "label": "-1.55/gm"
+      "direction": "steady",
+      "value": -0.2,
+      "label": "steady"
     }
   },
   "levels": [
@@ -123,11 +123,11 @@
     },
     {
       "tier": "D",
-      "gp": 59,
+      "gp": 60,
       "goals": 53,
       "assists": 18,
       "points": 71,
-      "points_per_game": 1.2,
+      "points_per_game": 1.18,
       "division_avg_ppg": 0.61,
       "pct": 83.7
     },
@@ -196,7 +196,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-24",
-      "gp": 14,
+      "gp": 15,
       "points": 26,
       "goals": 17,
       "assists": 9,
@@ -204,7 +204,7 @@
         "Ice Dogs (Adult C4)",
         "AlliBladers (Adult D2)"
       ],
-      "points_per_game": 1.86
+      "points_per_game": 1.73
     }
   ],
   "stints": [
@@ -237,7 +237,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 1.59,
-      "weight": 7.0
+      "weight": 6.95
     },
     {
       "team": "AlliBladers",
@@ -251,24 +251,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 13,
       "assists": 8,
       "points": 21,
       "pims": 0,
-      "points_per_game": 3.0,
+      "points_per_game": 2.62,
       "rank": {
-        "pct": 97.3,
-        "rank": 3,
-        "of": 75,
-        "division_avg_ppg": 0.65,
+        "pct": 96.0,
+        "rank": 4,
+        "of": 76,
+        "division_avg_ppg": 0.63,
         "peers": "all skaters"
       },
       "first_date": "2026-09-24",
-      "last_date": "2026-11-22",
+      "last_date": "2026-11-29",
       "graded": true,
-      "rung": 1.46,
-      "weight": 7.0
+      "rung": 1.44,
+      "weight": 8.0
     },
     {
       "team": "AlliBladers",
@@ -299,7 +299,7 @@
       "last_date": "2026-09-03",
       "graded": true,
       "rung": 1.55,
-      "weight": 8.34
+      "weight": 8.29
     },
     {
       "team": "AlliBladers",
@@ -330,7 +330,7 @@
       "last_date": "2026-05-30",
       "graded": true,
       "rung": 1.53,
-      "weight": 11.85
+      "weight": 11.77
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -384,7 +384,7 @@
       "last_date": "2026-02-03",
       "graded": true,
       "rung": 1.38,
-      "weight": 10.61
+      "weight": 10.54
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -415,7 +415,7 @@
       "last_date": "2026-02-04",
       "graded": true,
       "rung": 1.27,
-      "weight": 9.1
+      "weight": 9.04
     },
     {
       "team": "AlliBladers",
@@ -446,7 +446,7 @@
       "last_date": "2025-09-11",
       "graded": true,
       "rung": 1.48,
-      "weight": 9.91
+      "weight": 9.84
     }
   ],
   "log": [
@@ -1649,6 +1649,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": 9073,
+      "team": "AlliBladers",
+      "opponent": "Florida Freeze",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1662,16 +1677,16 @@
   ],
   "tenure": {
     "first_date": "2025-06-13",
-    "last_date": "2026-11-22",
-    "days": 527,
+    "last_date": "2026-11-29",
+    "days": 534,
     "seasons": 5
   },
   "league_mix": {
-    "games": 80,
+    "games": 81,
     "our_league_pct": 100,
     "d_pct": 74,
     "by_league": {
-      "BH Adult": 80
+      "BH Adult": 81
     }
   },
   "vs_us": {

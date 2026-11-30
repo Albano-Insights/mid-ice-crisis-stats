@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 47,
+    "graded_gp": 48,
     "graded_stints": 4,
     "confidence": "high",
     "base_score": 0.45,
@@ -23,8 +23,8 @@
     },
     "trajectory": {
       "recent": 0.45,
-      "earlier": 0.39,
-      "delta": 0.06,
+      "earlier": 0.38,
+      "delta": 0.07,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": 0.0,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (high confidence): 0.19 P/GP in D (15th pct over 47 GP). Adjustments: +0.30 for 3 seasons kept at their top level. Right where the numbers say they belong.",
+  "verdict": "Entry-level D (high confidence): 0.19 P/GP in D (16th pct over 48 GP). Adjustments: +0.30 for 3 seasons kept at their top level. Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Florida Freeze",
@@ -72,7 +72,7 @@
       "points_per_game": 0.25
     },
     "All": {
-      "gp": 47,
+      "gp": 48,
       "goals": 1,
       "assists": 8,
       "points": 9,
@@ -81,10 +81,10 @@
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -92,7 +92,7 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": -0.4,
@@ -102,13 +102,13 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 47,
+      "gp": 48,
       "goals": 1,
       "assists": 8,
       "points": 9,
       "points_per_game": 0.19,
-      "division_avg_ppg": 0.65,
-      "pct": 15.4
+      "division_avg_ppg": 0.64,
+      "pct": 15.6
     }
   ],
   "seasons": [
@@ -151,14 +151,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 8,
+      "gp": 9,
       "points": 1,
       "goals": 0,
       "assists": 1,
       "teams": [
         "Florida Freeze (Adult D2)"
       ],
-      "points_per_game": 0.12
+      "points_per_game": 0.11
     }
   ],
   "stints": [
@@ -174,24 +174,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 0,
       "assists": 1,
       "points": 1,
       "pims": 0,
-      "points_per_game": 0.12,
+      "points_per_game": 0.11,
       "rank": {
-        "pct": 25.7,
-        "rank": 56,
-        "of": 75,
-        "division_avg_ppg": 0.65,
+        "pct": 25.3,
+        "rank": 57,
+        "of": 76,
+        "division_avg_ppg": 0.63,
         "peers": "all skaters"
       },
       "first_date": "2026-09-17",
-      "last_date": "2026-11-15",
+      "last_date": "2026-11-29",
       "graded": true,
-      "rung": 0.39,
-      "weight": 8.0
+      "rung": 0.38,
+      "weight": 9.0
     },
     {
       "team": "Frozen Ratz",
@@ -222,7 +222,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 0.92,
-      "weight": 10.2
+      "weight": 10.06
     },
     {
       "team": "Florida Freeze",
@@ -253,7 +253,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 0.28,
-      "weight": 11.08
+      "weight": 10.94
     },
     {
       "team": "Florida Freeze",
@@ -284,7 +284,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 0.25,
-      "weight": 11.39
+      "weight": 11.24
     }
   ],
   "log": [
@@ -992,6 +992,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": 9073,
+      "team": "Florida Freeze",
+      "opponent": "AlliBladers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1005,16 +1020,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-11-15",
-    "days": 406,
+    "last_date": "2026-11-29",
+    "days": 420,
     "seasons": 4
   },
   "league_mix": {
-    "games": 47,
+    "games": 48,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 47
+      "BH Adult": 48
     }
   },
   "vs_us": {

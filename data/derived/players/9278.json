@@ -3,21 +3,21 @@
   "name": "Moe Zuroff",
   "is_ours": false,
   "caliber": {
-    "score": 1.5,
-    "tier": "D",
-    "descriptor": "Top-end",
-    "label": "Top-end D",
-    "graded_gp": 7,
+    "score": 1.58,
+    "tier": "C3",
+    "descriptor": "Entry-level",
+    "label": "Entry-level C3",
+    "graded_gp": 8,
     "graded_stints": 1,
     "confidence": "low",
-    "base_score": 1.5,
+    "base_score": 1.58,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
     "wowy": {
-      "with_diff": 2.14,
+      "with_diff": 1.62,
       "without_diff": null,
-      "with_gp": 7,
+      "with_gp": 8,
       "without_gp": 0,
       "swing": null
     },
@@ -25,10 +25,10 @@
   },
   "fit": {
     "direction": "level",
-    "gap": 0.25,
+    "gap": 0.33,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (low confidence): 0.86 P/GP in D (67th pct over 7 GP). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (low confidence): 1.00 P/GP in D (72nd pct over 8 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -48,30 +48,30 @@
     "L5": {
       "gp": 5,
       "goals": 0,
-      "assists": 3,
-      "points": 3,
-      "points_per_game": 0.6
+      "assists": 4,
+      "points": 4,
+      "points_per_game": 0.8
     },
     "L10": {
-      "gp": 7,
+      "gp": 8,
       "goals": 1,
-      "assists": 5,
-      "points": 6,
-      "points_per_game": 0.86
+      "assists": 7,
+      "points": 8,
+      "points_per_game": 1.0
     },
     "L20": {
-      "gp": 7,
+      "gp": 8,
       "goals": 1,
-      "assists": 5,
-      "points": 6,
-      "points_per_game": 0.86
+      "assists": 7,
+      "points": 8,
+      "points_per_game": 1.0
     },
     "All": {
-      "gp": 7,
+      "gp": 8,
       "goals": 1,
-      "assists": 5,
-      "points": 6,
-      "points_per_game": 0.86
+      "assists": 7,
+      "points": 8,
+      "points_per_game": 1.0
     }
   },
   "trend": {
@@ -82,39 +82,40 @@
       0,
       0,
       0,
+      2,
       2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 10.0,2.0 L 20.0,9.0 L 30.0,16.0 L 40.0,16.0 L 50.0,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 8.6,2.0 L 17.1,9.0 L 25.7,16.0 L 34.3,16.0 L 42.9,16.0 L 51.4,2.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -0.917,
-      "label": "-0.92/gm"
+      "direction": "steady",
+      "value": -0.062,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 7,
+      "gp": 8,
       "goals": 1,
-      "assists": 5,
-      "points": 6,
-      "points_per_game": 0.86,
-      "division_avg_ppg": 0.82,
-      "pct": 67.0
+      "assists": 7,
+      "points": 8,
+      "points_per_game": 1.0,
+      "division_avg_ppg": 0.81,
+      "pct": 72.2
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-10",
-      "gp": 7,
-      "points": 6,
+      "gp": 8,
+      "points": 8,
       "goals": 1,
-      "assists": 5,
+      "assists": 7,
       "teams": [
         "Rink Ratz D1 (Adult D1)"
       ],
-      "points_per_game": 0.86
+      "points_per_game": 1.0
     }
   ],
   "stints": [
@@ -130,24 +131,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 1,
-      "assists": 5,
-      "points": 6,
+      "assists": 7,
+      "points": 8,
       "pims": 0,
-      "points_per_game": 0.86,
+      "points_per_game": 1.0,
       "rank": {
-        "pct": 67.0,
-        "rank": 30,
-        "of": 89,
-        "division_avg_ppg": 0.82,
+        "pct": 72.2,
+        "rank": 22,
+        "of": 91,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-10-10",
-      "last_date": "2026-11-22",
+      "last_date": "2026-11-29",
       "graded": true,
-      "rung": 1.5,
-      "weight": 7.0
+      "rung": 1.58,
+      "weight": 8.0
     }
   ],
   "log": [
@@ -255,6 +256,21 @@
       "assists": 2,
       "pts": 2,
       "pims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": 9071,
+      "team": "Rink Ratz D1",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 2,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": null,
@@ -266,16 +282,16 @@
   ],
   "tenure": {
     "first_date": "2026-10-10",
-    "last_date": "2026-11-22",
-    "days": 43,
+    "last_date": "2026-11-29",
+    "days": 50,
     "seasons": 1
   },
   "league_mix": {
-    "games": 7,
+    "games": 8,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 7
+      "BH Adult": 8
     }
   },
   "vs_us": {
@@ -304,18 +320,18 @@
   "situational": {
     "points_by_period": {
       "1": 0,
-      "2": 2,
+      "2": 4,
       "3": 4,
       "OT": 0
     },
     "late_close_points": 2,
-    "pp_points": 0,
+    "pp_points": 1,
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": 2.14,
+    "with_diff": 1.62,
     "without_diff": null,
-    "with_gp": 7,
+    "with_gp": 8,
     "without_gp": 0,
     "swing": null
   },
