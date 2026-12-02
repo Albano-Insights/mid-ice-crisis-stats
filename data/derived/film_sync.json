@@ -1806,12 +1806,12 @@
     "frames_sampled": 0
   },
   "_clock_model": {
-    "lead": -23.7,
-    "stretch": 1.574,
-    "intermission": 20.4,
-    "anchors": 109,
-    "games": 13,
-    "mae_s": 130
+    "lead": -24.1,
+    "stretch": 1.567,
+    "intermission": 26.9,
+    "anchors": 114,
+    "games": 14,
+    "mae_s": 127
   },
   "5885": {
     "video_id": "c3nYwfWobCs",
@@ -3355,12 +3355,9 @@
         "time": "7:03",
         "team": "home",
         "scorer_number": 19,
-        "video_t": 645,
-        "method": "score-change",
-        "bracket": [
-          635.0,
-          665.0
-        ]
+        "video_t": 608,
+        "method": "manual",
+        "bracket": null
       },
       {
         "index": 1,
@@ -3368,12 +3365,9 @@
         "time": "51.5",
         "team": "home",
         "scorer_number": 31,
-        "video_t": 1605,
-        "method": "score-change",
-        "bracket": [
-          1620.0,
-          1625.0
-        ]
+        "video_t": 1109,
+        "method": "manual",
+        "bracket": null
       },
       {
         "index": 2,
@@ -3381,12 +3375,9 @@
         "time": "6:50",
         "team": "home",
         "scorer_number": 3,
-        "video_t": 1880,
-        "method": "score-change",
-        "bracket": [
-          1895.0,
-          1900.0
-        ]
+        "video_t": 1874,
+        "method": "manual",
+        "bracket": null
       },
       {
         "index": 3,
@@ -3394,12 +3385,9 @@
         "time": "3:22",
         "team": "away",
         "scorer_number": 26,
-        "video_t": 2315,
-        "method": "score-change",
-        "bracket": [
-          2300.0,
-          2335.0
-        ]
+        "video_t": 2216,
+        "method": "manual",
+        "bracket": null
       },
       {
         "index": 4,
@@ -3407,18 +3395,65 @@
         "time": "7:40",
         "team": "away",
         "scorer_number": 21,
-        "video_t": 3215,
-        "method": "score-change",
-        "bracket": [
-          3230.0,
-          3235.0
-        ]
+        "video_t": 3204,
+        "method": "manual",
+        "bracket": null
       }
     ],
     "matched": 5,
     "total": 5,
     "order_matches_scoresheet": true,
-    "penalties": [],
+    "penalties": [
+      {
+        "team": "home",
+        "period": "1",
+        "time": "9:45",
+        "video_t": 363,
+        "method": "manual"
+      },
+      {
+        "team": "away",
+        "period": "1",
+        "time": "9:45",
+        "video_t": 363,
+        "method": "manual"
+      },
+      {
+        "team": "away",
+        "period": "2",
+        "time": "9:46",
+        "video_t": 1610,
+        "method": "manual"
+      },
+      {
+        "team": "away",
+        "period": "2",
+        "time": "7:36",
+        "video_t": 1794,
+        "method": "manual"
+      },
+      {
+        "team": "home",
+        "period": "3",
+        "time": "7:06",
+        "video_t": 3289,
+        "method": "manual"
+      },
+      {
+        "team": "home",
+        "period": "3",
+        "time": "3:31",
+        "video_t": 3688,
+        "method": "manual"
+      },
+      {
+        "team": "away",
+        "period": "3",
+        "time": "3:22",
+        "video_t": 3731,
+        "method": "manual"
+      }
+    ],
     "frames_with_board": 331,
     "frames_sampled": 850
   }
