@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:14+00:00",
+  "generated_at": "2026-12-02T04:58+00:00",
   "week": {
     "13": {
       "season_label": "WM Fall 2025",
@@ -716,38 +716,12 @@
     "19": {
       "season_label": "WFall 2026",
       "level_label": "Adult D1",
-      "from": "2026-11-22",
+      "from": "2026-11-24",
       "to": "2026-12-01",
-      "label": "Nov 22 \u2013 Dec 1",
+      "label": "Nov 24 \u2013 Dec 1",
       "is_final_week": false,
-      "widened": true,
+      "widened": false,
       "games": [
-        {
-          "game_id": 9670,
-          "iso_date": "2026-11-22",
-          "date": "Sun Nov 22",
-          "decided_in": null,
-          "headline": "Rink Ratz D1 blank Broward Barracudas 5-0",
-          "home": "Rink Ratz D1",
-          "away": "Broward Barracudas",
-          "hf": 5,
-          "af": 0,
-          "video": null,
-          "is_ours": false
-        },
-        {
-          "game_id": 9673,
-          "iso_date": "2026-11-22",
-          "date": "Sun Nov 22",
-          "decided_in": "OT",
-          "headline": "PB Hooker$ D edge Fire Truck Club D 6-5 in OT",
-          "home": "PB Hooker$ D",
-          "away": "Fire Truck Club D",
-          "hf": 6,
-          "af": 5,
-          "video": null,
-          "is_ours": false
-        },
         {
           "game_id": 9068,
           "iso_date": "2026-11-29",
@@ -773,6 +747,19 @@
           "af": 2,
           "video": null,
           "is_ours": false
+        },
+        {
+          "game_id": 9084,
+          "iso_date": "2026-12-01",
+          "date": "Tue Dec 1",
+          "decided_in": null,
+          "headline": "PB Hooker$ D edge Mid Ice Crisis 3-2",
+          "home": "PB Hooker$ D",
+          "away": "Mid Ice Crisis",
+          "hf": 3,
+          "af": 2,
+          "video": null,
+          "is_ours": true
         }
       ],
       "movers": [
@@ -783,6 +770,14 @@
           "to_rank": 2,
           "pts_gained": 2,
           "played": 1
+        },
+        {
+          "name": "PB Hooker$ D",
+          "is_us": false,
+          "from_rank": 5,
+          "to_rank": 4,
+          "pts_gained": 2,
+          "played": 2
         },
         {
           "name": "Puckaneers",
@@ -801,6 +796,14 @@
           "played": 1
         },
         {
+          "name": "Broward Barracudas",
+          "is_us": false,
+          "from_rank": 4,
+          "to_rank": 5,
+          "pts_gained": 0,
+          "played": 0
+        },
+        {
           "name": "Fire Truck Club D",
           "is_us": false,
           "from_rank": 6,
@@ -811,43 +814,13 @@
       ],
       "leaders": [
         {
-          "player_id": 8128,
-          "name": "Soloman Sultan",
-          "team": "Rink Ratz D1",
-          "gp": 2,
-          "g": 4,
-          "a": 0,
-          "p": 4,
-          "is_us": false
-        },
-        {
-          "player_id": 9278,
-          "name": "Moe Zuroff",
-          "team": "Rink Ratz D1",
-          "gp": 2,
-          "g": 0,
-          "a": 4,
-          "p": 4,
-          "is_us": false
-        },
-        {
-          "player_id": 4923,
-          "name": "Carvey Iannuzzi",
-          "team": "PB Hooker$ D",
-          "gp": 1,
-          "g": 3,
-          "a": 0,
-          "p": 3,
-          "is_us": false
-        },
-        {
           "player_id": 4927,
           "name": "Jeremiah Cannon",
           "team": "PB Hooker$ D",
           "gp": 2,
           "g": 3,
-          "a": 0,
-          "p": 3,
+          "a": 1,
+          "p": 4,
           "is_us": false
         },
         {
@@ -859,39 +832,49 @@
           "a": 1,
           "p": 3,
           "is_us": false
+        },
+        {
+          "player_id": 933,
+          "name": "Louis Schulze",
+          "team": "PB Hooker$ D",
+          "gp": 2,
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "is_us": false
+        },
+        {
+          "player_id": 1200,
+          "name": "Zach Kirschner",
+          "team": "Oathe HC D",
+          "gp": 1,
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "is_us": false
+        },
+        {
+          "player_id": 716,
+          "name": "Joseph Diglio",
+          "team": "Puckaneers",
+          "gp": 1,
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "is_us": false
         }
       ],
       "notes": [
         {
-          "kind": "biggest_win",
-          "headline": "Rink Ratz D1 blank Broward Barracudas 5-0",
-          "detail": "The week's widest margin, Sun Nov 22."
-        },
-        {
-          "kind": "high_scoring",
-          "headline": "11 goals in one game",
-          "detail": "PB Hooker$ D edge Fire Truck Club D 6-5 in OT (Sun Nov 22)."
-        },
-        {
-          "kind": "shutout",
-          "headline": "Rink Ratz D1 blank Broward Barracudas 5-0",
-          "detail": "A shutout on Sun Nov 22."
-        },
-        {
-          "kind": "hat_trick",
-          "headline": "Soloman Sultan scored 4",
-          "detail": "A hat trick for Rink Ratz D1 this week."
-        },
-        {
-          "kind": "hat_trick",
-          "headline": "Carvey Iannuzzi scored 3",
-          "detail": "A hat trick for PB Hooker$ D this week."
+          "kind": "our_week",
+          "headline": "We went 0-1-0 over this week",
+          "detail": "2 for, 3 against across 1 game."
         },
         {
           "kind": "week_leader",
-          "headline": "Soloman Sultan led the week with 4 points",
-          "detail": "4G 0A in 2 games for Rink Ratz D1.",
-          "player_id": 8128
+          "headline": "Jeremiah Cannon led the week with 4 points",
+          "detail": "3G 1A in 2 games for PB Hooker$ D.",
+          "player_id": 4927
         },
         {
           "kind": "mover",
@@ -978,14 +961,14 @@
         "ranked": {
           "teams": 5,
           "ppg_spread": 0.48,
-          "goals_per_game": 4.66,
-          "mean_abs_diff": 1.52
+          "goals_per_game": 4.54,
+          "mean_abs_diff": 1.56
         },
         "leader": {
           "name": "Fort Lauderdale HC",
           "pts": 15,
-          "gp": 10,
-          "diff": 26
+          "gp": 11,
+          "diff": 23
         },
         "tightness_rank": 7
       },
@@ -996,15 +979,15 @@
         "team_count": 6,
         "ranked": {
           "teams": 6,
-          "ppg_spread": 0.25,
-          "goals_per_game": 5.57,
-          "mean_abs_diff": 1.01
+          "ppg_spread": 0.26,
+          "goals_per_game": 5.48,
+          "mean_abs_diff": 1.07
         },
         "leader": {
           "name": "Predators",
-          "pts": 12,
-          "gp": 9,
-          "diff": 23
+          "pts": 14,
+          "gp": 10,
+          "diff": 29
         },
         "tightness_rank": 1
       },
@@ -1063,7 +1046,7 @@
           "gp": 9,
           "diff": 16
         },
-        "tightness_rank": 2
+        "tightness_rank": 3
       },
       {
         "level_id": 80,
@@ -1091,17 +1074,17 @@
         "team_count": 8,
         "ranked": {
           "teams": 8,
-          "ppg_spread": 0.43,
-          "goals_per_game": 4.19,
-          "mean_abs_diff": 1.6
+          "ppg_spread": 0.4,
+          "goals_per_game": 4.14,
+          "mean_abs_diff": 1.56
         },
         "leader": {
           "name": "Mid Ice Crisis",
           "pts": 15,
-          "gp": 9,
-          "diff": 22
+          "gp": 10,
+          "diff": 21
         },
-        "tightness_rank": 3
+        "tightness_rank": 2
       },
       {
         "level_id": 78,
@@ -1138,13 +1121,13 @@
       },
       {
         "kind": "hat_rarity",
-        "headline": "200 hat tricks league-wide, 10 of them in Adult D1",
+        "headline": "201 hat tricks league-wide, 10 of them in Adult D1",
         "detail": "Goals are harder to come by in bunches down here than anywhere above us."
       },
       {
         "kind": "tightest",
         "headline": "Adult C1 Upper is the tightest race in the league",
-        "detail": "0.25 points-per-game spread across 6 teams. Adult B2 is the most lopsided at 0.57."
+        "detail": "0.26 points-per-game spread across 6 teams. Adult B2 is the most lopsided at 0.57."
       },
       {
         "kind": "goals_per_game",
@@ -1153,8 +1136,8 @@
       },
       {
         "kind": "our_rank",
-        "headline": "Adult D1 is the 3rd tightest of 11 ranked divisions",
-        "detail": "0.43 points-per-game spread, 4.19 goals per team per game, average margin 1.6 a game."
+        "headline": "Adult D1 is the 2nd tightest of 11 ranked divisions",
+        "detail": "0.4 points-per-game spread, 4.14 goals per team per game, average margin 1.56 a game."
       },
       {
         "kind": "best_record",
@@ -1169,8 +1152,8 @@
       },
       {
         "kind": "week_climber",
-        "headline": "Fire Truck Club C2 took 4 points out of the week",
-        "detail": "2 games since Nov 26 (Adult C2)."
+        "headline": "Saputo took 4 points out of the week",
+        "detail": "2 games since Nov 26 (Adult C1 Lower)."
       }
     ]
   }
