@@ -29,12 +29,23 @@
     }
   },
   "fit": {
-    "direction": "level",
-    "gap": -0.02,
-    "text": "Right where the numbers say they belong."
+    "direction": "below",
+    "gap": -0.52,
+    "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Top-end D (high confidence): 0.18 P/GP in C3 (0th pct over 11 GP); 0.51 P/GP in D (47th pct over 45 GP). Adjustments: +0.25 with-vs-without (+2.12 goal diff/game dressed vs -0.17 without). Trajectory: fading (1.23 \u2192 0.87). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.17 P/GP in C3 (0th pct over 12 GP); 0.51 P/GP in D (47th pct over 45 GP). Adjustments: +0.25 with-vs-without (+2.12 goal diff/game dressed vs -0.17 without). Trajectory: fading (1.23 \u2192 0.87). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
+    {
+      "team": "Oathe HC C3",
+      "level_label": "Adult C3 Lower",
+      "league_label": "BH Adult",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false
+    },
     {
       "team": "Oathe HC D",
       "level_label": "Adult D1",
@@ -52,10 +63,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
+      "goals": 1,
       "assists": 0,
-      "points": 3,
-      "points_per_game": 0.6
+      "points": 1,
+      "points_per_game": 0.2
     },
     "L10": {
       "gp": 10,
@@ -72,11 +83,11 @@
       "points_per_game": 0.25
     },
     "All": {
-      "gp": 56,
+      "gp": 57,
       "goals": 14,
       "assists": 11,
       "points": 25,
-      "points_per_game": 0.45
+      "points_per_game": 0.44
     }
   },
   "trend": {
@@ -85,18 +96,18 @@
       0,
       0,
       0,
-      0,
       2,
+      0,
       0,
       0,
       1,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.75,
-      "label": "+0.75/gm"
+      "direction": "steady",
+      "value": -0.25,
+      "label": "steady"
     }
   },
   "levels": [
@@ -112,11 +123,11 @@
     },
     {
       "tier": "C3",
-      "gp": 11,
+      "gp": 12,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.18,
+      "points_per_game": 0.17,
       "division_avg_ppg": 0.98,
       "pct": 0.0
     }
@@ -173,17 +184,41 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-20",
-      "gp": 7,
+      "gp": 8,
       "points": 3,
       "goals": 3,
       "assists": 0,
       "teams": [
+        "Oathe HC C3 (Adult C3 Lower)",
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 0.43
+      "points_per_game": 0.38
     }
   ],
   "stints": [
+    {
+      "team": "Oathe HC C3",
+      "season_label": "WFall 2026",
+      "season_id": 19,
+      "league_label": "BH Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 0,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-11-07",
+      "last_date": "2026-11-07",
+      "graded": false
+    },
     {
       "team": "Oathe HC D",
       "season_label": "WFall 2026",
@@ -1137,6 +1172,21 @@
       "pims": 0
     },
     {
+      "date": "2026-11-07",
+      "game_id": 8983,
+      "team": "Oathe HC C3",
+      "opponent": "Screaming Eagles",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
       "date": "2026-11-08",
       "game_id": 8988,
       "team": "Oathe HC D",
@@ -1198,11 +1248,11 @@
     "seasons": 5
   },
   "league_mix": {
-    "games": 56,
+    "games": 57,
     "our_league_pct": 100,
-    "d_pct": 80,
+    "d_pct": 79,
     "by_league": {
-      "BH Adult": 56
+      "BH Adult": 57
     }
   },
   "vs_us": {

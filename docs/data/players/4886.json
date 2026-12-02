@@ -3,14 +3,14 @@
   "name": "Orlando Garcia",
   "is_ours": false,
   "caliber": {
-    "score": 2.51,
-    "tier": "C2",
-    "descriptor": "Entry-level",
-    "label": "Entry-level C2",
-    "graded_gp": 78,
+    "score": 2.5,
+    "tier": "C3",
+    "descriptor": "Top-end",
+    "label": "Top-end C3",
+    "graded_gp": 79,
     "graded_stints": 8,
     "confidence": "high",
-    "base_score": 2.51,
+    "base_score": 2.5,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 2.21,
-      "earlier": 3.26,
-      "delta": -1.05,
+      "earlier": 3.19,
+      "delta": -0.99,
       "direction": "fading"
     }
   },
   "fit": {
-    "direction": "level",
-    "gap": -0.49,
-    "text": "Right where the numbers say they belong."
+    "direction": "below",
+    "gap": -0.5,
+    "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level C2 (high confidence): 2.14 P/GP in B (95th pct over 7 GP); 0.69 P/GP in C2 (50th pct over 16 GP); 1.38 P/GP in C3 (87th pct over 39 GP); 1.10 P/GP in D (93rd pct over 10 GP); 1.12 P/GP in C4 (77th pct over 8 GP). Trajectory: fading (3.26 \u2192 2.21). Right where the numbers say they belong.",
+  "verdict": "Top-end C3 (high confidence): 2.14 P/GP in B (95th pct over 7 GP); 0.65 P/GP in C2 (44th pct over 17 GP); 1.38 P/GP in C3 (87th pct over 39 GP); 1.10 P/GP in D (93rd pct over 10 GP); 1.12 P/GP in C4 (77th pct over 8 GP). Trajectory: fading (3.19 \u2192 2.21). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "FLs Bar and Lounge",
@@ -75,9 +75,9 @@
     "L5": {
       "gp": 5,
       "goals": 3,
-      "assists": 1,
-      "points": 4,
-      "points_per_game": 0.8
+      "assists": 0,
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
@@ -88,22 +88,21 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 11,
+      "goals": 10,
       "assists": 7,
-      "points": 18,
-      "points_per_game": 0.9
+      "points": 17,
+      "points_per_game": 0.85
     },
     "All": {
-      "gp": 80,
+      "gp": 81,
       "goals": 63,
       "assists": 37,
       "points": 100,
-      "points_per_game": 1.25
+      "points_per_game": 1.23
     }
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       1,
       0,
@@ -112,13 +111,14 @@
       0,
       2,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,9.0 L 20.0,16.0 L 26.7,16.0 L 33.3,9.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,9.0 L 13.3,16.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.5,
-      "label": "+0.50/gm"
+      "direction": "steady",
+      "value": 0.1,
+      "label": "steady"
     }
   },
   "levels": [
@@ -154,13 +154,13 @@
     },
     {
       "tier": "C2",
-      "gp": 16,
+      "gp": 17,
       "goals": 8,
       "assists": 3,
       "points": 11,
-      "points_per_game": 0.69,
-      "division_avg_ppg": 0.83,
-      "pct": 50.3
+      "points_per_game": 0.65,
+      "division_avg_ppg": 0.87,
+      "pct": 43.8
     },
     {
       "tier": "B",
@@ -227,7 +227,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-20",
-      "gp": 17,
+      "gp": 18,
       "points": 16,
       "goals": 10,
       "assists": 6,
@@ -236,7 +236,7 @@
         "Motorboatin' Joes (Adult C4)",
         "Parrot Lounge (Adult C2)"
       ],
-      "points_per_game": 0.94
+      "points_per_game": 0.89
     }
   ],
   "stints": [
@@ -292,7 +292,7 @@
       "last_date": "2026-11-21",
       "graded": true,
       "rung": 1.9,
-      "weight": 7.94
+      "weight": 7.93
     },
     {
       "team": "Parrot Lounge",
@@ -306,24 +306,24 @@
         "label": "C2"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 3,
       "assists": 2,
       "points": 5,
       "pims": 0,
-      "points_per_game": 0.71,
+      "points_per_game": 0.62,
       "rank": {
-        "pct": 40.2,
-        "rank": 59,
+        "pct": 27.8,
+        "rank": 71,
         "of": 98,
-        "division_avg_ppg": 1.05,
+        "division_avg_ppg": 1.11,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
-      "last_date": "2026-11-29",
+      "last_date": "2026-11-30",
       "graded": true,
-      "rung": 2.85,
-      "weight": 7.0
+      "rung": 2.67,
+      "weight": 8.0
     },
     {
       "team": "Motorboatin' Joes",
@@ -354,7 +354,7 @@
       "last_date": "2026-09-03",
       "graded": true,
       "rung": 1.64,
-      "weight": 9.21
+      "weight": 9.2
     },
     {
       "team": "Parrot Lounge",
@@ -385,7 +385,7 @@
       "last_date": "2026-08-31",
       "graded": true,
       "rung": 2.87,
-      "weight": 8.26
+      "weight": 8.25
     },
     {
       "team": "Motorboatin' Joes",
@@ -416,7 +416,7 @@
       "last_date": "2026-05-24",
       "graded": true,
       "rung": 2.12,
-      "weight": 9.19
+      "weight": 9.18
     },
     {
       "team": "Motorboatin' Joes",
@@ -447,7 +447,7 @@
       "last_date": "2026-01-22",
       "graded": true,
       "rung": 2.45,
-      "weight": 9.68
+      "weight": 9.67
     },
     {
       "team": "Motorboatin' Joes",
@@ -478,7 +478,7 @@
       "last_date": "2025-09-07",
       "graded": true,
       "rung": 2.32,
-      "weight": 8.5
+      "weight": 8.49
     },
     {
       "team": "Broward Bombers",
@@ -509,7 +509,7 @@
       "last_date": "2025-09-19",
       "graded": true,
       "rung": 5.42,
-      "weight": 4.63
+      "weight": 4.62
     }
   ],
   "log": [
@@ -1712,6 +1712,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": 9076,
+      "team": "Parrot Lounge",
+      "opponent": "Backdoor Bandits",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C2",
+      "tier": "C2",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1726,16 +1741,16 @@
   ],
   "tenure": {
     "first_date": "2025-06-13",
-    "last_date": "2026-11-29",
-    "days": 534,
+    "last_date": "2026-11-30",
+    "days": 535,
     "seasons": 5
   },
   "league_mix": {
-    "games": 80,
+    "games": 81,
     "our_league_pct": 100,
     "d_pct": 12,
     "by_league": {
-      "BH Adult": 80
+      "BH Adult": 81
     }
   },
   "vs_us": {

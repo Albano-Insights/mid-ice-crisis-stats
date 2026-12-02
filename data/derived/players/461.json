@@ -7,7 +7,7 @@
     "tier": "C2",
     "descriptor": "Entry-level",
     "label": "Entry-level C2",
-    "graded_gp": 153,
+    "graded_gp": 154,
     "graded_stints": 18,
     "confidence": "high",
     "base_score": 2.67,
@@ -22,9 +22,9 @@
       "swing": 0.25
     },
     "trajectory": {
-      "recent": 2.63,
+      "recent": 2.62,
       "earlier": 2.79,
-      "delta": -0.16,
+      "delta": -0.17,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.55,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level C2 (high confidence): 0.84 P/GP in C2 (55th pct over 73 GP); 1.29 P/GP in C3 (77th pct over 77 GP); 0.75 P/GP in D (52nd pct over 4 GP). Adjustments: +0.03 with-vs-without (+2.00 goal diff/game dressed vs +1.75 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level C2 (high confidence): 0.84 P/GP in C2 (55th pct over 73 GP); 1.27 P/GP in C3 (77th pct over 78 GP); 0.75 P/GP in D (52nd pct over 4 GP). Adjustments: +0.03 with-vs-without (+2.00 goal diff/game dressed vs +1.75 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Cheapskates",
@@ -72,17 +72,17 @@
       "points_per_game": 0.8
     },
     "All": {
-      "gp": 155,
+      "gp": 156,
       "goals": 83,
       "assists": 81,
       "points": 164,
-      "points_per_game": 1.06
+      "points_per_game": 1.05
     }
   },
   "trend": {
     "sparkline": [
-      0,
       1,
+      0,
       1,
       0,
       0,
@@ -92,7 +92,7 @@
       5,
       1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,13.2 L 13.3,13.2 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,13.2 L 46.7,13.2 L 53.3,2.0 L 60.0,13.2\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,13.2 L 6.7,16.0 L 13.3,13.2 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,13.2 L 46.7,13.2 L 53.3,2.0 L 60.0,13.2\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
       "value": 1.35,
@@ -122,13 +122,13 @@
     },
     {
       "tier": "C3",
-      "gp": 77,
+      "gp": 78,
       "goals": 52,
       "assists": 47,
       "points": 99,
-      "points_per_game": 1.29,
+      "points_per_game": 1.27,
       "division_avg_ppg": 0.8,
-      "pct": 76.9
+      "pct": 76.8
     },
     {
       "tier": "C2",
@@ -270,7 +270,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-18",
-      "gp": 17,
+      "gp": 18,
       "points": 16,
       "goals": 9,
       "assists": 7,
@@ -281,7 +281,7 @@
         "Hockers (Adult C3 Upper)",
         "Oathe HC C3 (Adult C3 Lower)"
       ],
-      "points_per_game": 0.94
+      "points_per_game": 0.89
     }
   ],
   "stints": [
@@ -405,24 +405,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 5,
+      "gp": 6,
       "goals": 6,
       "assists": 3,
       "points": 9,
       "pims": 0,
-      "points_per_game": 1.8,
+      "points_per_game": 1.5,
       "rank": {
-        "pct": 93.5,
-        "rank": 6,
-        "of": 78,
-        "division_avg_ppg": 0.78,
+        "pct": 89.4,
+        "rank": 8,
+        "of": 81,
+        "division_avg_ppg": 0.75,
         "peers": "all skaters"
       },
       "first_date": "2026-10-18",
       "last_date": "2026-11-22",
       "graded": true,
-      "rung": 2.4,
-      "weight": 4.97
+      "rung": 2.34,
+      "weight": 5.96
     },
     {
       "team": "Cheapskates",
@@ -2260,7 +2260,7 @@
       "date": "2026-01-12",
       "game_id": 5310,
       "team": "Cheapskates",
-      "opponent": "Panthers Warriors C2",
+      "opponent": "Panthers Warriors C2L",
       "season_label": "ID Fall 2025",
       "level_label": "Adult C2 Silver A",
       "tier": "C2",
@@ -3097,6 +3097,21 @@
       "pims": 0
     },
     {
+      "date": "2026-11-07",
+      "game_id": 8983,
+      "team": "Oathe HC C3",
+      "opponent": "Screaming Eagles",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
       "date": "2026-11-08",
       "game_id": 8988,
       "team": "Oathe HC D",
@@ -3239,11 +3254,11 @@
     "seasons": 11
   },
   "league_mix": {
-    "games": 155,
+    "games": 156,
     "our_league_pct": 81,
     "d_pct": 3,
     "by_league": {
-      "BH Adult": 125,
+      "BH Adult": 126,
       "ID Adult": 30
     }
   },

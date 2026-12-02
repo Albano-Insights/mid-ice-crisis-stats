@@ -3,16 +3,16 @@
   "name": "Tom Alavi",
   "is_ours": false,
   "caliber": {
-    "score": 1.2,
+    "score": 1.41,
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 64,
-    "graded_stints": 6,
+    "graded_gp": 67,
+    "graded_stints": 7,
     "confidence": "high",
-    "base_score": 0.92,
-    "persistence_bonus": 0.15,
-    "seasons_at_top_tier": 2,
+    "base_score": 0.97,
+    "persistence_bonus": 0.3,
+    "seasons_at_top_tier": 3,
     "wowy_adjustment": 0.133,
     "wowy": {
       "with_diff": 1.88,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.78,
-      "earlier": 1.2,
-      "delta": -0.43,
+      "earlier": 1.28,
+      "delta": -0.5,
       "direction": "fading"
     }
   },
   "fit": {
-    "direction": "below",
-    "gap": -0.55,
-    "text": "Producing below this division's median so far -- a depth role at this level."
+    "direction": "level",
+    "gap": -0.34,
+    "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.10 P/GP in C3 (0th pct over 21 GP); 0.45 P/GP in D (42nd pct over 47 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.13 with-vs-without (+1.88 goal diff/game dressed vs +0.82 without). Trajectory: fading (1.20 \u2192 0.78). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end D (high confidence): 0.09 P/GP in C3 (8th pct over 22 GP); 0.45 P/GP in D (42nd pct over 47 GP). Adjustments: +0.30 for 3 seasons kept at their top level; +0.13 with-vs-without (+1.88 goal diff/game dressed vs +0.82 without). Trajectory: fading (1.28 \u2192 0.78). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -77,17 +77,17 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 2,
+      "goals": 1,
       "assists": 3,
-      "points": 5,
-      "points_per_game": 0.25
+      "points": 4,
+      "points_per_game": 0.2
     },
     "All": {
-      "gp": 68,
+      "gp": 69,
       "goals": 10,
       "assists": 13,
       "points": 23,
-      "points_per_game": 0.34
+      "points_per_game": 0.33
     }
   },
   "trend": {
@@ -123,13 +123,13 @@
     },
     {
       "tier": "C3",
-      "gp": 21,
+      "gp": 22,
       "goals": 0,
       "assists": 2,
       "points": 2,
-      "points_per_game": 0.1,
-      "division_avg_ppg": 0.86,
-      "pct": 0.0
+      "points_per_game": 0.09,
+      "division_avg_ppg": 0.84,
+      "pct": 7.8
     }
   ],
   "seasons": [
@@ -197,7 +197,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 7,
+      "gp": 8,
       "points": 4,
       "goals": 1,
       "assists": 3,
@@ -205,7 +205,7 @@
         "Oathe HC C3 (Adult C3 Lower)",
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 0.57
+      "points_per_game": 0.5
     }
   ],
   "stints": [
@@ -221,16 +221,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 2,
+      "gp": 3,
       "goals": 0,
       "assists": 2,
       "points": 2,
       "pims": 0,
-      "points_per_game": 1.0,
-      "rank": null,
+      "points_per_game": 0.67,
+      "rank": {
+        "pct": 57.5,
+        "rank": 35,
+        "of": 81,
+        "division_avg_ppg": 0.75,
+        "peers": "all skaters"
+      },
       "first_date": "2026-10-20",
       "last_date": "2026-11-22",
-      "graded": false
+      "graded": true,
+      "rung": 1.86,
+      "weight": 3.0
     },
     {
       "team": "Oathe HC D",
@@ -1419,6 +1427,21 @@
       "pims": 0
     },
     {
+      "date": "2026-11-07",
+      "game_id": 8983,
+      "team": "Oathe HC C3",
+      "opponent": "Screaming Eagles",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
       "date": "2026-11-08",
       "game_id": 8988,
       "team": "Oathe HC D",
@@ -1483,11 +1506,11 @@
     "seasons": 6
   },
   "league_mix": {
-    "games": 68,
+    "games": 69,
     "our_league_pct": 100,
-    "d_pct": 69,
+    "d_pct": 68,
     "by_league": {
-      "BH Adult": 68
+      "BH Adult": 69
     }
   },
   "vs_us": {

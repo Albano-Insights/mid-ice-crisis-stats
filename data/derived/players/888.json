@@ -7,7 +7,7 @@
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 198,
+    "graded_gp": 199,
     "graded_stints": 22,
     "confidence": "high",
     "base_score": 1.68,
@@ -33,7 +33,7 @@
     "gap": 0.93,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Solid C3 (high confidence): 0.33 P/GP in C2 (24th pct over 12 GP); 0.62 P/GP in C3 (44th pct over 96 GP); 1.19 P/GP in D (84th pct over 91 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.10 with-vs-without (+1.94 goal diff/game dressed vs +1.12 without). Producing above this division -- a candidate to play up.",
+  "verdict": "Solid C3 (high confidence): 0.33 P/GP in C2 (24th pct over 12 GP); 0.62 P/GP in C3 (44th pct over 97 GP); 1.19 P/GP in D (84th pct over 91 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.10 with-vs-without (+1.94 goal diff/game dressed vs +1.12 without). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Panthers Warriors D",
@@ -52,10 +52,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
-      "assists": 5,
-      "points": 8,
-      "points_per_game": 1.6
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
       "gp": 10,
@@ -66,13 +66,13 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 13,
-      "assists": 10,
-      "points": 23,
-      "points_per_game": 1.15
+      "goals": 12,
+      "assists": 9,
+      "points": 21,
+      "points_per_game": 1.05
     },
     "All": {
-      "gp": 205,
+      "gp": 206,
       "goals": 111,
       "assists": 66,
       "points": 177,
@@ -81,7 +81,6 @@
   },
   "trend": {
     "sparkline": [
-      0,
       3,
       0,
       2,
@@ -89,14 +88,15 @@
       3,
       4,
       0,
+      0,
       1,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,5.5 L 13.3,16.0 L 20.0,9.0 L 26.7,2.0 L 33.3,5.5 L 40.0,2.0 L 46.7,16.0 L 53.3,12.5 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,5.5 L 6.7,16.0 L 13.3,9.0 L 20.0,2.0 L 26.7,5.5 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,12.5 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.3,
-      "label": "steady"
+      "direction": "cold",
+      "value": -1.6,
+      "label": "-1.60/gm"
     }
   },
   "levels": [
@@ -112,7 +112,7 @@
     },
     {
       "tier": "C3",
-      "gp": 96,
+      "gp": 97,
       "goals": 33,
       "assists": 27,
       "points": 60,
@@ -278,7 +278,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 10,
+      "gp": 11,
       "points": 17,
       "goals": 8,
       "assists": 9,
@@ -286,7 +286,7 @@
         "Oathe HC C3 (Adult C3 Lower)",
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 1.7
+      "points_per_game": 1.55
     }
   ],
   "stints": [
@@ -302,24 +302,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 5,
+      "gp": 6,
       "goals": 2,
       "assists": 4,
       "points": 6,
       "pims": 0,
-      "points_per_game": 1.2,
+      "points_per_game": 1.0,
       "rank": {
-        "pct": 75.3,
-        "rank": 20,
-        "of": 78,
-        "division_avg_ppg": 0.78,
+        "pct": 70.6,
+        "rank": 21,
+        "of": 81,
+        "division_avg_ppg": 0.75,
         "peers": "all skaters"
       },
       "first_date": "2026-10-11",
       "last_date": "2026-11-12",
       "graded": true,
-      "rung": 2.13,
-      "weight": 5.0
+      "rung": 2.06,
+      "weight": 6.0
     },
     {
       "team": "Oathe HC D",
@@ -1425,7 +1425,7 @@
       "date": "2024-10-06",
       "game_id": 782,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "Fall 2024",
       "level_label": "Adult D",
       "tier": "D",
@@ -1575,7 +1575,7 @@
       "date": "2024-11-17",
       "game_id": 944,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "Fall 2024",
       "level_label": "Adult D",
       "tier": "D",
@@ -1710,7 +1710,7 @@
       "date": "2024-12-22",
       "game_id": 1056,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "Fall 2024",
       "level_label": "Adult D",
       "tier": "D",
@@ -1875,7 +1875,7 @@
       "date": "2025-02-05",
       "game_id": 1297,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "Fall 2024",
       "level_label": "Adult D",
       "tier": "D",
@@ -2220,7 +2220,7 @@
       "date": "2025-05-25",
       "game_id": 2262,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "Spring 2025",
       "level_label": "Adult D",
       "tier": "D",
@@ -2310,7 +2310,7 @@
       "date": "2025-06-22",
       "game_id": 2364,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "Spring 2025",
       "level_label": "Adult D",
       "tier": "D",
@@ -2670,7 +2670,7 @@
       "date": "2025-09-21",
       "game_id": 3929,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "ID Fall 2025",
       "level_label": "Adult D",
       "tier": "D",
@@ -2910,7 +2910,7 @@
       "date": "2025-11-16",
       "game_id": 4063,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "ID Fall 2025",
       "level_label": "Adult D",
       "tier": "D",
@@ -3075,7 +3075,7 @@
       "date": "2026-01-11",
       "game_id": 4352,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "ID Fall 2025",
       "level_label": "Adult D",
       "tier": "D",
@@ -3615,7 +3615,7 @@
       "date": "2026-05-31",
       "game_id": 7078,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "ID Spring 2026",
       "level_label": "Adult D",
       "tier": "D",
@@ -3765,7 +3765,7 @@
       "date": "2026-07-26",
       "game_id": 8110,
       "team": "Panthers Warriors D",
-      "opponent": "Ice Dogs",
+      "opponent": "Ice Dogs D",
       "season_label": "ID Fall 2026",
       "level_label": "Adult D",
       "tier": "D",
@@ -4047,6 +4047,21 @@
       "pims": 0
     },
     {
+      "date": "2026-11-07",
+      "game_id": 8983,
+      "team": "Oathe HC C3",
+      "opponent": "Screaming Eagles",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
       "date": "2026-11-08",
       "game_id": 8433,
       "team": "Panthers Warriors D",
@@ -4115,11 +4130,11 @@
     "seasons": 12
   },
   "league_mix": {
-    "games": 205,
+    "games": 206,
     "our_league_pct": 77,
     "d_pct": 44,
     "by_league": {
-      "BH Adult": 157,
+      "BH Adult": 158,
       "ID Adult": 48
     }
   },

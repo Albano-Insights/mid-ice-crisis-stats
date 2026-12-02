@@ -3,14 +3,14 @@
   "name": "Patrick McClellan",
   "is_ours": false,
   "caliber": {
-    "score": 2.34,
+    "score": 2.33,
     "tier": "C3",
     "descriptor": "Top-end",
     "label": "Top-end C3",
-    "graded_gp": 147,
+    "graded_gp": 148,
     "graded_stints": 14,
     "confidence": "high",
-    "base_score": 2.32,
+    "base_score": 2.31,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": -0.125,
@@ -22,18 +22,18 @@
       "swing": -1.0
     },
     "trajectory": {
-      "recent": 2.31,
-      "earlier": 2.31,
-      "delta": -0.0,
+      "recent": 2.32,
+      "earlier": 2.3,
+      "delta": 0.02,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.66,
+    "gap": -0.67,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Top-end C3 (high confidence): 0.53 P/GP in C2 (33rd pct over 64 GP); 0.97 P/GP in C3 (70th pct over 80 GP); 1.00 P/GP in D (89th pct over 3 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.12 with-vs-without (+1.00 goal diff/game dressed vs +2.00 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end C3 (high confidence): 0.52 P/GP in C2 (31st pct over 65 GP); 0.97 P/GP in C3 (70th pct over 80 GP); 1.00 P/GP in D (89th pct over 3 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.12 with-vs-without (+1.00 goal diff/game dressed vs +2.00 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "FLs Bar and Lounge",
@@ -63,27 +63,27 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 4,
+      "goals": 2,
       "assists": 2,
-      "points": 6,
-      "points_per_game": 1.2
+      "points": 4,
+      "points_per_game": 0.8
     },
     "L10": {
       "gp": 10,
-      "goals": 7,
+      "goals": 5,
       "assists": 3,
-      "points": 10,
-      "points_per_game": 1.0
+      "points": 8,
+      "points_per_game": 0.8
     },
     "L20": {
       "gp": 20,
-      "goals": 11,
+      "goals": 10,
       "assists": 4,
-      "points": 15,
-      "points_per_game": 0.75
+      "points": 14,
+      "points_per_game": 0.7
     },
     "All": {
-      "gp": 147,
+      "gp": 148,
       "goals": 78,
       "assists": 37,
       "points": 115,
@@ -92,7 +92,6 @@
   },
   "trend": {
     "sparkline": [
-      2,
       0,
       1,
       1,
@@ -101,12 +100,13 @@
       1,
       2,
       1,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,9.0 L 20.0,9.0 L 26.7,16.0 L 33.3,2.0 L 40.0,9.0 L 46.7,2.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,9.0 L 20.0,16.0 L 26.7,2.0 L 33.3,9.0 L 40.0,2.0 L 46.7,9.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.45,
+      "value": -0.05,
       "label": "steady"
     }
   },
@@ -129,17 +129,17 @@
       "points": 78,
       "points_per_game": 0.97,
       "division_avg_ppg": 0.74,
-      "pct": 69.7
+      "pct": 70.2
     },
     {
       "tier": "C2",
-      "gp": 64,
+      "gp": 65,
       "goals": 22,
       "assists": 12,
       "points": 34,
-      "points_per_game": 0.53,
-      "division_avg_ppg": 0.9,
-      "pct": 32.9
+      "points_per_game": 0.52,
+      "division_avg_ppg": 0.91,
+      "pct": 31.1
     }
   ],
   "seasons": [
@@ -224,7 +224,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-21",
-      "gp": 14,
+      "gp": 15,
       "points": 11,
       "goals": 8,
       "assists": 3,
@@ -232,7 +232,7 @@
         "FLs Bar and Lounge (Adult C3 Lower)",
         "Parrot Lounge (Adult C2)"
       ],
-      "points_per_game": 0.79
+      "points_per_game": 0.73
     }
   ],
   "stints": [
@@ -255,17 +255,17 @@
       "pims": 0,
       "points_per_game": 1.17,
       "rank": {
-        "pct": 75.3,
-        "rank": 20,
-        "of": 78,
-        "division_avg_ppg": 0.78,
+        "pct": 81.2,
+        "rank": 16,
+        "of": 81,
+        "division_avg_ppg": 0.75,
         "peers": "all skaters"
       },
       "first_date": "2026-09-23",
       "last_date": "2026-11-22",
       "graded": true,
-      "rung": 2.13,
-      "weight": 5.96
+      "rung": 2.22,
+      "weight": 5.95
     },
     {
       "team": "Parrot Lounge",
@@ -279,24 +279,24 @@
         "label": "C2"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 4,
       "assists": 0,
       "points": 4,
       "pims": 0,
-      "points_per_game": 0.5,
+      "points_per_game": 0.44,
       "rank": {
-        "pct": 18.0,
-        "rank": 75,
+        "pct": 7.2,
+        "rank": 91,
         "of": 98,
-        "division_avg_ppg": 1.05,
+        "division_avg_ppg": 1.11,
         "peers": "all skaters"
       },
       "first_date": "2026-09-21",
-      "last_date": "2026-11-29",
+      "last_date": "2026-11-30",
       "graded": true,
-      "rung": 2.52,
-      "weight": 8.0
+      "rung": 2.36,
+      "weight": 9.0
     },
     {
       "team": "Motorboatin' Joes",
@@ -358,7 +358,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 1.95,
-      "weight": 8.28
+      "weight": 8.27
     },
     {
       "team": "Parrot Lounge",
@@ -420,7 +420,7 @@
       "last_date": "2026-05-21",
       "graded": true,
       "rung": 1.57,
-      "weight": 6.67
+      "weight": 6.66
     },
     {
       "team": "Parrot Lounge",
@@ -451,7 +451,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 2.63,
-      "weight": 7.57
+      "weight": 7.56
     },
     {
       "team": "FLs Bar and Lounge",
@@ -482,7 +482,7 @@
       "last_date": "2026-01-28",
       "graded": true,
       "rung": 2.28,
-      "weight": 9.73
+      "weight": 9.72
     },
     {
       "team": "Parrot Lounge",
@@ -513,7 +513,7 @@
       "last_date": "2026-02-05",
       "graded": true,
       "rung": 2.93,
-      "weight": 8.3
+      "weight": 8.29
     },
     {
       "team": "FLs Bar and Lounge",
@@ -544,7 +544,7 @@
       "last_date": "2025-09-18",
       "graded": true,
       "rung": 2.22,
-      "weight": 9.91
+      "weight": 9.9
     },
     {
       "team": "Parrot Lounge",
@@ -575,7 +575,7 @@
       "last_date": "2025-09-15",
       "graded": true,
       "rung": 2.5,
-      "weight": 9.22
+      "weight": 9.21
     },
     {
       "team": "FLs Bar and Lounge",
@@ -606,7 +606,7 @@
       "last_date": "2025-05-19",
       "graded": true,
       "rung": 1.92,
-      "weight": 8.82
+      "weight": 8.81
     },
     {
       "team": "Parrot Lounge",
@@ -637,7 +637,7 @@
       "last_date": "2025-05-21",
       "graded": true,
       "rung": 2.77,
-      "weight": 8.25
+      "weight": 8.24
     },
     {
       "team": "FLs Bar and Lounge",
@@ -2876,6 +2876,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": 9076,
+      "team": "Parrot Lounge",
+      "opponent": "Backdoor Bandits",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C2",
+      "tier": "C2",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -2889,16 +2904,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-16",
-    "last_date": "2026-11-29",
-    "days": 804,
+    "last_date": "2026-11-30",
+    "days": 805,
     "seasons": 7
   },
   "league_mix": {
-    "games": 147,
+    "games": 148,
     "our_league_pct": 100,
     "d_pct": 2,
     "by_league": {
-      "BH Adult": 147
+      "BH Adult": 148
     }
   },
   "vs_us": {

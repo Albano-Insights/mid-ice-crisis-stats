@@ -3,14 +3,14 @@
   "name": "Eric McAlpin",
   "is_ours": true,
   "caliber": {
-    "score": 2.15,
+    "score": 2.14,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 78,
-    "graded_stints": 9,
+    "graded_gp": 81,
+    "graded_stints": 10,
     "confidence": "high",
-    "base_score": 2.4,
+    "base_score": 2.39,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.25,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 2.14,
-      "earlier": 2.98,
-      "delta": -0.84,
+      "earlier": 2.93,
+      "delta": -0.79,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.85,
+    "gap": -0.86,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid C3 (high confidence): 0.38 P/GP in C1 (46th pct over 8 GP); 0.25 P/GP in C2 (16th pct over 52 GP); 0.25 P/GP in D (33rd pct over 4 GP); 0.67 P/GP in C4 (56th pct over 6 GP); 0.45 P/GP in B/C (24th pct over 11 GP). Adjustments: -0.25 with-vs-without (-0.20 goal diff/game dressed vs +2.75 without). Trajectory: fading (2.98 \u2192 2.14). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid C3 (high confidence): 0.38 P/GP in C1 (46th pct over 8 GP); 0.25 P/GP in C2 (15th pct over 53 GP); 0.25 P/GP in D (33rd pct over 4 GP); 0.67 P/GP in C4 (56th pct over 6 GP); 0.45 P/GP in B/C (24th pct over 11 GP). Adjustments: -0.25 with-vs-without (-0.20 goal diff/game dressed vs +2.75 without). Trajectory: fading (2.93 \u2192 2.14). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Mid Ice Crisis",
@@ -85,10 +85,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 4,
+      "goals": 3,
       "assists": 0,
-      "points": 4,
-      "points_per_game": 0.8
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
@@ -99,13 +99,13 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 8,
+      "goals": 7,
       "assists": 0,
-      "points": 8,
-      "points_per_game": 0.4
+      "points": 7,
+      "points_per_game": 0.35
     },
     "All": {
-      "gp": 85,
+      "gp": 86,
       "goals": 18,
       "assists": 10,
       "points": 28,
@@ -115,7 +115,6 @@
   "trend": {
     "sparkline": [
       0,
-      0,
       1,
       0,
       0,
@@ -123,13 +122,14 @@
       0,
       3,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,11.3 L 20.0,16.0 L 26.7,16.0 L 33.3,11.3 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,11.3 L 13.3,16.0 L 20.0,16.0 L 26.7,11.3 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.75,
-      "label": "+0.75/gm"
+      "direction": "steady",
+      "value": 0.25,
+      "label": "steady"
     }
   },
   "levels": [
@@ -175,13 +175,13 @@
     },
     {
       "tier": "C2",
-      "gp": 52,
+      "gp": 53,
       "goals": 8,
       "assists": 5,
       "points": 13,
       "points_per_game": 0.25,
-      "division_avg_ppg": 0.84,
-      "pct": 15.6
+      "division_avg_ppg": 0.86,
+      "pct": 14.7
     },
     {
       "tier": "C1",
@@ -285,7 +285,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 10,
+      "gp": 11,
       "points": 5,
       "goals": 5,
       "assists": 0,
@@ -295,7 +295,7 @@
         "Underdawgs C3 (Adult C3 Lower)",
         "Skateful Dead (Adult C4)"
       ],
-      "points_per_game": 0.5
+      "points_per_game": 0.45
     }
   ],
   "stints": [
@@ -334,16 +334,24 @@
         "label": "C2"
       },
       "is_us": false,
-      "gp": 2,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "pims": 0,
       "points_per_game": 0.0,
-      "rank": null,
+      "rank": {
+        "pct": 0.0,
+        "rank": 98,
+        "of": 98,
+        "division_avg_ppg": 1.11,
+        "peers": "all skaters"
+      },
       "first_date": "2026-10-05",
-      "last_date": "2026-11-09",
-      "graded": false
+      "last_date": "2026-11-30",
+      "graded": true,
+      "rung": 2.25,
+      "weight": 3.0
     },
     {
       "team": "Underdawgs C3",
@@ -397,7 +405,7 @@
       "last_date": "2026-10-28",
       "graded": true,
       "rung": 1.59,
-      "weight": 5.88
+      "weight": 5.81
     },
     {
       "team": "Underdawgs C3",
@@ -451,7 +459,7 @@
       "last_date": "2026-08-19",
       "graded": true,
       "rung": 0.75,
-      "weight": 2.75
+      "weight": 2.72
     },
     {
       "team": "Underdawgs C2",
@@ -482,7 +490,7 @@
       "last_date": "2026-08-24",
       "graded": true,
       "rung": 2.49,
-      "weight": 5.52
+      "weight": 5.47
     },
     {
       "team": "Underdawgs C2",
@@ -513,7 +521,7 @@
       "last_date": "2026-05-18",
       "graded": true,
       "rung": 2.0,
-      "weight": 10.07
+      "weight": 9.96
     },
     {
       "team": "Underdawgs C3",
@@ -567,7 +575,7 @@
       "last_date": "2026-01-26",
       "graded": true,
       "rung": 2.77,
-      "weight": 8.3
+      "weight": 8.21
     },
     {
       "team": "Underdawgs C2",
@@ -598,7 +606,7 @@
       "last_date": "2025-09-08",
       "graded": true,
       "rung": 2.0,
-      "weight": 6.6
+      "weight": 6.54
     },
     {
       "team": "Underdawgs C2",
@@ -629,7 +637,7 @@
       "last_date": "2025-05-18",
       "graded": true,
       "rung": 2.03,
-      "weight": 6.53
+      "weight": 6.46
     },
     {
       "team": "Rampage",
@@ -660,7 +668,7 @@
       "last_date": "2024-11-22",
       "graded": true,
       "rung": 3.94,
-      "weight": 4.01
+      "weight": 3.97
     },
     {
       "team": "Rampage",
@@ -691,7 +699,7 @@
       "last_date": "2024-08-21",
       "graded": true,
       "rung": 4.12,
-      "weight": 5.05
+      "weight": 5.0
     }
   ],
   "log": [
@@ -1969,6 +1977,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": 9074,
+      "team": "Underdawgs C2",
+      "opponent": "Ice Clowns",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C2",
+      "tier": "C2",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": "F",
@@ -1986,16 +2009,16 @@
   ],
   "tenure": {
     "first_date": "2024-05-01",
-    "last_date": "2026-11-19",
-    "days": 932,
+    "last_date": "2026-11-30",
+    "days": 943,
     "seasons": 8
   },
   "league_mix": {
-    "games": 85,
+    "games": 86,
     "our_league_pct": 100,
     "d_pct": 5,
     "by_league": {
-      "BH Adult": 85
+      "BH Adult": 86
     }
   },
   "vs_us": null,

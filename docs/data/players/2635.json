@@ -3,14 +3,14 @@
   "name": "Allan Mendlowitz",
   "is_ours": false,
   "caliber": {
-    "score": 2.06,
+    "score": 2.05,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 106,
-    "graded_stints": 13,
+    "graded_gp": 97,
+    "graded_stints": 12,
     "confidence": "high",
-    "base_score": 1.66,
+    "base_score": 1.65,
     "persistence_bonus": 0.3,
     "seasons_at_top_tier": 4,
     "wowy_adjustment": 0.101,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.6,
-      "earlier": 1.78,
-      "delta": -0.18,
+      "earlier": 1.82,
+      "delta": -0.21,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.19,
+    "gap": -0.2,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 0.47 P/GP in C3 (34th pct over 57 GP); 1.31 P/GP in D (85th pct over 51 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.10 with-vs-without (+2.04 goal diff/game dressed vs +1.23 without). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 0.47 P/GP in C3 (35th pct over 58 GP); 1.15 P/GP in D (82nd pct over 39 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.10 with-vs-without (+2.04 goal diff/game dressed vs +1.23 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -75,16 +75,16 @@
     "L5": {
       "gp": 5,
       "goals": 1,
-      "assists": 4,
-      "points": 5,
-      "points_per_game": 1.0
+      "assists": 1,
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
       "goals": 3,
-      "assists": 7,
-      "points": 10,
-      "points_per_game": 1.0
+      "assists": 6,
+      "points": 9,
+      "points_per_game": 0.9
     },
     "L20": {
       "gp": 20,
@@ -94,11 +94,11 @@
       "points_per_game": 0.65
     },
     "All": {
-      "gp": 108,
+      "gp": 109,
       "goals": 51,
       "assists": 43,
       "points": 94,
-      "points_per_game": 0.87
+      "points_per_game": 0.86
     }
   },
   "trend": {
@@ -107,40 +107,40 @@
       1,
       1,
       1,
-      1,
       3,
       1,
+      0,
       0,
       1,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,11.3 L 13.3,11.3 L 20.0,11.3 L 26.7,11.3 L 33.3,2.0 L 40.0,11.3 L 46.7,16.0 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,11.3 L 13.3,11.3 L 20.0,11.3 L 26.7,2.0 L 33.3,11.3 L 40.0,16.0 L 46.7,16.0 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.05,
-      "label": "steady"
+      "direction": "cold",
+      "value": -1.05,
+      "label": "-1.05/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 51,
-      "goals": 39,
-      "assists": 28,
-      "points": 67,
-      "points_per_game": 1.31,
-      "division_avg_ppg": 0.61,
-      "pct": 85.1
+      "gp": 39,
+      "goals": 25,
+      "assists": 20,
+      "points": 45,
+      "points_per_game": 1.15,
+      "division_avg_ppg": 0.62,
+      "pct": 81.8
     },
     {
       "tier": "C3",
-      "gp": 57,
+      "gp": 58,
       "goals": 12,
       "assists": 15,
       "points": 27,
       "points_per_game": 0.47,
       "division_avg_ppg": 0.8,
-      "pct": 34.5
+      "pct": 34.8
     }
   ],
   "seasons": [
@@ -152,7 +152,7 @@
       "goals": 3,
       "assists": 0,
       "teams": [
-        "Ice Dogs (Adult D)"
+        "Ice Dogs D (Fall 2024)"
       ],
       "points_per_game": 1.5
     },
@@ -164,7 +164,7 @@
       "goals": 11,
       "assists": 8,
       "teams": [
-        "Ice Dogs (Adult D)"
+        "Ice Dogs D (Spring 2025)"
       ],
       "points_per_game": 1.9
     },
@@ -224,7 +224,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 15,
+      "gp": 16,
       "points": 12,
       "goals": 4,
       "assists": 8,
@@ -233,7 +233,7 @@
         "Hockers (Adult C3 Upper)",
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 0.8
+      "points_per_game": 0.75
     }
   ],
   "stints": [
@@ -249,24 +249,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 5,
+      "gp": 6,
       "goals": 0,
       "assists": 4,
       "points": 4,
       "pims": 6,
-      "points_per_game": 0.8,
+      "points_per_game": 0.67,
       "rank": {
-        "pct": 58.4,
-        "rank": 32,
-        "of": 78,
-        "division_avg_ppg": 0.78,
+        "pct": 57.5,
+        "rank": 35,
+        "of": 81,
+        "division_avg_ppg": 0.75,
         "peers": "all skaters"
       },
       "first_date": "2026-10-11",
-      "last_date": "2026-11-01",
+      "last_date": "2026-11-07",
       "graded": true,
-      "rung": 1.88,
-      "weight": 4.91
+      "rung": 1.86,
+      "weight": 5.92
     },
     {
       "team": "Hockers",
@@ -610,16 +610,12 @@
       "weight": 8.65
     },
     {
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "season_label": "Spring 2025",
-      "season_id": 8,
-      "league_label": "ID Adult",
-      "level_label": "Adult D",
-      "tier": {
-        "name": "D",
-        "rung": 1.0,
-        "label": "D"
-      },
+      "season_id": null,
+      "league_label": null,
+      "level_label": null,
+      "tier": null,
       "is_us": false,
       "gp": 10,
       "goals": 11,
@@ -627,30 +623,18 @@
       "points": 19,
       "pims": 6,
       "points_per_game": 1.9,
-      "rank": {
-        "pct": 97.8,
-        "rank": 3,
-        "of": 93,
-        "division_avg_ppg": 0.57,
-        "peers": "all skaters"
-      },
+      "rank": null,
       "first_date": "2025-04-27",
       "last_date": "2025-08-31",
-      "graded": true,
-      "rung": 1.72,
-      "weight": 6.54
+      "graded": false
     },
     {
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "season_label": "Fall 2024",
-      "season_id": 6,
-      "league_label": "ID Adult",
-      "level_label": "Adult D",
-      "tier": {
-        "name": "D",
-        "rung": 1.0,
-        "label": "D"
-      },
+      "season_id": null,
+      "league_label": null,
+      "level_label": null,
+      "tier": null,
       "is_us": false,
       "gp": 2,
       "goals": 3,
@@ -668,12 +652,12 @@
     {
       "date": "2025-03-09",
       "game_id": 1942,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Sharknado",
       "season_label": "Fall 2024",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 1,
       "assists": 0,
@@ -683,12 +667,12 @@
     {
       "date": "2025-03-16",
       "game_id": 1967,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "AlliBladers",
       "season_label": "Fall 2024",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 2,
       "assists": 0,
@@ -698,12 +682,12 @@
     {
       "date": "2025-04-27",
       "game_id": 2173,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Tusken Skaters C3",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 0,
       "assists": 0,
@@ -713,12 +697,12 @@
     {
       "date": "2025-05-04",
       "game_id": 2203,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Shark Attack",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 1,
       "assists": 1,
@@ -728,12 +712,12 @@
     {
       "date": "2025-05-18",
       "game_id": 2245,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Tusken Skaters C3",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 2,
       "assists": 0,
@@ -743,12 +727,12 @@
     {
       "date": "2025-05-25",
       "game_id": 2262,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Panthers Warriors D",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 5,
       "assists": 1,
@@ -758,12 +742,12 @@
     {
       "date": "2025-06-01",
       "game_id": 2300,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Fire Truck Club",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 0,
       "assists": 3,
@@ -773,12 +757,12 @@
     {
       "date": "2025-06-15",
       "game_id": 2346,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Tusken Skaters C3",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 0,
       "assists": 0,
@@ -818,12 +802,12 @@
     {
       "date": "2025-06-22",
       "game_id": 2364,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Panthers Warriors D",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 1,
       "assists": 0,
@@ -848,12 +832,12 @@
     {
       "date": "2025-07-06",
       "game_id": 2402,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Shark Attack",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 0,
       "assists": 1,
@@ -878,12 +862,12 @@
     {
       "date": "2025-07-20",
       "game_id": 2431,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Tusken Skaters C3",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 1,
       "assists": 1,
@@ -998,12 +982,12 @@
     {
       "date": "2025-08-31",
       "game_id": 3565,
-      "team": "Ice Dogs",
+      "team": "Ice Dogs D",
       "opponent": "Fire Truck Club",
       "season_label": "Spring 2025",
-      "level_label": "Adult D",
-      "tier": "D",
-      "league_label": "ID Adult",
+      "level_label": null,
+      "tier": null,
+      "league_label": null,
       "is_us": false,
       "goals": 1,
       "assists": 1,
@@ -2241,6 +2225,21 @@
       "pims": 0
     },
     {
+      "date": "2026-11-07",
+      "game_id": 8983,
+      "team": "Oathe HC C3",
+      "opponent": "Screaming Eagles",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
       "date": "2026-11-08",
       "game_id": 8988,
       "team": "Oathe HC D",
@@ -2289,7 +2288,7 @@
   "position": null,
   "teams": [
     "Hockers",
-    "Ice Dogs",
+    "Ice Dogs D",
     "Mighty Schmucks",
     "Oathe HC C3",
     "Oathe HC D"
@@ -2305,12 +2304,12 @@
     "seasons": 7
   },
   "league_mix": {
-    "games": 108,
+    "games": 109,
     "our_league_pct": 89,
-    "d_pct": 47,
+    "d_pct": 36,
     "by_league": {
-      "BH Adult": 96,
-      "ID Adult": 12
+      "BH Adult": 97,
+      "Other / tournaments": 12
     }
   },
   "vs_us": {
