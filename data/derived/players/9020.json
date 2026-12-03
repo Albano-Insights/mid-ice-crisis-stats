@@ -3,14 +3,14 @@
   "name": "Ryan Smith",
   "is_ours": true,
   "caliber": {
-    "score": 1.27,
+    "score": 1.26,
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 19,
+    "graded_gp": 20,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 1.27,
+    "base_score": 1.26,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
@@ -22,18 +22,18 @@
       "swing": null
     },
     "trajectory": {
-      "recent": 1.15,
-      "earlier": 1.37,
-      "delta": -0.22,
+      "recent": 1.37,
+      "earlier": 1.15,
+      "delta": 0.22,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.23,
+    "gap": -0.24,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (medium confidence): 0.80 P/GP in D (58th pct over 10 GP); 0.30 P/GP in C4 (26th pct over 10 GP). Right where the numbers say they belong.",
+  "verdict": "Top-end D (medium confidence): 0.80 P/GP in D (58th pct over 10 GP); 0.27 P/GP in C4 (27th pct over 11 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Ice Dogs",
@@ -75,9 +75,9 @@
     "L5": {
       "gp": 5,
       "goals": 2,
-      "assists": 3,
-      "points": 5,
-      "points_per_game": 1.0
+      "assists": 1,
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
@@ -88,22 +88,21 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 7,
+      "goals": 6,
       "assists": 4,
-      "points": 11,
-      "points_per_game": 0.55
+      "points": 10,
+      "points_per_game": 0.5
     },
     "All": {
-      "gp": 20,
+      "gp": 21,
       "goals": 7,
       "assists": 4,
       "points": 11,
-      "points_per_game": 0.55
+      "points_per_game": 0.52
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       1,
@@ -112,25 +111,26 @@
       1,
       1,
       1,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,9.0 L 33.3,2.0 L 40.0,9.0 L 46.7,9.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,9.0 L 20.0,9.0 L 26.7,2.0 L 33.3,9.0 L 40.0,9.0 L 46.7,9.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.65,
-      "label": "+0.65/gm"
+      "direction": "steady",
+      "value": -0.15,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 10,
+      "gp": 11,
       "goals": 2,
       "assists": 1,
       "points": 3,
-      "points_per_game": 0.3,
-      "division_avg_ppg": 0.77,
-      "pct": 26.4
+      "points_per_game": 0.27,
+      "division_avg_ppg": 0.78,
+      "pct": 26.7
     },
     {
       "tier": "D",
@@ -147,7 +147,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 20,
+      "gp": 21,
       "points": 11,
       "goals": 7,
       "assists": 4,
@@ -156,7 +156,7 @@
         "Skateful Dead (Adult C4)",
         "Mid Ice Crisis (Adult D1)"
       ],
-      "points_per_game": 0.55
+      "points_per_game": 0.52
     }
   ],
   "stints": [
@@ -195,24 +195,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 9,
+      "gp": 10,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 0,
-      "points_per_game": 0.33,
+      "points_per_game": 0.3,
       "rank": {
-        "pct": 26.4,
-        "rank": 68,
-        "of": 92,
-        "division_avg_ppg": 0.77,
+        "pct": 26.7,
+        "rank": 67,
+        "of": 91,
+        "division_avg_ppg": 0.78,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-02",
       "graded": true,
       "rung": 1.15,
-      "weight": 8.91
+      "weight": 10.0
     },
     {
       "team": "Mid Ice Crisis",
@@ -243,7 +243,7 @@
       "last_date": "2026-12-01",
       "graded": true,
       "rung": 1.37,
-      "weight": 10.0
+      "weight": 9.99
     }
   ],
   "log": [
@@ -546,6 +546,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": 9090,
+      "team": "Skateful Dead",
+      "opponent": "Mighty Schmucks",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": "F",
@@ -559,16 +574,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-17",
-    "last_date": "2026-12-01",
-    "days": 75,
+    "last_date": "2026-12-02",
+    "days": 76,
     "seasons": 1
   },
   "league_mix": {
-    "games": 20,
+    "games": 21,
     "our_league_pct": 100,
-    "d_pct": 50,
+    "d_pct": 48,
     "by_league": {
-      "BH Adult": 20
+      "BH Adult": 21
     }
   },
   "vs_us": null,

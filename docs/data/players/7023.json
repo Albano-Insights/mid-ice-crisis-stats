@@ -3,14 +3,14 @@
   "name": "Perry Mayer",
   "is_ours": true,
   "caliber": {
-    "score": 1.07,
+    "score": 1.06,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 28,
+    "graded_gp": 29,
     "graded_stints": 4,
     "confidence": "medium",
-    "base_score": 0.92,
+    "base_score": 0.91,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": null,
@@ -22,18 +22,18 @@
       "swing": null
     },
     "trajectory": {
-      "recent": 1.1,
-      "earlier": 0.6,
-      "delta": 0.5,
-      "direction": "rising"
+      "recent": 0.92,
+      "earlier": 0.93,
+      "delta": -0.01,
+      "direction": "flat"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.68,
+    "gap": -0.69,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid D (medium confidence): 0.27 P/GP in C3 (14th pct over 11 GP); 0.33 P/GP in D (7th pct over 9 GP); 0.22 P/GP in C4 (15th pct over 9 GP). Adjustments: +0.15 for 2 seasons kept at their top level. Trajectory: rising (0.60 \u2192 1.10). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid D (medium confidence): 0.27 P/GP in C3 (14th pct over 11 GP); 0.33 P/GP in D (7th pct over 9 GP); 0.20 P/GP in C4 (12th pct over 10 GP). Adjustments: +0.15 for 2 seasons kept at their top level. Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "FLs Bar and Lounge",
@@ -82,9 +82,9 @@
     "L10": {
       "gp": 10,
       "goals": 1,
-      "assists": 4,
-      "points": 5,
-      "points_per_game": 0.5
+      "assists": 3,
+      "points": 4,
+      "points_per_game": 0.4
     },
     "L20": {
       "gp": 20,
@@ -94,16 +94,15 @@
       "points_per_game": 0.25
     },
     "All": {
-      "gp": 29,
+      "gp": 30,
       "goals": 1,
       "assists": 7,
       "points": 8,
-      "points_per_game": 0.28
+      "points_per_game": 0.27
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       2,
       0,
@@ -112,25 +111,26 @@
       1,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,9.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -0.65,
-      "label": "-0.65/gm"
+      "direction": "steady",
+      "value": -0.45,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 9,
+      "gp": 10,
       "goals": 0,
       "assists": 2,
       "points": 2,
-      "points_per_game": 0.22,
-      "division_avg_ppg": 0.77,
-      "pct": 15.4
+      "points_per_game": 0.2,
+      "division_avg_ppg": 0.78,
+      "pct": 12.2
     },
     {
       "tier": "D",
@@ -181,7 +181,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 19,
+      "gp": 20,
       "points": 5,
       "goals": 1,
       "assists": 4,
@@ -190,7 +190,7 @@
         "Skateful Dead (Adult C4)",
         "Mid Ice Crisis (Adult D1)"
       ],
-      "points_per_game": 0.26
+      "points_per_game": 0.25
     }
   ],
   "stints": [
@@ -229,24 +229,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 9,
+      "gp": 10,
       "goals": 0,
       "assists": 2,
       "points": 2,
       "pims": 6,
-      "points_per_game": 0.22,
+      "points_per_game": 0.2,
       "rank": {
-        "pct": 15.4,
-        "rank": 78,
-        "of": 92,
-        "division_avg_ppg": 0.77,
+        "pct": 12.2,
+        "rank": 79,
+        "of": 91,
+        "division_avg_ppg": 0.78,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-02",
       "graded": true,
-      "rung": 0.98,
-      "weight": 8.91
+      "rung": 0.93,
+      "weight": 10.0
     },
     {
       "team": "Mid Ice Crisis",
@@ -277,7 +277,7 @@
       "last_date": "2026-12-01",
       "graded": true,
       "rung": 0.6,
-      "weight": 9.0
+      "weight": 8.99
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -339,7 +339,7 @@
       "last_date": "2026-05-17",
       "graded": true,
       "rung": 1.67,
-      "weight": 2.49
+      "weight": 2.48
     }
   ],
   "log": [
@@ -777,6 +777,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": 9090,
+      "team": "Skateful Dead",
+      "opponent": "Mighty Schmucks",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": "D",
@@ -791,16 +806,16 @@
   ],
   "tenure": {
     "first_date": "2026-04-01",
-    "last_date": "2026-12-01",
-    "days": 244,
+    "last_date": "2026-12-02",
+    "days": 245,
     "seasons": 3
   },
   "league_mix": {
-    "games": 29,
+    "games": 30,
     "our_league_pct": 100,
-    "d_pct": 31,
+    "d_pct": 30,
     "by_league": {
-      "BH Adult": 29
+      "BH Adult": 30
     }
   },
   "vs_us": null,

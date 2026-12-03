@@ -3,14 +3,14 @@
   "name": "Jake Gross",
   "is_ours": true,
   "caliber": {
-    "score": 1.22,
+    "score": 1.21,
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 62,
+    "graded_gp": 63,
     "graded_stints": 7,
     "confidence": "high",
-    "base_score": 1.32,
+    "base_score": 1.31,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": -0.25,
@@ -22,18 +22,18 @@
       "swing": -2.45
     },
     "trajectory": {
-      "recent": 1.37,
-      "earlier": 1.28,
-      "delta": 0.08,
+      "recent": 1.31,
+      "earlier": 1.4,
+      "delta": -0.09,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -1.03,
+    "gap": -1.04,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Top-end D (high confidence): 0.29 P/GP in C3 (16th pct over 55 GP); 0.20 P/GP in D (2nd pct over 5 GP); 0.33 P/GP in C4 (26th pct over 3 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.25 with-vs-without (-1.80 goal diff/game dressed vs +0.65 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end D (high confidence): 0.29 P/GP in C3 (16th pct over 55 GP); 0.20 P/GP in D (2nd pct over 5 GP); 0.25 P/GP in C4 (20th pct over 4 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.25 with-vs-without (-1.80 goal diff/game dressed vs +0.65 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Mid Ice Crisis",
@@ -75,9 +75,9 @@
     "L5": {
       "gp": 5,
       "goals": 0,
-      "assists": 2,
-      "points": 2,
-      "points_per_game": 0.4
+      "assists": 1,
+      "points": 1,
+      "points_per_game": 0.2
     },
     "L10": {
       "gp": 10,
@@ -94,11 +94,11 @@
       "points_per_game": 0.3
     },
     "All": {
-      "gp": 63,
+      "gp": 64,
       "goals": 4,
       "assists": 14,
       "points": 18,
-      "points_per_game": 0.29
+      "points_per_game": 0.28
     }
   },
   "trend": {
@@ -106,31 +106,31 @@
       0,
       0,
       0,
-      0,
       1,
       1,
       0,
       0,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.2,
+      "value": -0.2,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 1,
       "points": 1,
-      "points_per_game": 0.33,
-      "division_avg_ppg": 0.77,
-      "pct": 26.4
+      "points_per_game": 0.25,
+      "division_avg_ppg": 0.78,
+      "pct": 20.0
     },
     {
       "tier": "D",
@@ -206,7 +206,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 11,
+      "gp": 12,
       "points": 3,
       "goals": 0,
       "assists": 3,
@@ -215,7 +215,7 @@
         "Globo Gym King Cobras C3 (Adult C3 Upper)",
         "Skateful Dead (Adult C4)"
       ],
-      "points_per_game": 0.27
+      "points_per_game": 0.25
     }
   ],
   "stints": [
@@ -279,7 +279,7 @@
       "last_date": "2026-10-21",
       "graded": true,
       "rung": 1.76,
-      "weight": 3.85
+      "weight": 3.84
     },
     {
       "team": "Skateful Dead",
@@ -293,24 +293,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 1,
       "points": 1,
       "pims": 2,
-      "points_per_game": 0.33,
+      "points_per_game": 0.25,
       "rank": {
-        "pct": 26.4,
-        "rank": 68,
-        "of": 92,
-        "division_avg_ppg": 0.77,
+        "pct": 20.0,
+        "rank": 69,
+        "of": 91,
+        "division_avg_ppg": 0.78,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-10-18",
+      "last_date": "2026-12-02",
       "graded": true,
-      "rung": 1.15,
-      "weight": 2.88
+      "rung": 1.05,
+      "weight": 4.0
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -341,7 +341,7 @@
       "last_date": "2026-08-26",
       "graded": true,
       "rung": 1.09,
-      "weight": 8.21
+      "weight": 8.2
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -372,7 +372,7 @@
       "last_date": "2026-05-27",
       "graded": true,
       "rung": 1.31,
-      "weight": 12.55
+      "weight": 12.54
     },
     {
       "team": "AlliBladers",
@@ -426,7 +426,7 @@
       "last_date": "2026-02-04",
       "graded": true,
       "rung": 1.55,
-      "weight": 9.78
+      "weight": 9.77
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -457,7 +457,7 @@
       "last_date": "2025-09-03",
       "graded": true,
       "rung": 1.5,
-      "weight": 9.1
+      "weight": 9.09
     }
   ],
   "log": [
@@ -1405,6 +1405,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": 9090,
+      "team": "Skateful Dead",
+      "opponent": "Mighty Schmucks",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": "D",
@@ -1420,16 +1435,16 @@
   ],
   "tenure": {
     "first_date": "2025-06-08",
-    "last_date": "2026-12-01",
-    "days": 541,
+    "last_date": "2026-12-02",
+    "days": 542,
     "seasons": 5
   },
   "league_mix": {
-    "games": 63,
+    "games": 64,
     "our_league_pct": 100,
     "d_pct": 8,
     "by_league": {
-      "BH Adult": 63
+      "BH Adult": 64
     }
   },
   "vs_us": null,
