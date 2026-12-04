@@ -3,14 +3,14 @@
   "name": "Doris Payer",
   "is_ours": false,
   "caliber": {
-    "score": 1.23,
+    "score": 1.22,
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 32,
+    "graded_gp": 33,
     "graded_stints": 5,
     "confidence": "high",
-    "base_score": 0.84,
+    "base_score": 0.83,
     "persistence_bonus": 0.3,
     "seasons_at_top_tier": 4,
     "wowy_adjustment": 0.096,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.64,
-      "earlier": 1.01,
-      "delta": -0.36,
+      "earlier": 0.98,
+      "delta": -0.34,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.48,
+    "gap": 0.47,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.44 P/GP in D (40th pct over 32 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.10 with-vs-without (-1.35 goal diff/game dressed vs -2.12 without). Trajectory: fading (1.01 \u2192 0.64). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.42 P/GP in D (40th pct over 33 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.10 with-vs-without (-1.35 goal diff/game dressed vs -2.12 without). Trajectory: fading (0.98 \u2192 0.64). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -72,16 +72,15 @@
       "points_per_game": 0.55
     },
     "All": {
-      "gp": 32,
+      "gp": 33,
       "goals": 6,
       "assists": 8,
       "points": 14,
-      "points_per_game": 0.44
+      "points_per_game": 0.42
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       1,
       0,
@@ -90,9 +89,10 @@
       3,
       1,
       1,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,11.3 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,11.3 L 53.3,11.3 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,11.3 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,11.3 L 46.7,11.3 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
       "value": 1.15,
@@ -102,12 +102,12 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 32,
+      "gp": 33,
       "goals": 6,
       "assists": 8,
       "points": 14,
-      "points_per_game": 0.44,
-      "division_avg_ppg": 0.6,
+      "points_per_game": 0.42,
+      "division_avg_ppg": 0.61,
       "pct": 40.2
     }
   ],
@@ -163,14 +163,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-24",
-      "gp": 5,
+      "gp": 6,
       "points": 6,
       "goals": 3,
       "assists": 3,
       "teams": [
         "AlliBladers (Adult D2)"
       ],
-      "points_per_game": 1.2
+      "points_per_game": 1.0
     }
   ],
   "stints": [
@@ -186,24 +186,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 5,
+      "gp": 6,
       "goals": 3,
       "assists": 3,
       "points": 6,
       "pims": 0,
-      "points_per_game": 1.2,
+      "points_per_game": 1.0,
       "rank": {
-        "pct": 85.3,
-        "rank": 12,
+        "pct": 77.3,
+        "rank": 16,
         "of": 76,
-        "division_avg_ppg": 0.63,
+        "division_avg_ppg": 0.64,
         "peers": "all skaters"
       },
       "first_date": "2026-09-24",
-      "last_date": "2026-11-08",
+      "last_date": "2026-12-03",
       "graded": true,
-      "rung": 1.28,
-      "weight": 5.0
+      "rung": 1.16,
+      "weight": 6.0
     },
     {
       "team": "AlliBladers",
@@ -234,7 +234,7 @@
       "last_date": "2026-08-20",
       "graded": true,
       "rung": 0.75,
-      "weight": 2.78
+      "weight": 2.72
     },
     {
       "team": "AlliBladers",
@@ -265,7 +265,7 @@
       "last_date": "2026-05-24",
       "graded": true,
       "rung": 0.99,
-      "weight": 5.97
+      "weight": 5.83
     },
     {
       "team": "AlliBladers",
@@ -296,7 +296,7 @@
       "last_date": "2026-01-25",
       "graded": true,
       "rung": 0.25,
-      "weight": 5.33
+      "weight": 5.21
     },
     {
       "team": "AlliBladers",
@@ -327,7 +327,7 @@
       "last_date": "2025-09-11",
       "graded": true,
       "rung": 0.87,
-      "weight": 6.69
+      "weight": 6.54
     }
   ],
   "log": [
@@ -810,6 +810,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": 9094,
+      "team": "AlliBladers",
+      "opponent": "The Regulars",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -821,16 +836,16 @@
   ],
   "tenure": {
     "first_date": "2025-06-19",
-    "last_date": "2026-11-08",
-    "days": 507,
+    "last_date": "2026-12-03",
+    "days": 532,
     "seasons": 5
   },
   "league_mix": {
-    "games": 32,
+    "games": 33,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 32
+      "BH Adult": 33
     }
   },
   "vs_us": {

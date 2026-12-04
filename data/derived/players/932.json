@@ -7,7 +7,7 @@
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 68,
+    "graded_gp": 69,
     "graded_stints": 7,
     "confidence": "high",
     "base_score": 1.63,
@@ -23,8 +23,8 @@
     },
     "trajectory": {
       "recent": 1.59,
-      "earlier": 1.75,
-      "delta": -0.15,
+      "earlier": 1.74,
+      "delta": -0.14,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": 0.43,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 0.75 P/GP in C3 (54th pct over 32 GP); 1.17 P/GP in D (91st pct over 30 GP); 0.50 P/GP in C4 (39th pct over 6 GP). Adjustments: +0.30 for 3 seasons kept at their top level. Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 0.75 P/GP in C3 (54th pct over 32 GP); 1.17 P/GP in D (91st pct over 30 GP); 0.57 P/GP in C4 (40th pct over 7 GP). Adjustments: +0.30 for 3 seasons kept at their top level. Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Motorboatin' Joes",
@@ -52,36 +52,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
+      "goals": 2,
       "assists": 0,
-      "points": 3,
-      "points_per_game": 0.6
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
-      "goals": 6,
-      "assists": 2,
-      "points": 8,
-      "points_per_game": 0.8
+      "goals": 7,
+      "assists": 0,
+      "points": 7,
+      "points_per_game": 0.7
     },
     "L20": {
       "gp": 20,
-      "goals": 10,
+      "goals": 11,
       "assists": 5,
-      "points": 15,
-      "points_per_game": 0.75
+      "points": 16,
+      "points_per_game": 0.8
     },
     "All": {
-      "gp": 68,
-      "goals": 38,
+      "gp": 69,
+      "goals": 39,
       "assists": 24,
-      "points": 62,
+      "points": 63,
       "points_per_game": 0.91
     }
   },
   "trend": {
     "sparkline": [
-      2,
       0,
       1,
       2,
@@ -90,25 +89,26 @@
       0,
       0,
       0,
+      1,
       1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,9.0 L 20.0,2.0 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,9.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,2.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,9.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.4,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.75,
+      "label": "-0.75/gm"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 6,
-      "goals": 3,
+      "gp": 7,
+      "goals": 4,
       "assists": 0,
-      "points": 3,
-      "points_per_game": 0.5,
+      "points": 4,
+      "points_per_game": 0.57,
       "division_avg_ppg": 0.78,
-      "pct": 38.9
+      "pct": 40.0
     },
     {
       "tier": "D",
@@ -207,14 +207,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 6,
-      "points": 3,
-      "goals": 3,
+      "gp": 7,
+      "points": 4,
+      "goals": 4,
       "assists": 0,
       "teams": [
         "Motorboatin' Joes (Adult C4)"
       ],
-      "points_per_game": 0.5
+      "points_per_game": 0.57
     }
   ],
   "stints": [
@@ -230,24 +230,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 6,
-      "goals": 3,
+      "gp": 7,
+      "goals": 4,
       "assists": 0,
-      "points": 3,
-      "pims": 0,
-      "points_per_game": 0.5,
+      "points": 4,
+      "pims": 2,
+      "points_per_game": 0.57,
       "rank": {
-        "pct": 38.9,
-        "rank": 54,
+        "pct": 40.0,
+        "rank": 55,
         "of": 91,
         "division_avg_ppg": 0.78,
         "peers": "all skaters"
       },
       "first_date": "2026-10-04",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-03",
       "graded": true,
-      "rung": 1.33,
-      "weight": 6.0
+      "rung": 1.35,
+      "weight": 7.0
     },
     {
       "team": "Motorboatin' Joes",
@@ -278,7 +278,7 @@
       "last_date": "2026-08-25",
       "graded": true,
       "rung": 1.64,
-      "weight": 9.2
+      "weight": 9.09
     },
     {
       "team": "Motorboatin' Joes",
@@ -309,7 +309,7 @@
       "last_date": "2026-05-17",
       "graded": true,
       "rung": 1.37,
-      "weight": 8.37
+      "weight": 8.27
     },
     {
       "team": "Motorboatin' Joes",
@@ -340,7 +340,7 @@
       "last_date": "2026-01-22",
       "graded": true,
       "rung": 1.77,
-      "weight": 7.5
+      "weight": 7.41
     },
     {
       "team": "Shark Attack",
@@ -371,7 +371,7 @@
       "last_date": "2025-07-27",
       "graded": true,
       "rung": 1.69,
-      "weight": 5.69
+      "weight": 5.63
     },
     {
       "team": "Shark Attack",
@@ -402,7 +402,7 @@
       "last_date": "2025-02-16",
       "graded": true,
       "rung": 1.52,
-      "weight": 5.97
+      "weight": 5.91
     },
     {
       "team": "Puckaneers",
@@ -433,7 +433,7 @@
       "last_date": "2024-08-29",
       "graded": true,
       "rung": 2.2,
-      "weight": 5.54
+      "weight": 5.48
     }
   ],
   "log": [
@@ -1456,6 +1456,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": 9093,
+      "team": "Motorboatin' Joes",
+      "opponent": "Ice Dogs",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 2
     }
   ],
   "position": null,
@@ -1469,16 +1484,16 @@
   ],
   "tenure": {
     "first_date": "2024-05-07",
-    "last_date": "2026-11-21",
-    "days": 928,
+    "last_date": "2026-12-03",
+    "days": 940,
     "seasons": 7
   },
   "league_mix": {
-    "games": 68,
+    "games": 69,
     "our_league_pct": 71,
-    "d_pct": 44,
+    "d_pct": 43,
     "by_league": {
-      "BH Adult": 48,
+      "BH Adult": 49,
       "ID Adult": 20
     }
   },

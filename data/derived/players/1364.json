@@ -3,14 +3,14 @@
   "name": "Trevor Schmidt",
   "is_ours": false,
   "caliber": {
-    "score": 0.35,
+    "score": 0.36,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 11,
+    "graded_gp": 12,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 0.54,
+    "base_score": 0.55,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.188,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.28,
-      "earlier": 1.17,
-      "delta": -0.89,
+      "earlier": 1.04,
+      "delta": -0.76,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -1.15,
+    "gap": -1.14,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (medium confidence): 0.12 P/GP in D (2nd pct over 8 GP); 0.33 P/GP in C4 (28th pct over 3 GP). Adjustments: -0.19 with-vs-without (+1.25 goal diff/game dressed vs +2.75 without). Trajectory: fading (1.17 \u2192 0.28). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (medium confidence): 0.12 P/GP in D (2nd pct over 8 GP); 0.25 P/GP in C4 (19th pct over 4 GP). Adjustments: -0.19 with-vs-without (+1.25 goal diff/game dressed vs +2.75 without). Trajectory: fading (1.04 \u2192 0.28). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Motorboatin' Joes",
@@ -65,18 +65,18 @@
       "points_per_game": 0.2
     },
     "L20": {
-      "gp": 18,
+      "gp": 19,
       "goals": 3,
       "assists": 2,
       "points": 5,
-      "points_per_game": 0.28
+      "points_per_game": 0.26
     },
     "All": {
-      "gp": 18,
+      "gp": 19,
       "goals": 3,
       "assists": 2,
       "points": 5,
-      "points_per_game": 0.28
+      "points_per_game": 0.26
     }
   },
   "trend": {
@@ -84,15 +84,15 @@
       0,
       0,
       0,
-      0,
       1,
       0,
       0,
       1,
+      0,
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.0,
@@ -102,13 +102,13 @@
   "levels": [
     {
       "tier": "C4",
-      "gp": 3,
+      "gp": 4,
       "goals": 1,
       "assists": 0,
       "points": 1,
-      "points_per_game": 0.33,
+      "points_per_game": 0.25,
       "division_avg_ppg": 0.78,
-      "pct": 27.8
+      "pct": 19.4
     },
     {
       "tier": "D",
@@ -149,14 +149,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-17",
-      "gp": 3,
+      "gp": 4,
       "points": 1,
       "goals": 1,
       "assists": 0,
       "teams": [
         "Motorboatin' Joes (Adult C4)"
       ],
-      "points_per_game": 0.33
+      "points_per_game": 0.25
     }
   ],
   "stints": [
@@ -172,24 +172,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 1,
       "assists": 0,
       "points": 1,
       "pims": 0,
-      "points_per_game": 0.33,
+      "points_per_game": 0.25,
       "rank": {
-        "pct": 27.8,
-        "rank": 66,
+        "pct": 19.4,
+        "rank": 70,
         "of": 91,
         "division_avg_ppg": 0.78,
         "peers": "all skaters"
       },
       "first_date": "2026-10-17",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-03",
       "graded": true,
-      "rung": 1.17,
-      "weight": 3.0
+      "rung": 1.04,
+      "weight": 4.0
     },
     {
       "team": "Motorboatin' Joes",
@@ -220,7 +220,7 @@
       "last_date": "2026-08-22",
       "graded": true,
       "rung": 0.28,
-      "weight": 7.34
+      "weight": 7.25
     },
     {
       "team": "Green",
@@ -512,6 +512,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": 9093,
+      "team": "Motorboatin' Joes",
+      "opponent": "Ice Dogs",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -524,16 +539,16 @@
   ],
   "tenure": {
     "first_date": "2024-07-15",
-    "last_date": "2026-11-21",
-    "days": 859,
+    "last_date": "2026-12-03",
+    "days": 871,
     "seasons": 3
   },
   "league_mix": {
-    "games": 18,
+    "games": 19,
     "our_league_pct": 100,
-    "d_pct": 44,
+    "d_pct": 42,
     "by_league": {
-      "BH Adult": 18
+      "BH Adult": 19
     }
   },
   "vs_us": {

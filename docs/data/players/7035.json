@@ -7,7 +7,7 @@
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 28,
+    "graded_gp": 29,
     "graded_stints": 3,
     "confidence": "medium",
     "base_score": 1.53,
@@ -23,8 +23,8 @@
     },
     "trajectory": {
       "recent": 1.44,
-      "earlier": 1.8,
-      "delta": -0.36,
+      "earlier": 1.75,
+      "delta": -0.31,
       "direction": "fading"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.22,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (medium confidence): 0.58 P/GP in C3 (33rd pct over 12 GP); 0.70 P/GP in D (75th pct over 10 GP); 1.00 P/GP in C4 (70th pct over 7 GP). Trajectory: fading (1.80 \u2192 1.44). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (medium confidence): 0.58 P/GP in C3 (33rd pct over 12 GP); 0.70 P/GP in D (75th pct over 10 GP); 0.88 P/GP in C4 (67th pct over 8 GP). Trajectory: fading (1.75 \u2192 1.44). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "FLs Bar and Lounge",
@@ -63,10 +63,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 4,
-      "assists": 2,
-      "points": 6,
-      "points_per_game": 1.2
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
@@ -77,22 +77,21 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 8,
+      "goals": 7,
       "assists": 9,
-      "points": 17,
-      "points_per_game": 0.85
+      "points": 16,
+      "points_per_game": 0.8
     },
     "All": {
-      "gp": 33,
+      "gp": 34,
       "goals": 10,
       "assists": 13,
       "points": 23,
-      "points_per_game": 0.7
+      "points_per_game": 0.68
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       1,
@@ -101,25 +100,26 @@
       0,
       2,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,11.3 L 26.7,11.3 L 33.3,2.0 L 40.0,16.0 L 46.7,6.7 L 53.3,16.0 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,11.3 L 20.0,11.3 L 26.7,2.0 L 33.3,16.0 L 40.0,6.7 L 46.7,16.0 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.95,
-      "label": "+0.95/gm"
+      "direction": "steady",
+      "value": -0.45,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 7,
+      "gp": 8,
       "goals": 4,
       "assists": 3,
       "points": 7,
-      "points_per_game": 1.0,
+      "points_per_game": 0.88,
       "division_avg_ppg": 0.78,
-      "pct": 70.0
+      "pct": 66.7
     },
     {
       "tier": "D",
@@ -182,7 +182,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 8,
+      "gp": 9,
       "points": 8,
       "goals": 5,
       "assists": 3,
@@ -190,7 +190,7 @@
         "FLs Bar and Lounge (Adult C3 Lower)",
         "Motorboatin' Joes (Adult C4)"
       ],
-      "points_per_game": 1.0
+      "points_per_game": 0.89
     }
   ],
   "stints": [
@@ -229,24 +229,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 4,
       "assists": 3,
       "points": 7,
       "pims": 0,
-      "points_per_game": 1.0,
+      "points_per_game": 0.88,
       "rank": {
-        "pct": 70.0,
-        "rank": 24,
+        "pct": 66.7,
+        "rank": 31,
         "of": 91,
         "division_avg_ppg": 0.78,
         "peers": "all skaters"
       },
       "first_date": "2026-10-04",
-      "last_date": "2026-11-08",
+      "last_date": "2026-12-03",
       "graded": true,
-      "rung": 1.8,
-      "weight": 7.0
+      "rung": 1.75,
+      "weight": 8.0
     },
     {
       "team": "South Florida's Finest 3",
@@ -296,7 +296,7 @@
       "last_date": "2026-08-22",
       "graded": true,
       "rung": 1.38,
-      "weight": 9.29
+      "weight": 9.07
     },
     {
       "team": "Motorboatin' Joes",
@@ -327,7 +327,7 @@
       "last_date": "2026-05-24",
       "graded": true,
       "rung": 1.49,
-      "weight": 9.38
+      "weight": 9.16
     }
   ],
   "log": [
@@ -825,6 +825,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": 9093,
+      "team": "Motorboatin' Joes",
+      "opponent": "Ice Dogs",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -838,16 +853,16 @@
   ],
   "tenure": {
     "first_date": "2026-02-26",
-    "last_date": "2026-11-08",
-    "days": 255,
+    "last_date": "2026-12-03",
+    "days": 280,
     "seasons": 4
   },
   "league_mix": {
-    "games": 33,
+    "games": 34,
     "our_league_pct": 88,
-    "d_pct": 30,
+    "d_pct": 29,
     "by_league": {
-      "BH Adult": 29,
+      "BH Adult": 30,
       "Other / tournaments": 4
     }
   },

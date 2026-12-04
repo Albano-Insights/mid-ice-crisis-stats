@@ -3,14 +3,14 @@
   "name": "Daniel Kricheli",
   "is_ours": false,
   "caliber": {
-    "score": 1.4,
+    "score": 1.38,
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 111,
+    "graded_gp": 112,
     "graded_stints": 13,
     "confidence": "high",
-    "base_score": 1.15,
+    "base_score": 1.13,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.25,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.29,
-      "earlier": 0.9,
-      "delta": 0.39,
+      "earlier": 0.89,
+      "delta": 0.41,
       "direction": "rising"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.35,
+    "gap": -0.37,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.60 P/GP in C2 (55th pct over 10 GP); 0.15 P/GP in C3 (16th pct over 39 GP); 0.26 P/GP in D (32nd pct over 62 GP). Adjustments: +0.25 with-vs-without (-1.13 goal diff/game dressed vs -3.18 without). Trajectory: rising (0.90 \u2192 1.29). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.60 P/GP in C2 (55th pct over 10 GP); 0.15 P/GP in C3 (16th pct over 39 GP); 0.25 P/GP in D (32nd pct over 63 GP). Adjustments: +0.25 with-vs-without (-1.13 goal diff/game dressed vs -3.18 without). Trajectory: rising (0.89 \u2192 1.29). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Tusken Skaters C3",
@@ -59,20 +59,20 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 2,
-      "assists": 1,
-      "points": 3,
-      "points_per_game": 0.3
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "points_per_game": 0.1
     },
     "L20": {
       "gp": 20,
-      "goals": 6,
+      "goals": 3,
       "assists": 4,
-      "points": 10,
-      "points_per_game": 0.5
+      "points": 7,
+      "points_per_game": 0.35
     },
     "All": {
-      "gp": 119,
+      "gp": 120,
       "goals": 12,
       "assists": 17,
       "points": 29,
@@ -81,7 +81,6 @@
   },
   "trend": {
     "sparkline": [
-      2,
       0,
       0,
       1,
@@ -90,25 +89,26 @@
       0,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -0.7,
-      "label": "-0.70/gm"
+      "direction": "steady",
+      "value": -0.25,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 62,
+      "gp": 63,
       "goals": 5,
       "assists": 11,
       "points": 16,
-      "points_per_game": 0.26,
+      "points_per_game": 0.25,
       "division_avg_ppg": 0.58,
-      "pct": 31.9
+      "pct": 31.6
     },
     {
       "tier": "C3",
@@ -258,7 +258,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-21",
-      "gp": 3,
+      "gp": 4,
       "points": 0,
       "goals": 0,
       "assists": 0,
@@ -281,7 +281,7 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -291,14 +291,14 @@
         "pct": 12.0,
         "rank": 58,
         "of": 76,
-        "division_avg_ppg": 0.63,
+        "division_avg_ppg": 0.64,
         "peers": "all skaters"
       },
       "first_date": "2026-10-21",
-      "last_date": "2026-11-29",
+      "last_date": "2026-12-03",
       "graded": true,
       "rung": 0.18,
-      "weight": 3.0
+      "weight": 4.0
     },
     {
       "team": "Tusken Skaters C3",
@@ -329,7 +329,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 1.57,
-      "weight": 10.93
+      "weight": 10.89
     },
     {
       "team": "AlliBladers",
@@ -360,7 +360,7 @@
       "last_date": "2026-08-20",
       "graded": true,
       "rung": 1.15,
-      "weight": 5.45
+      "weight": 5.43
     },
     {
       "team": "AlliBladers",
@@ -391,7 +391,7 @@
       "last_date": "2026-05-30",
       "graded": true,
       "rung": 0.4,
-      "weight": 4.2
+      "weight": 4.19
     },
     {
       "team": "Tusken Skaters C3",
@@ -422,7 +422,7 @@
       "last_date": "2026-07-05",
       "graded": true,
       "rung": 2.83,
-      "weight": 8.7
+      "weight": 8.66
     },
     {
       "team": "FLs Bar and Lounge",
@@ -453,7 +453,7 @@
       "last_date": "2026-01-14",
       "graded": true,
       "rung": 1.02,
-      "weight": 2.22
+      "weight": 2.21
     },
     {
       "team": "AlliBladers",
@@ -484,7 +484,7 @@
       "last_date": "2025-12-18",
       "graded": true,
       "rung": 0.25,
-      "weight": 6.48
+      "weight": 6.46
     },
     {
       "team": "Tusken Skaters C3",
@@ -515,7 +515,7 @@
       "last_date": "2026-02-22",
       "graded": true,
       "rung": 1.01,
-      "weight": 7.67
+      "weight": 7.64
     },
     {
       "team": "AlliBladers",
@@ -546,7 +546,7 @@
       "last_date": "2025-09-11",
       "graded": true,
       "rung": 1.04,
-      "weight": 6.56
+      "weight": 6.54
     },
     {
       "team": "Tusken Skaters C3",
@@ -577,7 +577,7 @@
       "last_date": "2025-08-31",
       "graded": true,
       "rung": 0.94,
-      "weight": 6.49
+      "weight": 6.47
     },
     {
       "team": "AlliBladers",
@@ -608,7 +608,7 @@
       "last_date": "2024-12-15",
       "graded": true,
       "rung": 0.33,
-      "weight": 4.57
+      "weight": 4.55
     },
     {
       "team": "Ice Dogs D",
@@ -658,7 +658,7 @@
       "last_date": "2024-12-16",
       "graded": true,
       "rung": 1.16,
-      "weight": 6.1
+      "weight": 6.07
     },
     {
       "team": "FLs Bar and Lounge",
@@ -689,7 +689,7 @@
       "last_date": "2024-08-29",
       "graded": true,
       "rung": 1.08,
-      "weight": 5.96
+      "weight": 5.93
     }
   ],
   "log": [
@@ -2477,6 +2477,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": 9094,
+      "team": "AlliBladers",
+      "opponent": "The Regulars",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -2491,16 +2506,16 @@
   ],
   "tenure": {
     "first_date": "2024-05-16",
-    "last_date": "2026-11-29",
-    "days": 927,
+    "last_date": "2026-12-03",
+    "days": 931,
     "seasons": 11
   },
   "league_mix": {
-    "games": 119,
-    "our_league_pct": 51,
+    "games": 120,
+    "our_league_pct": 52,
     "d_pct": 52,
     "by_league": {
-      "BH Adult": 61,
+      "BH Adult": 62,
       "ID Adult": 50,
       "Other / tournaments": 8
     }

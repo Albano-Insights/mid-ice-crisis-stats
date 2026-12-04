@@ -28,7 +28,7 @@
     "gap": 0.04,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (low confidence): 0.20 P/GP in D (21st pct over 5 GP). Adjustments: +0.23 with-vs-without (-2.00 goal diff/game dressed vs -3.86 without). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (low confidence): 0.17 P/GP in D (21st pct over 6 GP). Adjustments: +0.23 with-vs-without (-2.00 goal diff/game dressed vs -3.86 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -53,25 +53,25 @@
       "points_per_game": 0.2
     },
     "L10": {
-      "gp": 5,
+      "gp": 6,
       "goals": 1,
       "assists": 0,
       "points": 1,
-      "points_per_game": 0.2
+      "points_per_game": 0.17
     },
     "L20": {
-      "gp": 5,
+      "gp": 6,
       "goals": 1,
       "assists": 0,
       "points": 1,
-      "points_per_game": 0.2
+      "points_per_game": 0.17
     },
     "All": {
-      "gp": 5,
+      "gp": 6,
       "goals": 1,
       "assists": 0,
       "points": 1,
-      "points_per_game": 0.2
+      "points_per_game": 0.17
     }
   },
   "trend": {
@@ -80,23 +80,24 @@
       1,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 15.0,2.0 L 30.0,16.0 L 45.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 12.0,2.0 L 24.0,16.0 L 36.0,16.0 L 48.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -0.625,
-      "label": "-0.62/gm"
+      "direction": "steady",
+      "value": -0.417,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 5,
+      "gp": 6,
       "goals": 1,
       "assists": 0,
       "points": 1,
-      "points_per_game": 0.2,
+      "points_per_game": 0.17,
       "division_avg_ppg": 0.52,
       "pct": 20.8
     }
@@ -117,7 +118,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-24",
-      "gp": 1,
+      "gp": 2,
       "points": 0,
       "goals": 0,
       "assists": 0,
@@ -140,7 +141,7 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -148,7 +149,7 @@
       "points_per_game": 0.0,
       "rank": null,
       "first_date": "2026-10-24",
-      "last_date": "2026-10-24",
+      "last_date": "2026-12-03",
       "graded": false
     },
     {
@@ -180,7 +181,7 @@
       "last_date": "2026-08-20",
       "graded": true,
       "rung": 0.56,
-      "weight": 3.76
+      "weight": 3.62
     }
   ],
   "log": [
@@ -258,6 +259,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": 9094,
+      "team": "AlliBladers",
+      "opponent": "The Regulars",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -269,16 +285,16 @@
   ],
   "tenure": {
     "first_date": "2026-07-25",
-    "last_date": "2026-10-24",
-    "days": 91,
+    "last_date": "2026-12-03",
+    "days": 131,
     "seasons": 2
   },
   "league_mix": {
-    "games": 5,
+    "games": 6,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 5
+      "BH Adult": 6
     }
   },
   "vs_us": null,
