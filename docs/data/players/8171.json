@@ -3,37 +3,37 @@
   "name": "Christopher Lee",
   "is_ours": false,
   "caliber": {
-    "score": 1.15,
+    "score": 1.26,
     "tier": "D",
-    "descriptor": "Solid",
-    "label": "Solid D",
-    "graded_gp": 10,
+    "descriptor": "Top-end",
+    "label": "Top-end D",
+    "graded_gp": 11,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 1.16,
+    "base_score": 1.25,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": -0.012,
+    "wowy_adjustment": 0.006,
     "wowy": {
-      "with_diff": -0.7,
+      "with_diff": -0.55,
       "without_diff": -0.6,
-      "with_gp": 10,
+      "with_gp": 11,
       "without_gp": 10,
-      "swing": -0.1
+      "swing": 0.05
     },
     "trajectory": {
       "recent": 1.26,
-      "earlier": 1.07,
-      "delta": 0.19,
+      "earlier": 1.25,
+      "delta": 0.01,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.1,
+    "gap": 0.01,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (medium confidence): 0.60 P/GP in D (52nd pct over 10 GP). Adjustments: -0.01 with-vs-without (-0.70 goal diff/game dressed vs -0.60 without). Right where the numbers say they belong.",
+  "verdict": "Top-end D (medium confidence): 0.64 P/GP in D (58th pct over 11 GP). Adjustments: +0.01 with-vs-without (-0.55 goal diff/game dressed vs -0.60 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Puckaneers",
@@ -52,36 +52,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
+      "goals": 4,
       "assists": 0,
-      "points": 3,
-      "points_per_game": 0.6
+      "points": 4,
+      "points_per_game": 0.8
     },
     "L10": {
       "gp": 10,
-      "goals": 4,
-      "assists": 2,
-      "points": 6,
-      "points_per_game": 0.6
+      "goals": 5,
+      "assists": 0,
+      "points": 5,
+      "points_per_game": 0.5
     },
     "L20": {
-      "gp": 10,
-      "goals": 4,
+      "gp": 11,
+      "goals": 5,
       "assists": 2,
-      "points": 6,
-      "points_per_game": 0.6
+      "points": 7,
+      "points_per_game": 0.64
     },
     "All": {
-      "gp": 10,
-      "goals": 4,
+      "gp": 11,
+      "goals": 5,
       "assists": 2,
-      "points": 6,
-      "points_per_game": 0.6
+      "points": 7,
+      "points_per_game": 0.64
     }
   },
   "trend": {
     "sparkline": [
-      2,
       0,
       0,
       1,
@@ -90,25 +89,26 @@
       1,
       2,
       0,
-      0
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,16.0 L 40.0,9.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,9.0 L 20.0,16.0 L 26.7,16.0 L 33.3,9.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,9.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.1,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.75,
+      "label": "+0.75/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 10,
-      "goals": 4,
+      "gp": 11,
+      "goals": 5,
       "assists": 2,
-      "points": 6,
-      "points_per_game": 0.6,
-      "division_avg_ppg": 0.66,
-      "pct": 52.5
+      "points": 7,
+      "points_per_game": 0.64,
+      "division_avg_ppg": 0.67,
+      "pct": 57.8
     }
   ],
   "seasons": [
@@ -127,14 +127,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
-      "gp": 5,
-      "points": 3,
-      "goals": 3,
+      "gp": 6,
+      "points": 4,
+      "goals": 4,
       "assists": 0,
       "teams": [
         "Puckaneers (Adult D1)"
       ],
-      "points_per_game": 0.6
+      "points_per_game": 0.67
     }
   ],
   "stints": [
@@ -150,24 +150,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 5,
-      "goals": 3,
+      "gp": 6,
+      "goals": 4,
       "assists": 0,
-      "points": 3,
+      "points": 4,
       "pims": 0,
-      "points_per_game": 0.6,
+      "points_per_game": 0.67,
       "rank": {
-        "pct": 37.9,
-        "rank": 56,
-        "of": 92,
-        "division_avg_ppg": 0.8,
+        "pct": 50.0,
+        "rank": 47,
+        "of": 93,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-11-12",
+      "last_date": "2026-12-05",
       "graded": true,
-      "rung": 1.07,
-      "weight": 5.0
+      "rung": 1.25,
+      "weight": 6.0
     },
     {
       "team": "Puckaneers",
@@ -198,7 +198,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 1.26,
-      "weight": 4.65
+      "weight": 4.55
     }
   ],
   "log": [
@@ -351,6 +351,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 9101,
+      "team": "Puckaneers",
+      "opponent": "Fire Truck Club D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -362,16 +377,16 @@
   ],
   "tenure": {
     "first_date": "2026-06-21",
-    "last_date": "2026-11-12",
-    "days": 144,
+    "last_date": "2026-12-05",
+    "days": 167,
     "seasons": 2
   },
   "league_mix": {
-    "games": 10,
+    "games": 11,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 10
+      "BH Adult": 11
     }
   },
   "vs_us": {
@@ -418,20 +433,20 @@
   "situational": {
     "points_by_period": {
       "1": 3,
-      "2": 2,
+      "2": 3,
       "3": 1,
       "OT": 0
     },
     "late_close_points": 1,
     "pp_points": 0,
-    "game_winners": 1
+    "game_winners": 2
   },
   "wowy": {
-    "with_diff": -0.7,
+    "with_diff": -0.55,
     "without_diff": -0.6,
-    "with_gp": 10,
+    "with_gp": 11,
     "without_gp": 10,
-    "swing": -0.1
+    "swing": 0.05
   },
   "plus_minus": null,
   "division_teams_now": [

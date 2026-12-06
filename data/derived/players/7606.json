@@ -3,37 +3,37 @@
   "name": "Zeke Rosenthal",
   "is_ours": false,
   "caliber": {
-    "score": 1.79,
+    "score": 1.78,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 33,
+    "graded_gp": 35,
     "graded_stints": 5,
     "confidence": "high",
     "base_score": 1.65,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
-    "wowy_adjustment": -0.009,
+    "wowy_adjustment": -0.019,
     "wowy": {
-      "with_diff": -0.67,
+      "with_diff": -0.75,
       "without_diff": -0.6,
-      "with_gp": 3,
+      "with_gp": 4,
       "without_gp": 5,
-      "swing": -0.07
+      "swing": -0.15
     },
     "trajectory": {
-      "recent": 1.59,
-      "earlier": 1.82,
-      "delta": -0.23,
-      "direction": "flat"
+      "recent": 1.51,
+      "earlier": 1.9,
+      "delta": -0.39,
+      "direction": "fading"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.46,
+    "gap": -0.47,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (high confidence): 0.36 P/GP in C3 (21st pct over 25 GP); 1.00 P/GP in D (73rd pct over 3 GP); 1.00 P/GP in C4 (71st pct over 5 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.01 with-vs-without (-0.67 goal diff/game dressed vs -0.60 without). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (high confidence): 0.35 P/GP in C3 (21st pct over 26 GP); 1.00 P/GP in D (74th pct over 4 GP); 1.00 P/GP in C4 (71st pct over 5 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.02 with-vs-without (-0.75 goal diff/game dressed vs -0.60 without). Trajectory: fading (1.90 \u2192 1.51). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club D",
@@ -74,10 +74,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
-      "assists": 3,
-      "points": 6,
-      "points_per_game": 1.2
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
@@ -88,23 +88,21 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 8,
+      "goals": 7,
       "assists": 5,
-      "points": 13,
-      "points_per_game": 0.65
+      "points": 12,
+      "points_per_game": 0.6
     },
     "All": {
-      "gp": 33,
-      "goals": 10,
+      "gp": 35,
+      "goals": 11,
       "assists": 7,
-      "points": 17,
-      "points_per_game": 0.52
+      "points": 18,
+      "points_per_game": 0.51
     }
   },
   "trend": {
     "sparkline": [
-      0,
-      1,
       1,
       2,
       0,
@@ -112,13 +110,15 @@
       2,
       1,
       0,
-      0
+      0,
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,11.3 L 13.3,11.3 L 20.0,6.7 L 26.7,16.0 L 33.3,2.0 L 40.0,6.7 L 46.7,11.3 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,6.7 L 13.3,16.0 L 20.0,2.0 L 26.7,6.7 L 33.3,11.3 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,11.3\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.45,
-      "label": "steady"
+      "direction": "cold",
+      "value": -1.25,
+      "label": "-1.25/gm"
     }
   },
   "levels": [
@@ -134,23 +134,23 @@
     },
     {
       "tier": "D",
-      "gp": 3,
-      "goals": 3,
+      "gp": 4,
+      "goals": 4,
       "assists": 0,
-      "points": 3,
+      "points": 4,
       "points_per_game": 1.0,
-      "division_avg_ppg": 0.8,
-      "pct": 73.1
+      "division_avg_ppg": 0.79,
+      "pct": 73.9
     },
     {
       "tier": "C3",
-      "gp": 25,
+      "gp": 26,
       "goals": 6,
       "assists": 3,
       "points": 9,
-      "points_per_game": 0.36,
-      "division_avg_ppg": 0.81,
-      "pct": 20.8
+      "points_per_game": 0.35,
+      "division_avg_ppg": 0.82,
+      "pct": 20.6
     }
   ],
   "seasons": [
@@ -181,16 +181,16 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 14,
-      "points": 11,
-      "goals": 6,
+      "gp": 16,
+      "points": 12,
+      "goals": 7,
       "assists": 5,
       "teams": [
         "Fire Truck Club D (Adult D1)",
         "Fire Truck Club C3 (Adult C3 Upper)",
         "Zambronies (Adult C4)"
       ],
-      "points_per_game": 0.79
+      "points_per_game": 0.75
     }
   ],
   "stints": [
@@ -206,24 +206,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 3,
-      "goals": 3,
+      "gp": 4,
+      "goals": 4,
       "assists": 0,
-      "points": 3,
+      "points": 4,
       "pims": 0,
       "points_per_game": 1.0,
       "rank": {
-        "pct": 73.1,
+        "pct": 73.9,
         "rank": 20,
-        "of": 92,
-        "division_avg_ppg": 0.8,
+        "of": 93,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-26",
-      "last_date": "2026-10-29",
+      "last_date": "2026-12-05",
       "graded": true,
-      "rung": 1.6,
-      "weight": 2.97
+      "rung": 1.61,
+      "weight": 4.0
     },
     {
       "team": "Fire Truck Club C3",
@@ -237,24 +237,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 6,
+      "gp": 7,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 0,
-      "points_per_game": 0.5,
+      "points_per_game": 0.43,
       "rank": {
-        "pct": 40.6,
-        "rank": 46,
-        "of": 86,
-        "division_avg_ppg": 0.77,
+        "pct": 37.2,
+        "rank": 55,
+        "of": 87,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-11-04",
+      "last_date": "2026-12-05",
       "graded": true,
-      "rung": 2.11,
-      "weight": 5.98
+      "rung": 2.06,
+      "weight": 7.0
     },
     {
       "team": "Zambronies",
@@ -285,7 +285,7 @@
       "last_date": "2026-11-08",
       "graded": true,
       "rung": 1.82,
-      "weight": 5.0
+      "weight": 4.87
     },
     {
       "team": "Fire Truck Club C3",
@@ -316,7 +316,7 @@
       "last_date": "2026-08-29",
       "graded": true,
       "rung": 1.81,
-      "weight": 7.48
+      "weight": 7.29
     },
     {
       "team": "Fire Truck Club C3",
@@ -347,7 +347,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.15,
-      "weight": 9.44
+      "weight": 9.2
     }
   ],
   "log": [
@@ -845,6 +845,36 @@
       "assists": 0,
       "pts": 0,
       "pims": 2
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 8879,
+      "team": "Fire Truck Club C3",
+      "opponent": "Hockers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 9101,
+      "team": "Fire Truck Club D",
+      "opponent": "Puckaneers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -858,16 +888,16 @@
   ],
   "tenure": {
     "first_date": "2026-02-18",
-    "last_date": "2026-11-08",
-    "days": 263,
+    "last_date": "2026-12-05",
+    "days": 290,
     "seasons": 3
   },
   "league_mix": {
-    "games": 33,
+    "games": 35,
     "our_league_pct": 100,
-    "d_pct": 9,
+    "d_pct": 11,
     "by_league": {
-      "BH Adult": 33
+      "BH Adult": 35
     }
   },
   "vs_us": {
@@ -895,7 +925,7 @@
   },
   "situational": {
     "points_by_period": {
-      "1": 0,
+      "1": 1,
       "2": 0,
       "3": 3,
       "OT": 0
@@ -905,11 +935,11 @@
     "game_winners": 1
   },
   "wowy": {
-    "with_diff": -0.67,
+    "with_diff": -0.75,
     "without_diff": -0.6,
-    "with_gp": 3,
+    "with_gp": 4,
     "without_gp": 5,
-    "swing": -0.07
+    "swing": -0.15
   },
   "plus_minus": {
     "plus": 2,

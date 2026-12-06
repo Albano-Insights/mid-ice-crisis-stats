@@ -3,7 +3,7 @@
   "name": "Felix Navas",
   "is_ours": false,
   "caliber": {
-    "score": 1.21,
+    "score": 1.19,
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
@@ -13,27 +13,27 @@
     "base_score": 1.03,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
-    "wowy_adjustment": 0.021,
+    "wowy_adjustment": 0.006,
     "wowy": {
-      "with_diff": 0.58,
+      "with_diff": 0.46,
       "without_diff": 0.41,
-      "with_gp": 12,
+      "with_gp": 13,
       "without_gp": 39,
-      "swing": 0.17
+      "swing": 0.05
     },
     "trajectory": {
-      "recent": 0.98,
-      "earlier": 1.09,
-      "delta": -0.11,
+      "recent": 1.05,
+      "earlier": 0.98,
+      "delta": 0.07,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.21,
+    "gap": 0.19,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.00 P/GP in C2 (0th pct over 6 GP); 0.37 P/GP in D (43rd pct over 46 GP); 0.25 P/GP in C4 (19th pct over 4 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.02 with-vs-without (+0.58 goal diff/game dressed vs +0.41 without). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.00 P/GP in C2 (0th pct over 6 GP); 0.36 P/GP in D (43rd pct over 47 GP); 0.25 P/GP in C4 (19th pct over 4 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.01 with-vs-without (+0.46 goal diff/game dressed vs +0.41 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club",
@@ -59,10 +59,10 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 1,
-      "assists": 3,
-      "points": 4,
-      "points_per_game": 0.4
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "points_per_game": 0.2
     },
     "L20": {
       "gp": 20,
@@ -72,16 +72,15 @@
       "points_per_game": 0.3
     },
     "All": {
-      "gp": 58,
+      "gp": 59,
       "goals": 9,
       "assists": 10,
       "points": 19,
-      "points_per_game": 0.33
+      "points_per_game": 0.32
     }
   },
   "trend": {
     "sparkline": [
-      2,
       0,
       0,
       0,
@@ -90,12 +89,13 @@
       1,
       0,
       1,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,9.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.05,
+      "value": 0.4,
       "label": "steady"
     }
   },
@@ -112,11 +112,11 @@
     },
     {
       "tier": "D",
-      "gp": 46,
+      "gp": 47,
       "goals": 8,
       "assists": 9,
       "points": 17,
-      "points_per_game": 0.37,
+      "points_per_game": 0.36,
       "division_avg_ppg": 0.56,
       "pct": 42.6
     },
@@ -231,7 +231,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
-      "gp": 5,
+      "gp": 6,
       "points": 1,
       "goals": 0,
       "assists": 1,
@@ -239,7 +239,7 @@
         "Fire Truck Club D (Adult D1)",
         "Zambronies (Adult C4)"
       ],
-      "points_per_game": 0.2
+      "points_per_game": 0.17
     }
   ],
   "stints": [
@@ -255,7 +255,7 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -263,7 +263,7 @@
       "points_per_game": 0.0,
       "rank": null,
       "first_date": "2026-11-08",
-      "last_date": "2026-11-08",
+      "last_date": "2026-12-05",
       "graded": false
     },
     {
@@ -295,7 +295,7 @@
       "last_date": "2026-11-08",
       "graded": true,
       "rung": 1.04,
-      "weight": 3.95
+      "weight": 3.9
     },
     {
       "team": "Fire Truck Club",
@@ -326,7 +326,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 1.36,
-      "weight": 7.0
+      "weight": 6.91
     },
     {
       "team": "Fire Truck Club D",
@@ -380,7 +380,7 @@
       "last_date": "2026-05-27",
       "graded": true,
       "rung": 2.0,
-      "weight": 2.53
+      "weight": 2.5
     },
     {
       "team": "Fire Truck Club D",
@@ -411,7 +411,7 @@
       "last_date": "2026-06-04",
       "graded": true,
       "rung": 0.28,
-      "weight": 6.8
+      "weight": 6.72
     },
     {
       "team": "Fire Truck Club C3",
@@ -488,7 +488,7 @@
       "last_date": "2026-03-12",
       "graded": true,
       "rung": 1.15,
-      "weight": 10.2
+      "weight": 10.08
     },
     {
       "team": "Ice Dogs",
@@ -519,7 +519,7 @@
       "last_date": "2025-06-05",
       "graded": true,
       "rung": 2.0,
-      "weight": 1.81
+      "weight": 1.78
     },
     {
       "team": "Fire Truck Club",
@@ -550,7 +550,7 @@
       "last_date": "2025-09-03",
       "graded": true,
       "rung": 0.76,
-      "weight": 9.18
+      "weight": 9.06
     }
   ],
   "log": [
@@ -1423,6 +1423,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 9101,
+      "team": "Fire Truck Club D",
+      "opponent": "Puckaneers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1438,17 +1453,17 @@
   ],
   "tenure": {
     "first_date": "2025-03-31",
-    "last_date": "2026-11-22",
-    "days": 601,
+    "last_date": "2026-12-05",
+    "days": 614,
     "seasons": 8
   },
   "league_mix": {
-    "games": 58,
-    "our_league_pct": 31,
-    "d_pct": 79,
+    "games": 59,
+    "our_league_pct": 32,
+    "d_pct": 80,
     "by_league": {
       "ID Adult": 40,
-      "BH Adult": 18
+      "BH Adult": 19
     }
   },
   "vs_us": {
@@ -1486,11 +1501,11 @@
     "game_winners": 1
   },
   "wowy": {
-    "with_diff": 0.58,
+    "with_diff": 0.46,
     "without_diff": 0.41,
-    "with_gp": 12,
+    "with_gp": 13,
     "without_gp": 39,
-    "swing": 0.17
+    "swing": 0.05
   },
   "plus_minus": null,
   "division_teams_now": [

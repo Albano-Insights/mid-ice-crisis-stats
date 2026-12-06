@@ -7,10 +7,10 @@
     "tier": "C3",
     "descriptor": "Top-end",
     "label": "Top-end C3",
-    "graded_gp": 116,
+    "graded_gp": 117,
     "graded_stints": 12,
     "confidence": "high",
-    "base_score": 1.91,
+    "base_score": 1.9,
     "persistence_bonus": 0.3,
     "seasons_at_top_tier": 3,
     "wowy_adjustment": -0.033,
@@ -22,9 +22,9 @@
       "swing": -0.26
     },
     "trajectory": {
-      "recent": 1.93,
-      "earlier": 1.84,
-      "delta": 0.1,
+      "recent": 1.89,
+      "earlier": 1.96,
+      "delta": -0.07,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.08,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end C3 (high confidence): 0.45 P/GP in C2 (22nd pct over 22 GP); 0.61 P/GP in C3 (38th pct over 70 GP); 1.12 P/GP in D (82nd pct over 16 GP); 0.75 P/GP in C4 (58th pct over 8 GP). Adjustments: +0.30 for 3 seasons kept at their top level; -0.03 with-vs-without (-0.19 goal diff/game dressed vs +0.07 without). Right where the numbers say they belong.",
+  "verdict": "Top-end C3 (high confidence): 0.45 P/GP in C2 (22nd pct over 22 GP); 0.61 P/GP in C3 (37th pct over 71 GP); 1.12 P/GP in D (82nd pct over 16 GP); 0.75 P/GP in C4 (58th pct over 8 GP). Adjustments: +0.30 for 3 seasons kept at their top level; -0.03 with-vs-without (-0.19 goal diff/game dressed vs +0.07 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Bandits",
@@ -83,7 +83,7 @@
       "points_per_game": 0.75
     },
     "All": {
-      "gp": 116,
+      "gp": 117,
       "goals": 40,
       "assists": 37,
       "points": 77,
@@ -92,7 +92,6 @@
   },
   "trend": {
     "sparkline": [
-      0,
       2,
       1,
       0,
@@ -101,9 +100,10 @@
       0,
       0,
       0,
-      3
+      3,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,6.7 L 13.3,11.3 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,6.7 L 6.7,11.3 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": -0.05,
@@ -133,13 +133,13 @@
     },
     {
       "tier": "C3",
-      "gp": 70,
+      "gp": 71,
       "goals": 22,
       "assists": 21,
       "points": 43,
       "points_per_game": 0.61,
       "division_avg_ppg": 0.9,
-      "pct": 37.7
+      "pct": 37.4
     },
     {
       "tier": "C2",
@@ -221,7 +221,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 14,
+      "gp": 15,
       "points": 9,
       "goals": 2,
       "assists": 7,
@@ -229,7 +229,7 @@
         "Bandits (Adult C4)",
         "Fire Truck Club C3 (Adult C3 Upper)"
       ],
-      "points_per_game": 0.64
+      "points_per_game": 0.6
     }
   ],
   "stints": [
@@ -262,7 +262,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 1.62,
-      "weight": 8.0
+      "weight": 7.9
     },
     {
       "team": "Fire Truck Club C3",
@@ -276,24 +276,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 6,
+      "gp": 7,
       "goals": 0,
       "assists": 3,
       "points": 3,
       "pims": 8,
-      "points_per_game": 0.5,
+      "points_per_game": 0.43,
       "rank": {
-        "pct": 40.6,
-        "rank": 46,
-        "of": 86,
-        "division_avg_ppg": 0.77,
+        "pct": 37.2,
+        "rank": 55,
+        "of": 87,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-11-15",
+      "last_date": "2026-12-05",
       "graded": true,
-      "rung": 2.11,
-      "weight": 5.96
+      "rung": 2.06,
+      "weight": 7.0
     },
     {
       "team": "Fire Truck Club C3",
@@ -324,7 +324,7 @@
       "last_date": "2026-08-29",
       "graded": true,
       "rung": 2.44,
-      "weight": 10.15
+      "weight": 10.02
     },
     {
       "team": "Bandits",
@@ -355,7 +355,7 @@
       "last_date": "2026-09-01",
       "graded": true,
       "rung": 1.25,
-      "weight": 8.33
+      "weight": 8.22
     },
     {
       "team": "Dynamo Miami",
@@ -386,7 +386,7 @@
       "last_date": "2026-05-25",
       "graded": true,
       "rung": 2.37,
-      "weight": 11.79
+      "weight": 11.64
     },
     {
       "team": "Fire Truck Club C3",
@@ -417,7 +417,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.57,
-      "weight": 11.01
+      "weight": 10.87
     },
     {
       "team": "Florida Freeze",
@@ -448,7 +448,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.33,
-      "weight": 5.08
+      "weight": 5.02
     },
     {
       "team": "Florida Freeze",
@@ -479,7 +479,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 1.58,
-      "weight": 7.54
+      "weight": 7.45
     },
     {
       "team": "CPU Cyber Knights",
@@ -510,7 +510,7 @@
       "last_date": "2026-01-05",
       "graded": true,
       "rung": 2.51,
-      "weight": 2.95
+      "weight": 2.91
     },
     {
       "team": "Dynamo Miami",
@@ -541,7 +541,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 2.12,
-      "weight": 12.1
+      "weight": 11.95
     },
     {
       "team": "Dynamo Miami",
@@ -572,7 +572,7 @@
       "last_date": "2025-09-09",
       "graded": true,
       "rung": 1.91,
-      "weight": 9.89
+      "weight": 9.77
     },
     {
       "team": "Hooligans",
@@ -603,7 +603,7 @@
       "last_date": "2025-08-10",
       "graded": true,
       "rung": 2.0,
-      "weight": 2.56
+      "weight": 2.53
     }
   ],
   "log": [
@@ -2346,6 +2346,21 @@
       "assists": 3,
       "pts": 3,
       "pims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 8879,
+      "team": "Fire Truck Club C3",
+      "opponent": "Hockers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -2362,16 +2377,16 @@
   ],
   "tenure": {
     "first_date": "2025-04-13",
-    "last_date": "2026-11-22",
-    "days": 588,
+    "last_date": "2026-12-05",
+    "days": 601,
     "seasons": 6
   },
   "league_mix": {
-    "games": 116,
+    "games": 117,
     "our_league_pct": 97,
     "d_pct": 14,
     "by_league": {
-      "BH Adult": 112,
+      "BH Adult": 113,
       "ID Adult": 4
     }
   },

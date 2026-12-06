@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:41+00:00",
+  "generated_at": "2026-12-06T14:41+00:00",
   "week": {
     "13": {
       "season_label": "WM Fall 2025",
@@ -716,9 +716,9 @@
     "19": {
       "season_label": "WFall 2026",
       "level_label": "Adult D1",
-      "from": "2026-11-28",
-      "to": "2026-12-05",
-      "label": "Nov 28 \u2013 Dec 5",
+      "from": "2026-11-29",
+      "to": "2026-12-06",
+      "label": "Nov 29 \u2013 Dec 6",
       "is_final_week": false,
       "widened": false,
       "games": [
@@ -760,39 +760,36 @@
           "af": 2,
           "video": null,
           "is_ours": true
+        },
+        {
+          "game_id": 9101,
+          "iso_date": "2026-12-05",
+          "date": "Sat Dec 5",
+          "decided_in": null,
+          "headline": "Puckaneers edge Fire Truck Club D 3-2",
+          "home": "Puckaneers",
+          "away": "Fire Truck Club D",
+          "hf": 3,
+          "af": 2,
+          "video": null,
+          "is_ours": false
         }
       ],
       "movers": [
-        {
-          "name": "Oathe HC D",
-          "is_us": false,
-          "from_rank": 3,
-          "to_rank": 2,
-          "pts_gained": 2,
-          "played": 1
-        },
         {
           "name": "PB Hooker$ D",
           "is_us": false,
           "from_rank": 5,
           "to_rank": 4,
           "pts_gained": 2,
-          "played": 2
+          "played": 1
         },
         {
           "name": "Puckaneers",
           "is_us": false,
-          "from_rank": 7,
+          "from_rank": 6,
           "to_rank": 6,
           "pts_gained": 2,
-          "played": 1
-        },
-        {
-          "name": "Rink Ratz D1",
-          "is_us": false,
-          "from_rank": 2,
-          "to_rank": 3,
-          "pts_gained": 0,
           "played": 1
         },
         {
@@ -802,17 +799,19 @@
           "to_rank": 5,
           "pts_gained": 0,
           "played": 0
-        },
-        {
-          "name": "Fire Truck Club D",
-          "is_us": false,
-          "from_rank": 6,
-          "to_rank": 7,
-          "pts_gained": 0,
-          "played": 0
         }
       ],
       "leaders": [
+        {
+          "player_id": 9332,
+          "name": "Antonio Garcia",
+          "team": "Puckaneers",
+          "gp": 2,
+          "g": 3,
+          "a": 1,
+          "p": 4,
+          "is_us": false
+        },
         {
           "player_id": 4927,
           "name": "Jeremiah Cannon",
@@ -821,16 +820,6 @@
           "g": 3,
           "a": 1,
           "p": 4,
-          "is_us": false
-        },
-        {
-          "player_id": 9332,
-          "name": "Antonio Garcia",
-          "team": "Puckaneers",
-          "gp": 1,
-          "g": 2,
-          "a": 1,
-          "p": 3,
           "is_us": false
         },
         {
@@ -872,19 +861,19 @@
         },
         {
           "kind": "week_leader",
-          "headline": "Jeremiah Cannon led the week with 4 points",
-          "detail": "3G 1A in 2 games for PB Hooker$ D.",
-          "player_id": 4927
+          "headline": "Antonio Garcia led the week with 4 points",
+          "detail": "3G 1A in 2 games for Puckaneers.",
+          "player_id": 9332
         },
         {
           "kind": "mover",
-          "headline": "Oathe HC D climbed to 2nd",
-          "detail": "Up from 3rd on 2 points this week."
+          "headline": "PB Hooker$ D climbed to 4th",
+          "detail": "Up from 5th on 2 points this week."
         },
         {
           "kind": "faller",
-          "headline": "Fire Truck Club D slipped to 7th",
-          "detail": "Down from 6th without playing, passed from below."
+          "headline": "Broward Barracudas slipped to 5th",
+          "detail": "Down from 4th without playing, passed from below."
         }
       ]
     }
@@ -892,8 +881,8 @@
   "league": {
     "league_label": "BH Adult",
     "season_label": "WFall 2026",
-    "as_of": "2026-12-05",
-    "compared_to": "2026-11-30",
+    "as_of": "2026-12-06",
+    "compared_to": "2026-12-01",
     "our_level_id": 79,
     "divisions": [
       {
@@ -999,14 +988,14 @@
         "ranked": {
           "teams": 11,
           "ppg_spread": 0.48,
-          "goals_per_game": 4.23,
-          "mean_abs_diff": 1.4
+          "goals_per_game": 4.24,
+          "mean_abs_diff": 1.38
         },
         "leader": {
           "name": "Whiskey Dekes C2",
-          "pts": 19,
-          "gp": 11,
-          "diff": 22
+          "pts": 20,
+          "gp": 12,
+          "diff": 21
         },
         "tightness_rank": 8
       },
@@ -1036,9 +1025,9 @@
         "team_count": 6,
         "ranked": {
           "teams": 6,
-          "ppg_spread": 0.42,
-          "goals_per_game": 4.11,
-          "mean_abs_diff": 1.06
+          "ppg_spread": 0.41,
+          "goals_per_game": 4.1,
+          "mean_abs_diff": 1.07
         },
         "leader": {
           "name": "Lobos",
@@ -1074,9 +1063,9 @@
         "team_count": 8,
         "ranked": {
           "teams": 8,
-          "ppg_spread": 0.4,
-          "goals_per_game": 4.14,
-          "mean_abs_diff": 1.56
+          "ppg_spread": 0.39,
+          "goals_per_game": 4.1,
+          "mean_abs_diff": 1.53
         },
         "leader": {
           "name": "Mid Ice Crisis",
@@ -1121,7 +1110,7 @@
       },
       {
         "kind": "hat_rarity",
-        "headline": "211 hat tricks league-wide, 10 of them in Adult D1",
+        "headline": "212 hat tricks league-wide, 10 of them in Adult D1",
         "detail": "Goals are harder to come by in bunches down here than anywhere above us."
       },
       {
@@ -1137,7 +1126,7 @@
       {
         "kind": "our_rank",
         "headline": "Adult D1 is the 2nd tightest of 11 ranked divisions",
-        "detail": "0.4 points-per-game spread, 4.14 goals per team per game, average margin 1.56 a game."
+        "detail": "0.39 points-per-game spread, 4.1 goals per team per game, average margin 1.53 a game."
       },
       {
         "kind": "best_record",
@@ -1146,14 +1135,14 @@
       },
       {
         "kind": "week_gainer",
-        "headline": "Nikita Pintusov gained 10 points since Nov 30",
-        "detail": "6G 4A in -1 games for iOne Sport (Adult A).",
-        "player_id": 1614
+        "headline": "Daniel Gracia gained 12 points since Dec 1",
+        "detail": "8G 4A in 2 games for Globo Gym King Cobras C3 (Adult C3 Upper).",
+        "player_id": 2399
       },
       {
         "kind": "week_climber",
         "headline": "iOne Sport took 2 points out of the week",
-        "detail": "1 games since Nov 30 (Adult A)."
+        "detail": "1 games since Dec 1 (Adult A)."
       }
     ]
   }

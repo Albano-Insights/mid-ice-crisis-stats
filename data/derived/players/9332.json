@@ -3,32 +3,32 @@
   "name": "Antonio Garcia",
   "is_ours": false,
   "caliber": {
-    "score": 1.58,
+    "score": 1.56,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 3,
+    "graded_gp": 4,
     "graded_stints": 1,
     "confidence": "low",
-    "base_score": 1.83,
+    "base_score": 1.8,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": -0.25,
+    "wowy_adjustment": -0.24,
     "wowy": {
-      "with_diff": -3.4,
+      "with_diff": -2.67,
       "without_diff": -0.75,
-      "with_gp": 5,
+      "with_gp": 6,
       "without_gp": 4,
-      "swing": -2.65
+      "swing": -1.92
     },
     "trajectory": null
   },
   "fit": {
     "direction": "above",
-    "gap": 0.58,
+    "gap": 0.56,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Entry-level C3 (low confidence): 1.20 P/GP in D (89th pct over 5 GP). Adjustments: -0.25 with-vs-without (-3.40 goal diff/game dressed vs -0.75 without). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (low confidence): 1.17 P/GP in D (87th pct over 6 GP). Adjustments: -0.24 with-vs-without (-2.67 goal diff/game dressed vs -0.75 without). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Tusken Skaters D",
@@ -53,25 +53,25 @@
       "points_per_game": 1.2
     },
     "L10": {
-      "gp": 5,
-      "goals": 5,
+      "gp": 6,
+      "goals": 6,
       "assists": 1,
-      "points": 6,
-      "points_per_game": 1.2
+      "points": 7,
+      "points_per_game": 1.17
     },
     "L20": {
-      "gp": 5,
-      "goals": 5,
+      "gp": 6,
+      "goals": 6,
       "assists": 1,
-      "points": 6,
-      "points_per_game": 1.2
+      "points": 7,
+      "points_per_game": 1.17
     },
     "All": {
-      "gp": 5,
-      "goals": 5,
+      "gp": 6,
+      "goals": 6,
       "assists": 1,
-      "points": 6,
-      "points_per_game": 1.2
+      "points": 7,
+      "points_per_game": 1.17
     }
   },
   "trend": {
@@ -80,9 +80,10 @@
       1,
       1,
       0,
-      3
+      3,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 15.0,11.3 L 30.0,11.3 L 45.0,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 12.0,11.3 L 24.0,11.3 L 36.0,16.0 L 48.0,2.0 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.333,
@@ -92,13 +93,13 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 5,
-      "goals": 5,
+      "gp": 6,
+      "goals": 6,
       "assists": 1,
-      "points": 6,
-      "points_per_game": 1.2,
-      "division_avg_ppg": 0.8,
-      "pct": 89.0
+      "points": 7,
+      "points_per_game": 1.17,
+      "division_avg_ppg": 0.79,
+      "pct": 87.0
     }
   ],
   "seasons": [
@@ -117,14 +118,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-11-05",
-      "gp": 3,
-      "points": 4,
-      "goals": 3,
+      "gp": 4,
+      "points": 5,
+      "goals": 4,
       "assists": 1,
       "teams": [
         "Puckaneers (Adult D1)"
       ],
-      "points_per_game": 1.33
+      "points_per_game": 1.25
     }
   ],
   "stints": [
@@ -140,24 +141,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 3,
-      "goals": 3,
+      "gp": 4,
+      "goals": 4,
       "assists": 1,
-      "points": 4,
-      "pims": 2,
-      "points_per_game": 1.33,
+      "points": 5,
+      "pims": 6,
+      "points_per_game": 1.25,
       "rank": {
-        "pct": 89.0,
-        "rank": 11,
-        "of": 92,
-        "division_avg_ppg": 0.8,
+        "pct": 87.0,
+        "rank": 12,
+        "of": 93,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-11-05",
-      "last_date": "2026-11-29",
+      "last_date": "2026-12-05",
       "graded": true,
-      "rung": 1.83,
-      "weight": 3.0
+      "rung": 1.8,
+      "weight": 4.0
     },
     {
       "team": "Tusken Skaters D",
@@ -258,6 +259,21 @@
       "assists": 1,
       "pts": 3,
       "pims": 2
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 9101,
+      "team": "Puckaneers",
+      "opponent": "Fire Truck Club D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 4
     }
   ],
   "position": null,
@@ -270,16 +286,16 @@
   ],
   "tenure": {
     "first_date": "2026-10-18",
-    "last_date": "2026-11-29",
-    "days": 42,
+    "last_date": "2026-12-05",
+    "days": 48,
     "seasons": 2
   },
   "league_mix": {
-    "games": 5,
-    "our_league_pct": 60,
+    "games": 6,
+    "our_league_pct": 67,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 3,
+      "BH Adult": 4,
       "ID Adult": 2
     }
   },
@@ -317,7 +333,7 @@
   },
   "situational": {
     "points_by_period": {
-      "1": 0,
+      "1": 1,
       "2": 2,
       "3": 2,
       "OT": 0
@@ -327,11 +343,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": -3.4,
+    "with_diff": -2.67,
     "without_diff": -0.75,
-    "with_gp": 5,
+    "with_gp": 6,
     "without_gp": 4,
-    "swing": -2.65
+    "swing": -1.92
   },
   "plus_minus": {
     "plus": 0,
