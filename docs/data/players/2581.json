@@ -3,23 +3,23 @@
   "name": "Sean Arnts",
   "is_ours": false,
   "caliber": {
-    "score": 2.0,
+    "score": 1.76,
     "tier": "C3",
-    "descriptor": "Solid",
-    "label": "Solid C3",
+    "descriptor": "Entry-level",
+    "label": "Entry-level C3",
     "graded_gp": 77,
     "graded_stints": 11,
     "confidence": "high",
-    "base_score": 1.85,
+    "base_score": 1.86,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
-    "wowy_adjustment": null,
+    "wowy_adjustment": -0.245,
     "wowy": {
       "with_diff": -1.29,
-      "without_diff": null,
+      "without_diff": 0.67,
       "with_gp": 7,
-      "without_gp": 2,
-      "swing": null
+      "without_gp": 3,
+      "swing": -1.96
     },
     "trajectory": {
       "recent": 1.85,
@@ -30,10 +30,10 @@
   },
   "fit": {
     "direction": "above",
-    "gap": 1.0,
+    "gap": 0.76,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Solid C3 (high confidence): 0.27 P/GP in C1 (11th pct over 15 GP); 0.38 P/GP in C2 (11th pct over 29 GP); 0.62 P/GP in D (61st pct over 39 GP). Adjustments: +0.15 for 2 seasons kept at their top level. Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (high confidence): 0.27 P/GP in C1 (11th pct over 15 GP); 0.38 P/GP in C2 (11th pct over 29 GP); 0.62 P/GP in D (61st pct over 39 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.24 with-vs-without (-1.29 goal diff/game dressed vs +0.67 without). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Panthers Warriors D",
@@ -108,7 +108,7 @@
       "points": 24,
       "points_per_game": 0.62,
       "division_avg_ppg": 0.53,
-      "pct": 60.9
+      "pct": 61.1
     },
     {
       "tier": "C2",
@@ -291,16 +291,16 @@
       "pims": 2,
       "points_per_game": 0.29,
       "rank": {
-        "pct": 5.4,
+        "pct": 6.5,
         "rank": 88,
-        "of": 93,
+        "of": 94,
         "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
       "last_date": "2026-11-22",
       "graded": true,
-      "rung": 0.58,
+      "rung": 0.6,
       "weight": 7.0
     },
     {
@@ -2042,10 +2042,10 @@
   },
   "wowy": {
     "with_diff": -1.29,
-    "without_diff": null,
+    "without_diff": 0.67,
     "with_gp": 7,
-    "without_gp": 2,
-    "swing": null
+    "without_gp": 3,
+    "swing": -1.96
   },
   "plus_minus": null,
   "division_teams_now": [

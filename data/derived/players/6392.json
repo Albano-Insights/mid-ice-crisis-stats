@@ -3,14 +3,14 @@
   "name": "Justin Rodriguez",
   "is_ours": false,
   "caliber": {
-    "score": 1.01,
+    "score": 1.0,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 27,
+    "graded_gp": 28,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 0.93,
+    "base_score": 0.91,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": -0.068,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.87,
-      "earlier": 1.05,
-      "delta": -0.18,
+      "earlier": 0.96,
+      "delta": -0.09,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.26,
+    "gap": 0.25,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (medium confidence): 0.56 P/GP in D (46th pct over 27 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.07 with-vs-without (-2.04 goal diff/game dressed vs -1.50 without). Right where the numbers say they belong.",
+  "verdict": "Solid D (medium confidence): 0.54 P/GP in D (45th pct over 28 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.07 with-vs-without (-2.04 goal diff/game dressed vs -1.50 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Rink Ratz D2",
@@ -52,17 +52,17 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
+      "goals": 2,
       "assists": 1,
-      "points": 4,
-      "points_per_game": 0.8
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
-      "goals": 5,
-      "assists": 4,
-      "points": 9,
-      "points_per_game": 0.9
+      "goals": 4,
+      "assists": 2,
+      "points": 6,
+      "points_per_game": 0.6
     },
     "L20": {
       "gp": 20,
@@ -72,16 +72,15 @@
       "points_per_game": 0.7
     },
     "All": {
-      "gp": 27,
+      "gp": 28,
       "goals": 9,
       "assists": 6,
       "points": 15,
-      "points_per_game": 0.56
+      "points_per_game": 0.54
     }
   },
   "trend": {
     "sparkline": [
-      3,
       0,
       0,
       2,
@@ -90,25 +89,26 @@
       0,
       1,
       0,
-      2
+      2,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,6.7 L 26.7,16.0 L 33.3,11.3 L 40.0,16.0 L 46.7,11.3 L 53.3,16.0 L 60.0,6.7\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,9.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.15,
+      "value": 0.0,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 27,
+      "gp": 28,
       "goals": 9,
       "assists": 6,
       "points": 15,
-      "points_per_game": 0.56,
+      "points_per_game": 0.54,
       "division_avg_ppg": 0.69,
-      "pct": 45.6
+      "pct": 45.4
     }
   ],
   "seasons": [
@@ -139,14 +139,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-18",
-      "gp": 4,
+      "gp": 5,
       "points": 3,
       "goals": 2,
       "assists": 1,
       "teams": [
         "Rink Ratz D2 (Adult D2)"
       ],
-      "points_per_game": 0.75
+      "points_per_game": 0.6
     }
   ],
   "stints": [
@@ -162,24 +162,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 0,
-      "points_per_game": 0.75,
+      "points_per_game": 0.6,
       "rank": {
-        "pct": 70.0,
-        "rank": 23,
+        "pct": 64.0,
+        "rank": 27,
         "of": 76,
-        "division_avg_ppg": 0.64,
+        "division_avg_ppg": 0.62,
         "peers": "all skaters"
       },
       "first_date": "2026-10-18",
-      "last_date": "2026-11-29",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.05,
-      "weight": 4.0
+      "rung": 0.96,
+      "weight": 5.0
     },
     {
       "team": "Frozen Ratz",
@@ -210,7 +210,7 @@
       "last_date": "2026-05-17",
       "graded": true,
       "rung": 1.46,
-      "weight": 8.3
+      "weight": 8.25
     },
     {
       "team": "Frozen Ratz",
@@ -241,7 +241,7 @@
       "last_date": "2026-01-21",
       "graded": true,
       "rung": 0.42,
-      "weight": 9.67
+      "weight": 9.6
     }
   ],
   "log": [
@@ -649,6 +649,21 @@
       "assists": 1,
       "pts": 2,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9681,
+      "team": "Rink Ratz D2",
+      "opponent": "Florida Freeze",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -662,16 +677,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-02",
-    "last_date": "2026-11-29",
-    "days": 423,
+    "last_date": "2026-12-06",
+    "days": 430,
     "seasons": 3
   },
   "league_mix": {
-    "games": 27,
+    "games": 28,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 27
+      "BH Adult": 28
     }
   },
   "vs_us": {

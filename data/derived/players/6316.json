@@ -3,14 +3,14 @@
   "name": "Jader Tobon",
   "is_ours": false,
   "caliber": {
-    "score": 0.98,
+    "score": 0.97,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 23,
+    "graded_gp": 24,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 1.02,
+    "base_score": 1.01,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.04,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.85,
-      "earlier": 1.62,
-      "delta": -0.77,
+      "earlier": 1.47,
+      "delta": -0.62,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.52,
+    "gap": -0.53,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid D (medium confidence): 0.22 P/GP in C3 (0th pct over 9 GP); 0.58 P/GP in D (31st pct over 12 GP); 0.75 P/GP in C4 (58th pct over 4 GP). Adjustments: -0.04 with-vs-without (-0.27 goal diff/game dressed vs +0.05 without). Trajectory: fading (1.62 \u2192 0.85). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid D (medium confidence): 0.22 P/GP in C3 (0th pct over 9 GP); 0.58 P/GP in D (31st pct over 12 GP); 0.60 P/GP in C4 (48th pct over 5 GP). Adjustments: -0.04 with-vs-without (-0.27 goal diff/game dressed vs +0.05 without). Trajectory: fading (1.47 \u2192 0.85). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Florida Freeze",
@@ -83,16 +83,15 @@
       "points_per_game": 0.5
     },
     "All": {
-      "gp": 25,
+      "gp": 26,
       "goals": 1,
       "assists": 11,
       "points": 12,
-      "points_per_game": 0.48
+      "points_per_game": 0.46
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       0,
@@ -101,9 +100,10 @@
       1,
       2,
       0,
-      2
+      2,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,9.0 L 46.7,2.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,9.0 L 40.0,2.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
       "value": 0.8,
@@ -113,13 +113,13 @@
   "levels": [
     {
       "tier": "C4",
-      "gp": 4,
+      "gp": 5,
       "goals": 0,
       "assists": 3,
       "points": 3,
-      "points_per_game": 0.75,
-      "division_avg_ppg": 0.78,
-      "pct": 58.3
+      "points_per_game": 0.6,
+      "division_avg_ppg": 0.77,
+      "pct": 47.8
     },
     {
       "tier": "D",
@@ -182,7 +182,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
-      "gp": 5,
+      "gp": 6,
       "points": 5,
       "goals": 0,
       "assists": 5,
@@ -190,7 +190,7 @@
         "Florida Freeze (Adult D2)",
         "Bandits (Adult C4)"
       ],
-      "points_per_game": 1.0
+      "points_per_game": 0.83
     }
   ],
   "stints": [
@@ -229,24 +229,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 4,
+      "gp": 5,
       "goals": 0,
       "assists": 3,
       "points": 3,
       "pims": 0,
-      "points_per_game": 0.75,
+      "points_per_game": 0.6,
       "rank": {
-        "pct": 58.3,
-        "rank": 36,
+        "pct": 47.8,
+        "rank": 47,
         "of": 91,
-        "division_avg_ppg": 0.78,
+        "division_avg_ppg": 0.77,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-11-22",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.62,
-      "weight": 4.0
+      "rung": 1.47,
+      "weight": 5.0
     },
     {
       "team": "Bandits",
@@ -277,7 +277,7 @@
       "last_date": "2026-09-01",
       "graded": true,
       "rung": 1.0,
-      "weight": 8.33
+      "weight": 8.22
     },
     {
       "team": "Florida Freeze",
@@ -331,7 +331,7 @@
       "last_date": "2026-01-25",
       "graded": true,
       "rung": 0.72,
-      "weight": 7.51
+      "weight": 7.41
     }
   ],
   "log": [
@@ -709,6 +709,21 @@
       "assists": 2,
       "pts": 2,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9685,
+      "team": "Bandits",
+      "opponent": "Zambronies",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -721,16 +736,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-11-22",
-    "days": 413,
+    "last_date": "2026-12-06",
+    "days": 427,
     "seasons": 4
   },
   "league_mix": {
-    "games": 25,
+    "games": 26,
     "our_league_pct": 100,
-    "d_pct": 48,
+    "d_pct": 46,
     "by_league": {
-      "BH Adult": 25
+      "BH Adult": 26
     }
   },
   "vs_us": {

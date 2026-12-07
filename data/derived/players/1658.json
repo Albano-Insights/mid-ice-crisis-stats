@@ -3,32 +3,32 @@
   "name": "Jonah Richman",
   "is_ours": false,
   "caliber": {
-    "score": 1.53,
-    "tier": "C3",
-    "descriptor": "Entry-level",
-    "label": "Entry-level C3",
-    "graded_gp": 16,
+    "score": 1.36,
+    "tier": "D",
+    "descriptor": "Top-end",
+    "label": "Top-end D",
+    "graded_gp": 17,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 1.78,
+    "base_score": 1.61,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.25,
     "wowy": {
-      "with_diff": -3.33,
+      "with_diff": -3.0,
       "without_diff": 0.83,
-      "with_gp": 3,
+      "with_gp": 4,
       "without_gp": 6,
-      "swing": -4.16
+      "swing": -3.83
     },
     "trajectory": null
   },
   "fit": {
     "direction": "level",
-    "gap": 0.28,
+    "gap": 0.11,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (medium confidence): 0.00 P/GP in C2 (0th pct over 13 GP); 0.67 P/GP in D (50th pct over 3 GP). Adjustments: -0.25 with-vs-without (-3.33 goal diff/game dressed vs +0.83 without). Right where the numbers say they belong.",
+  "verdict": "Top-end D (medium confidence): 0.00 P/GP in C2 (0th pct over 13 GP); 0.50 P/GP in D (27th pct over 4 GP). Adjustments: -0.25 with-vs-without (-3.00 goal diff/game dressed vs +0.83 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Broward Barracudas",
@@ -60,14 +60,14 @@
       "points_per_game": 0.2
     },
     "L20": {
-      "gp": 16,
+      "gp": 17,
       "goals": 2,
       "assists": 0,
       "points": 2,
       "points_per_game": 0.12
     },
     "All": {
-      "gp": 16,
+      "gp": 17,
       "goals": 2,
       "assists": 0,
       "points": 2,
@@ -83,11 +83,11 @@
       0,
       0,
       0,
-      0,
       2,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
       "value": 0.5,
@@ -97,13 +97,13 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.67,
+      "points_per_game": 0.5,
       "division_avg_ppg": 0.79,
-      "pct": 50.0
+      "pct": 27.4
     },
     {
       "tier": "C2",
@@ -132,14 +132,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-20",
-      "gp": 3,
+      "gp": 4,
       "points": 2,
       "goals": 2,
       "assists": 0,
       "teams": [
         "Broward Barracudas (Adult D1)"
       ],
-      "points_per_game": 0.67
+      "points_per_game": 0.5
     }
   ],
   "stints": [
@@ -155,24 +155,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
       "pims": 0,
-      "points_per_game": 0.67,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 50.0,
-        "rank": 47,
-        "of": 93,
+        "pct": 27.4,
+        "rank": 66,
+        "of": 94,
         "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-10-20",
-      "last_date": "2026-11-22",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.25,
-      "weight": 3.0
+      "rung": 0.91,
+      "weight": 4.0
     },
     {
       "team": "Panthers Warriors C3",
@@ -203,7 +203,7 @@
       "last_date": "2025-03-09",
       "graded": true,
       "rung": 2.0,
-      "weight": 7.2
+      "weight": 7.1
     }
   ],
   "log": [
@@ -446,6 +446,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9686,
+      "team": "Broward Barracudas",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -458,17 +473,17 @@
   ],
   "tenure": {
     "first_date": "2024-09-15",
-    "last_date": "2026-11-22",
-    "days": 798,
+    "last_date": "2026-12-06",
+    "days": 812,
     "seasons": 2
   },
   "league_mix": {
-    "games": 16,
-    "our_league_pct": 19,
-    "d_pct": 19,
+    "games": 17,
+    "our_league_pct": 24,
+    "d_pct": 24,
     "by_league": {
       "ID Adult": 13,
-      "BH Adult": 3
+      "BH Adult": 4
     }
   },
   "vs_us": null,
@@ -484,11 +499,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": -3.33,
+    "with_diff": -3.0,
     "without_diff": 0.83,
-    "with_gp": 3,
+    "with_gp": 4,
     "without_gp": 6,
-    "swing": -4.16
+    "swing": -3.83
   },
   "plus_minus": null,
   "division_teams_now": [

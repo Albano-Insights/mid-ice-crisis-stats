@@ -3,14 +3,14 @@
   "name": "Matt Jochim",
   "is_ours": false,
   "caliber": {
-    "score": 1.9,
+    "score": 1.88,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 59,
+    "graded_gp": 60,
     "graded_stints": 7,
     "confidence": "high",
-    "base_score": 1.65,
+    "base_score": 1.63,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.25,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.75,
-      "earlier": 1.54,
-      "delta": 0.21,
+      "earlier": 1.52,
+      "delta": 0.23,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.4,
+    "gap": 0.38,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 0.49 P/GP in C3 (36th pct over 37 GP); 1.79 P/GP in D (96th pct over 14 GP); 0.62 P/GP in C4 (48th pct over 8 GP). Adjustments: +0.25 with-vs-without (+5.25 goal diff/game dressed vs +1.25 without). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 0.49 P/GP in C3 (36th pct over 37 GP); 1.79 P/GP in D (96th pct over 14 GP); 0.56 P/GP in C4 (43rd pct over 9 GP). Adjustments: +0.25 with-vs-without (+5.25 goal diff/game dressed vs +1.25 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Zambronies",
@@ -53,9 +53,9 @@
     "L5": {
       "gp": 5,
       "goals": 1,
-      "assists": 1,
-      "points": 2,
-      "points_per_game": 0.4
+      "assists": 0,
+      "points": 1,
+      "points_per_game": 0.2
     },
     "L10": {
       "gp": 10,
@@ -67,21 +67,20 @@
     "L20": {
       "gp": 20,
       "goals": 3,
-      "assists": 7,
-      "points": 10,
-      "points_per_game": 0.5
+      "assists": 6,
+      "points": 9,
+      "points_per_game": 0.45
     },
     "All": {
-      "gp": 63,
+      "gp": 64,
       "goals": 26,
       "assists": 22,
       "points": 48,
-      "points_per_game": 0.76
+      "points_per_game": 0.75
     }
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       1,
       1,
@@ -90,25 +89,26 @@
       0,
       0,
       1,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,2.0 L 20.0,2.0 L 26.7,2.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,2.0 L 13.3,2.0 L 20.0,2.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.4,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.8,
+      "label": "-0.80/gm"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 8,
+      "gp": 9,
       "goals": 1,
       "assists": 4,
       "points": 5,
-      "points_per_game": 0.62,
-      "division_avg_ppg": 0.78,
-      "pct": 47.8
+      "points_per_game": 0.56,
+      "division_avg_ppg": 0.77,
+      "pct": 43.3
     },
     {
       "tier": "D",
@@ -230,14 +230,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 8,
+      "gp": 9,
       "points": 5,
       "goals": 1,
       "assists": 4,
       "teams": [
         "Zambronies (Adult C4)"
       ],
-      "points_per_game": 0.62
+      "points_per_game": 0.56
     }
   ],
   "stints": [
@@ -253,24 +253,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 1,
       "assists": 4,
       "points": 5,
       "pims": 0,
-      "points_per_game": 0.62,
+      "points_per_game": 0.56,
       "rank": {
-        "pct": 47.8,
-        "rank": 48,
+        "pct": 43.3,
+        "rank": 52,
         "of": 91,
-        "division_avg_ppg": 0.78,
+        "division_avg_ppg": 0.77,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-11-08",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.47,
-      "weight": 8.0
+      "rung": 1.4,
+      "weight": 9.0
     },
     {
       "team": "Fire Truck Club C3",
@@ -301,7 +301,7 @@
       "last_date": "2026-08-16",
       "graded": true,
       "rung": 2.26,
-      "weight": 6.46
+      "weight": 6.29
     },
     {
       "team": "Wings Plus",
@@ -355,7 +355,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.57,
-      "weight": 11.16
+      "weight": 10.86
     },
     {
       "team": "K. Love Brewing",
@@ -409,7 +409,7 @@
       "last_date": "2026-01-24",
       "graded": true,
       "rung": 1.55,
-      "weight": 4.56
+      "weight": 4.44
     },
     {
       "team": "Fire Truck Club D",
@@ -440,7 +440,7 @@
       "last_date": "2025-10-26",
       "graded": true,
       "rung": 1.75,
-      "weight": 2.79
+      "weight": 2.72
     },
     {
       "team": "PB Hooker$ D",
@@ -471,7 +471,7 @@
       "last_date": "2025-08-28",
       "graded": true,
       "rung": 1.68,
-      "weight": 6.6
+      "weight": 6.43
     },
     {
       "team": "No Regretzkys C3",
@@ -502,7 +502,7 @@
       "last_date": "2025-05-21",
       "graded": true,
       "rung": 1.38,
-      "weight": 6.61
+      "weight": 6.44
     }
   ],
   "log": [
@@ -1450,6 +1450,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9685,
+      "team": "Zambronies",
+      "opponent": "Bandits",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1469,16 +1484,16 @@
   ],
   "tenure": {
     "first_date": "2025-01-30",
-    "last_date": "2026-11-08",
-    "days": 647,
+    "last_date": "2026-12-06",
+    "days": 675,
     "seasons": 8
   },
   "league_mix": {
-    "games": 63,
+    "games": 64,
     "our_league_pct": 94,
     "d_pct": 22,
     "by_league": {
-      "BH Adult": 59,
+      "BH Adult": 60,
       "ID Adult": 4
     }
   },

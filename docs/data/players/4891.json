@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 56,
+    "graded_gp": 57,
     "graded_stints": 5,
     "confidence": "high",
     "base_score": 0.99,
@@ -17,7 +17,7 @@
     "wowy": {
       "with_diff": 2.12,
       "without_diff": -0.17,
-      "with_gp": 33,
+      "with_gp": 34,
       "without_gp": 6,
       "swing": 2.29
     },
@@ -33,7 +33,7 @@
     "gap": -0.51,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Top-end D (high confidence): 0.17 P/GP in C3 (0th pct over 12 GP); 0.51 P/GP in D (47th pct over 45 GP). Adjustments: +0.25 with-vs-without (+2.12 goal diff/game dressed vs -0.17 without). Trajectory: fading (1.23 \u2192 0.87). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end D (high confidence): 0.17 P/GP in C3 (0th pct over 12 GP); 0.52 P/GP in D (47th pct over 46 GP). Adjustments: +0.25 with-vs-without (+2.12 goal diff/game dressed vs -0.17 without). Trajectory: fading (1.23 \u2192 0.87). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -64,35 +64,34 @@
     "L5": {
       "gp": 5,
       "goals": 1,
-      "assists": 0,
-      "points": 1,
-      "points_per_game": 0.2
+      "assists": 1,
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
       "goals": 3,
-      "assists": 0,
-      "points": 3,
-      "points_per_game": 0.3
+      "assists": 1,
+      "points": 4,
+      "points_per_game": 0.4
     },
     "L20": {
       "gp": 20,
       "goals": 5,
-      "assists": 0,
-      "points": 5,
-      "points_per_game": 0.25
+      "assists": 1,
+      "points": 6,
+      "points_per_game": 0.3
     },
     "All": {
-      "gp": 57,
+      "gp": 58,
       "goals": 14,
-      "assists": 11,
-      "points": 25,
-      "points_per_game": 0.44
+      "assists": 12,
+      "points": 26,
+      "points_per_game": 0.45
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       0,
@@ -101,25 +100,26 @@
       0,
       0,
       1,
-      0
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,9.0 L 53.3,16.0 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.25,
+      "value": -0.05,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 45,
+      "gp": 46,
       "goals": 12,
-      "assists": 11,
-      "points": 23,
-      "points_per_game": 0.51,
-      "division_avg_ppg": 0.64,
-      "pct": 47.0
+      "assists": 12,
+      "points": 24,
+      "points_per_game": 0.52,
+      "division_avg_ppg": 0.65,
+      "pct": 46.9
     },
     {
       "tier": "C3",
@@ -184,15 +184,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-20",
-      "gp": 8,
-      "points": 3,
+      "gp": 9,
+      "points": 4,
       "goals": 3,
-      "assists": 0,
+      "assists": 1,
       "teams": [
         "Oathe HC C3 (Adult C3 Lower)",
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 0.38
+      "points_per_game": 0.44
     }
   ],
   "stints": [
@@ -231,24 +231,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 3,
-      "assists": 0,
-      "points": 3,
+      "assists": 1,
+      "points": 4,
       "pims": 0,
-      "points_per_game": 0.43,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 25.0,
-        "rank": 70,
-        "of": 93,
+        "pct": 27.4,
+        "rank": 66,
+        "of": 94,
         "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-10-20",
-      "last_date": "2026-11-29",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 0.88,
-      "weight": 7.0
+      "rung": 0.91,
+      "weight": 8.0
     },
     {
       "team": "Oathe HC C3",
@@ -279,7 +279,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 1.0,
-      "weight": 10.12
+      "weight": 10.05
     },
     {
       "team": "Oathe HC C3",
@@ -310,7 +310,7 @@
       "last_date": "2026-05-27",
       "graded": true,
       "rung": 1.19,
-      "weight": 12.57
+      "weight": 12.49
     },
     {
       "team": "Oathe HC C3",
@@ -341,7 +341,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 0.31,
-      "weight": 8.27
+      "weight": 8.21
     },
     {
       "team": "Oathe HC C3",
@@ -372,7 +372,7 @@
       "last_date": "2025-09-18",
       "graded": true,
       "rung": 1.44,
-      "weight": 7.92
+      "weight": 7.87
     }
   ],
   "log": [
@@ -1230,6 +1230,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9686,
+      "team": "Oathe HC D",
+      "opponent": "Broward Barracudas",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1243,16 +1258,16 @@
   ],
   "tenure": {
     "first_date": "2025-06-15",
-    "last_date": "2026-11-29",
-    "days": 532,
+    "last_date": "2026-12-06",
+    "days": 539,
     "seasons": 5
   },
   "league_mix": {
-    "games": 57,
+    "games": 58,
     "our_league_pct": 100,
     "d_pct": 79,
     "by_league": {
-      "BH Adult": 57
+      "BH Adult": 58
     }
   },
   "vs_us": {
@@ -1307,7 +1322,7 @@
   },
   "situational": {
     "points_by_period": {
-      "1": 6,
+      "1": 7,
       "2": 3,
       "3": 6,
       "OT": 0
@@ -1319,7 +1334,7 @@
   "wowy": {
     "with_diff": 2.12,
     "without_diff": -0.17,
-    "with_gp": 33,
+    "with_gp": 34,
     "without_gp": 6,
     "swing": 2.29
   },

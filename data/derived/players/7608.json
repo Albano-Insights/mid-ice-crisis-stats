@@ -3,14 +3,14 @@
   "name": "Juho Hirvonen",
   "is_ours": false,
   "caliber": {
-    "score": 0.62,
+    "score": 0.64,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 27,
+    "graded_gp": 28,
     "graded_stints": 4,
     "confidence": "medium",
-    "base_score": 0.62,
+    "base_score": 0.64,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.005,
@@ -22,18 +22,18 @@
       "swing": 0.04
     },
     "trajectory": {
-      "recent": 0.78,
-      "earlier": 0.25,
-      "delta": 0.53,
-      "direction": "rising"
+      "recent": 0.26,
+      "earlier": 1.5,
+      "delta": -1.24,
+      "direction": "fading"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.38,
+    "gap": -0.36,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (medium confidence): 0.10 P/GP in D (1st pct over 20 GP); 0.71 P/GP in C4 (54th pct over 7 GP). Adjustments: +0.01 with-vs-without (-0.27 goal diff/game dressed vs -0.31 without). Trajectory: rising (0.25 \u2192 0.78). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.10 P/GP in D (1st pct over 20 GP); 0.62 P/GP in C4 (50th pct over 8 GP). Adjustments: +0.01 with-vs-without (-0.27 goal diff/game dressed vs -0.31 without). Trajectory: fading (1.50 \u2192 0.26). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club",
@@ -72,16 +72,15 @@
       "points_per_game": 0.3
     },
     "All": {
-      "gp": 27,
+      "gp": 28,
       "goals": 2,
       "assists": 5,
       "points": 7,
-      "points_per_game": 0.26
+      "points_per_game": 0.25
     }
   },
   "trend": {
     "sparkline": [
-      0,
       2,
       0,
       0,
@@ -90,9 +89,10 @@
       0,
       0,
       1,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,9.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
       "value": -0.6,
@@ -102,13 +102,13 @@
   "levels": [
     {
       "tier": "C4",
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 5,
       "points": 5,
-      "points_per_game": 0.71,
-      "division_avg_ppg": 0.78,
-      "pct": 54.4
+      "points_per_game": 0.62,
+      "division_avg_ppg": 0.77,
+      "pct": 50.0
     },
     {
       "tier": "D",
@@ -161,14 +161,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 7,
+      "gp": 8,
       "points": 5,
       "goals": 0,
       "assists": 5,
       "teams": [
         "Zambronies (Adult C4)"
       ],
-      "points_per_game": 0.71
+      "points_per_game": 0.62
     }
   ],
   "stints": [
@@ -184,24 +184,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 5,
       "points": 5,
       "pims": 0,
-      "points_per_game": 0.71,
+      "points_per_game": 0.62,
       "rank": {
-        "pct": 54.4,
-        "rank": 42,
+        "pct": 50.0,
+        "rank": 46,
         "of": 91,
-        "division_avg_ppg": 0.78,
+        "division_avg_ppg": 0.77,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.57,
-      "weight": 6.99
+      "rung": 1.5,
+      "weight": 8.0
     },
     {
       "team": "Fire Truck Club",
@@ -232,7 +232,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 0.25,
-      "weight": 9.0
+      "weight": 8.88
     },
     {
       "team": "Fire Truck Club D",
@@ -263,7 +263,7 @@
       "last_date": "2026-08-04",
       "graded": true,
       "rung": 0.25,
-      "weight": 2.7
+      "weight": 2.67
     },
     {
       "team": "Fire Truck Club D",
@@ -294,7 +294,7 @@
       "last_date": "2026-06-04",
       "graded": true,
       "rung": 0.28,
-      "weight": 6.8
+      "weight": 6.71
     }
   ],
   "log": [
@@ -702,6 +702,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9685,
+      "team": "Zambronies",
+      "opponent": "Bandits",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -715,16 +730,16 @@
   ],
   "tenure": {
     "first_date": "2026-02-19",
-    "last_date": "2026-11-22",
-    "days": 276,
+    "last_date": "2026-12-06",
+    "days": 290,
     "seasons": 4
   },
   "league_mix": {
-    "games": 27,
-    "our_league_pct": 67,
-    "d_pct": 74,
+    "games": 28,
+    "our_league_pct": 68,
+    "d_pct": 71,
     "by_league": {
-      "BH Adult": 18,
+      "BH Adult": 19,
       "ID Adult": 9
     }
   },

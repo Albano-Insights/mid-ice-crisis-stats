@@ -3,21 +3,21 @@
   "name": "Nikolay Bukharov",
   "is_ours": false,
   "caliber": {
-    "score": 1.51,
+    "score": 1.58,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 8,
+    "graded_gp": 9,
     "graded_stints": 1,
     "confidence": "low",
-    "base_score": 1.51,
+    "base_score": 1.58,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
     "wowy": {
-      "with_diff": -3.0,
+      "with_diff": -2.56,
       "without_diff": null,
-      "with_gp": 8,
+      "with_gp": 9,
       "without_gp": 0,
       "swing": null
     },
@@ -25,10 +25,10 @@
   },
   "fit": {
     "direction": "level",
-    "gap": 0.26,
+    "gap": 0.33,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (low confidence): 0.88 P/GP in D (67th pct over 8 GP). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (low confidence): 0.89 P/GP in D (72nd pct over 9 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Night Raiders",
@@ -48,30 +48,30 @@
     "L5": {
       "gp": 5,
       "goals": 7,
-      "assists": 0,
-      "points": 7,
-      "points_per_game": 1.4
+      "assists": 1,
+      "points": 8,
+      "points_per_game": 1.6
     },
     "L10": {
-      "gp": 8,
+      "gp": 9,
       "goals": 7,
-      "assists": 0,
-      "points": 7,
-      "points_per_game": 0.88
+      "assists": 1,
+      "points": 8,
+      "points_per_game": 0.89
     },
     "L20": {
-      "gp": 8,
+      "gp": 9,
       "goals": 7,
-      "assists": 0,
-      "points": 7,
-      "points_per_game": 0.88
+      "assists": 1,
+      "points": 8,
+      "points_per_game": 0.89
     },
     "All": {
-      "gp": 8,
+      "gp": 9,
       "goals": 7,
-      "assists": 0,
-      "points": 7,
-      "points_per_game": 0.88
+      "assists": 1,
+      "points": 8,
+      "points_per_game": 0.89
     }
   },
   "trend": {
@@ -83,39 +83,40 @@
       3,
       0,
       4,
-      0
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 8.6,16.0 L 17.1,16.0 L 25.7,16.0 L 34.3,5.5 L 42.9,16.0 L 51.4,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,16.0 L 15.0,16.0 L 22.5,16.0 L 30.0,5.5 L 37.5,16.0 L 45.0,2.0 L 52.5,16.0 L 60.0,12.5\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
-      "value": 2.188,
-      "label": "+2.19/gm"
+      "value": 1.95,
+      "label": "+1.95/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 8,
+      "gp": 9,
       "goals": 7,
-      "assists": 0,
-      "points": 7,
-      "points_per_game": 0.88,
+      "assists": 1,
+      "points": 8,
+      "points_per_game": 0.89,
       "division_avg_ppg": 0.79,
-      "pct": 67.4
+      "pct": 72.0
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-20",
-      "gp": 8,
-      "points": 7,
+      "gp": 9,
+      "points": 8,
       "goals": 7,
-      "assists": 0,
+      "assists": 1,
       "teams": [
         "Night Raiders (Adult D1)"
       ],
-      "points_per_game": 0.88
+      "points_per_game": 0.89
     }
   ],
   "stints": [
@@ -131,24 +132,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 7,
-      "assists": 0,
-      "points": 7,
-      "pims": 12,
-      "points_per_game": 0.88,
+      "assists": 1,
+      "points": 8,
+      "pims": 14,
+      "points_per_game": 0.89,
       "rank": {
-        "pct": 67.4,
-        "rank": 31,
-        "of": 93,
+        "pct": 72.0,
+        "rank": 27,
+        "of": 94,
         "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.51,
-      "weight": 8.0
+      "rung": 1.58,
+      "weight": 9.0
     }
   ],
   "log": [
@@ -271,6 +272,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 2
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9682,
+      "team": "Night Raiders",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 2
     }
   ],
   "position": null,
@@ -282,16 +298,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-20",
-    "last_date": "2026-11-21",
-    "days": 62,
+    "last_date": "2026-12-06",
+    "days": 77,
     "seasons": 1
   },
   "league_mix": {
-    "games": 8,
+    "games": 9,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 8
+      "BH Adult": 9
     }
   },
   "vs_us": {
@@ -320,7 +336,7 @@
   "situational": {
     "points_by_period": {
       "1": 1,
-      "2": 1,
+      "2": 2,
       "3": 5,
       "OT": 0
     },
@@ -329,9 +345,9 @@
     "game_winners": 1
   },
   "wowy": {
-    "with_diff": -3.0,
+    "with_diff": -2.56,
     "without_diff": null,
-    "with_gp": 8,
+    "with_gp": 9,
     "without_gp": 0,
     "swing": null
   },

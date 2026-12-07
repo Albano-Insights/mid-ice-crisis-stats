@@ -3,14 +3,14 @@
   "name": "Troy Motter",
   "is_ours": false,
   "caliber": {
-    "score": 2.2,
+    "score": 2.19,
     "tier": "C3",
     "descriptor": "Top-end",
     "label": "Top-end C3",
-    "graded_gp": 125,
+    "graded_gp": 126,
     "graded_stints": 16,
     "confidence": "high",
-    "base_score": 1.93,
+    "base_score": 1.92,
     "persistence_bonus": 0.3,
     "seasons_at_top_tier": 3,
     "wowy_adjustment": -0.03,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.95,
-      "earlier": 1.84,
-      "delta": 0.11,
+      "earlier": 1.82,
+      "delta": 0.13,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.55,
+    "gap": -0.56,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Top-end C3 (high confidence): 0.61 P/GP in C2 (47th pct over 23 GP); 0.60 P/GP in C3 (42nd pct over 72 GP); 0.83 P/GP in D (72nd pct over 35 GP). Adjustments: +0.30 for 3 seasons kept at their top level; -0.03 with-vs-without (-1.45 goal diff/game dressed vs -1.21 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end C3 (high confidence): 0.61 P/GP in C2 (47th pct over 23 GP); 0.59 P/GP in C3 (42nd pct over 73 GP); 0.83 P/GP in D (72nd pct over 35 GP). Adjustments: +0.30 for 3 seasons kept at their top level; -0.03 with-vs-without (-1.45 goal diff/game dressed vs -1.21 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Screaming Eagles",
@@ -52,10 +52,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 1,
+      "goals": 0,
       "assists": 2,
-      "points": 3,
-      "points_per_game": 0.6
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
@@ -72,7 +72,7 @@
       "points_per_game": 0.6
     },
     "All": {
-      "gp": 130,
+      "gp": 131,
       "goals": 50,
       "assists": 36,
       "points": 86,
@@ -81,7 +81,6 @@
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       0,
       2,
@@ -90,13 +89,14 @@
       1,
       0,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,9.0 L 40.0,9.0 L 46.7,16.0 L 53.3,16.0 L 60.0,9.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,9.0 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.0,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.5,
+      "label": "-0.50/gm"
     }
   },
   "levels": [
@@ -112,13 +112,13 @@
     },
     {
       "tier": "C3",
-      "gp": 72,
+      "gp": 73,
       "goals": 23,
       "assists": 20,
       "points": 43,
-      "points_per_game": 0.6,
+      "points_per_game": 0.59,
       "division_avg_ppg": 0.79,
-      "pct": 42.5
+      "pct": 41.9
     },
     {
       "tier": "C2",
@@ -264,14 +264,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-15",
-      "gp": 3,
+      "gp": 4,
       "points": 2,
       "goals": 1,
       "assists": 1,
       "teams": [
         "Screaming Eagles (Adult C3 Lower)"
       ],
-      "points_per_game": 0.67
+      "points_per_game": 0.5
     }
   ],
   "stints": [
@@ -287,24 +287,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 1,
       "assists": 1,
       "points": 2,
       "pims": 0,
-      "points_per_game": 0.67,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 57.5,
-        "rank": 35,
-        "of": 81,
-        "division_avg_ppg": 0.75,
+        "pct": 43.3,
+        "rank": 46,
+        "of": 83,
+        "division_avg_ppg": 0.73,
         "peers": "all skaters"
       },
       "first_date": "2026-10-15",
-      "last_date": "2026-11-19",
+      "last_date": "2026-12-05",
       "graded": true,
-      "rung": 1.86,
-      "weight": 3.0
+      "rung": 1.65,
+      "weight": 4.0
     },
     {
       "team": "Screaming Eagles",
@@ -335,7 +335,7 @@
       "last_date": "2026-11-10",
       "graded": true,
       "rung": 2.61,
-      "weight": 8.92
+      "weight": 8.79
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -389,7 +389,7 @@
       "last_date": "2026-08-30",
       "graded": true,
       "rung": 1.98,
-      "weight": 4.63
+      "weight": 4.56
     },
     {
       "team": "Screaming Eagles",
@@ -420,7 +420,7 @@
       "last_date": "2026-07-19",
       "graded": true,
       "rung": 3.17,
-      "weight": 7.12
+      "weight": 7.01
     },
     {
       "team": "AlliBladers",
@@ -451,7 +451,7 @@
       "last_date": "2026-05-09",
       "graded": true,
       "rung": 0.4,
-      "weight": 4.16
+      "weight": 4.1
     },
     {
       "team": "Screaming Eagles",
@@ -482,7 +482,7 @@
       "last_date": "2026-05-28",
       "graded": true,
       "rung": 2.26,
-      "weight": 7.62
+      "weight": 7.51
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -513,7 +513,7 @@
       "last_date": "2026-05-27",
       "graded": true,
       "rung": 1.0,
-      "weight": 5.08
+      "weight": 5.0
     },
     {
       "team": "Tusken Skaters C3",
@@ -567,7 +567,7 @@
       "last_date": "2026-01-11",
       "graded": true,
       "rung": 1.1,
-      "weight": 4.46
+      "weight": 4.39
     },
     {
       "team": "Screaming Eagles",
@@ -598,7 +598,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 2.0,
-      "weight": 3.03
+      "weight": 2.99
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -629,7 +629,7 @@
       "last_date": "2026-02-04",
       "graded": true,
       "rung": 1.84,
-      "weight": 7.61
+      "weight": 7.49
     },
     {
       "team": "Screaming Eagles",
@@ -660,7 +660,7 @@
       "last_date": "2026-01-28",
       "graded": true,
       "rung": 2.02,
-      "weight": 8.31
+      "weight": 8.19
     },
     {
       "team": "Screaming Eagles",
@@ -714,7 +714,7 @@
       "last_date": "2025-09-11",
       "graded": true,
       "rung": 1.44,
-      "weight": 5.96
+      "weight": 5.87
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -745,7 +745,7 @@
       "last_date": "2025-08-27",
       "graded": true,
       "rung": 1.56,
-      "weight": 3.92
+      "weight": 3.86
     },
     {
       "team": "Screaming Eagles",
@@ -799,7 +799,7 @@
       "last_date": "2025-05-18",
       "graded": true,
       "rung": 2.23,
-      "weight": 6.53
+      "weight": 6.43
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -830,7 +830,7 @@
       "last_date": "2025-05-21",
       "graded": true,
       "rung": 2.14,
-      "weight": 5.35
+      "weight": 5.27
     },
     {
       "team": "AlliBladers",
@@ -861,7 +861,7 @@
       "last_date": "2025-03-16",
       "graded": true,
       "rung": 1.7,
-      "weight": 7.82
+      "weight": 7.7
     }
   ],
   "log": [
@@ -2814,6 +2814,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 9099,
+      "team": "Screaming Eagles",
+      "opponent": "FLs Bar and Lounge",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -2828,16 +2843,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-22",
-    "last_date": "2026-11-19",
-    "days": 788,
+    "last_date": "2026-12-05",
+    "days": 804,
     "seasons": 11
   },
   "league_mix": {
-    "games": 130,
+    "games": 131,
     "our_league_pct": 71,
     "d_pct": 27,
     "by_league": {
-      "BH Adult": 92,
+      "BH Adult": 93,
       "ID Adult": 38
     }
   },

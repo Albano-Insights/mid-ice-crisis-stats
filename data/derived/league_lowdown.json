@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:41+00:00",
+  "generated_at": "2026-12-07T17:29+00:00",
   "week": {
     "13": {
       "season_label": "WM Fall 2025",
@@ -716,38 +716,12 @@
     "19": {
       "season_label": "WFall 2026",
       "level_label": "Adult D1",
-      "from": "2026-11-29",
-      "to": "2026-12-06",
-      "label": "Nov 29 \u2013 Dec 6",
+      "from": "2026-11-30",
+      "to": "2026-12-07",
+      "label": "Nov 30 \u2013 Dec 7",
       "is_final_week": false,
       "widened": false,
       "games": [
-        {
-          "game_id": 9068,
-          "iso_date": "2026-11-29",
-          "date": "Sun Nov 29",
-          "decided_in": null,
-          "headline": "Puckaneers beat PB Hooker$ D 6-4",
-          "home": "Puckaneers",
-          "away": "PB Hooker$ D",
-          "hf": 6,
-          "af": 4,
-          "video": null,
-          "is_ours": false
-        },
-        {
-          "game_id": 9071,
-          "iso_date": "2026-11-29",
-          "date": "Sun Nov 29",
-          "decided_in": null,
-          "headline": "Oathe HC D beat Rink Ratz D1 4-2",
-          "home": "Oathe HC D",
-          "away": "Rink Ratz D1",
-          "hf": 4,
-          "af": 2,
-          "video": null,
-          "is_ours": false
-        },
         {
           "game_id": 9084,
           "iso_date": "2026-12-01",
@@ -773,6 +747,32 @@
           "af": 2,
           "video": null,
           "is_ours": false
+        },
+        {
+          "game_id": 9682,
+          "iso_date": "2026-12-06",
+          "date": "Sun Dec 6",
+          "decided_in": "OT",
+          "headline": "Night Raiders edge Rink Ratz D1 7-6 in OT",
+          "home": "Rink Ratz D1",
+          "away": "Night Raiders",
+          "hf": 6,
+          "af": 7,
+          "video": null,
+          "is_ours": false
+        },
+        {
+          "game_id": 9686,
+          "iso_date": "2026-12-06",
+          "date": "Sun Dec 6",
+          "decided_in": null,
+          "headline": "Oathe HC D beat Broward Barracudas 5-3",
+          "home": "Broward Barracudas",
+          "away": "Oathe HC D",
+          "hf": 3,
+          "af": 5,
+          "video": null,
+          "is_ours": false
         }
       ],
       "movers": [
@@ -785,6 +785,22 @@
           "played": 1
         },
         {
+          "name": "Night Raiders",
+          "is_us": false,
+          "from_rank": 8,
+          "to_rank": 7,
+          "pts_gained": 2,
+          "played": 1
+        },
+        {
+          "name": "Oathe HC D",
+          "is_us": false,
+          "from_rank": 2,
+          "to_rank": 2,
+          "pts_gained": 2,
+          "played": 1
+        },
+        {
           "name": "Puckaneers",
           "is_us": false,
           "from_rank": 6,
@@ -793,49 +809,57 @@
           "played": 1
         },
         {
+          "name": "Rink Ratz D1",
+          "is_us": false,
+          "from_rank": 3,
+          "to_rank": 3,
+          "pts_gained": 1,
+          "played": 1
+        },
+        {
           "name": "Broward Barracudas",
           "is_us": false,
           "from_rank": 4,
           "to_rank": 5,
           "pts_gained": 0,
-          "played": 0
+          "played": 1
         }
       ],
       "leaders": [
         {
-          "player_id": 9332,
-          "name": "Antonio Garcia",
-          "team": "Puckaneers",
-          "gp": 2,
-          "g": 3,
-          "a": 1,
-          "p": 4,
-          "is_us": false
-        },
-        {
-          "player_id": 4927,
-          "name": "Jeremiah Cannon",
-          "team": "PB Hooker$ D",
-          "gp": 2,
-          "g": 3,
-          "a": 1,
-          "p": 4,
-          "is_us": false
-        },
-        {
-          "player_id": 933,
-          "name": "Louis Schulze",
-          "team": "PB Hooker$ D",
-          "gp": 2,
-          "g": 2,
+          "player_id": 7771,
+          "name": "Bryan Curran",
+          "team": "Night Raiders",
+          "gp": 1,
+          "g": 5,
           "a": 0,
-          "p": 2,
+          "p": 5,
           "is_us": false
         },
         {
-          "player_id": 1200,
-          "name": "Zach Kirschner",
+          "player_id": 7648,
+          "name": "Tomer Shua-Haim",
+          "team": "Rink Ratz D1",
+          "gp": 1,
+          "g": 3,
+          "a": 0,
+          "p": 3,
+          "is_us": false
+        },
+        {
+          "player_id": 888,
+          "name": "Will Coane",
           "team": "Oathe HC D",
+          "gp": 1,
+          "g": 3,
+          "a": 0,
+          "p": 3,
+          "is_us": false
+        },
+        {
+          "player_id": 9684,
+          "name": "Albert Delaney",
+          "team": "Broward Barracudas",
           "gp": 1,
           "g": 2,
           "a": 0,
@@ -843,9 +867,9 @@
           "is_us": false
         },
         {
-          "player_id": 716,
-          "name": "Joseph Diglio",
-          "team": "Puckaneers",
+          "player_id": 4927,
+          "name": "Jeremiah Cannon",
+          "team": "PB Hooker$ D",
           "gp": 1,
           "g": 1,
           "a": 1,
@@ -860,10 +884,30 @@
           "detail": "2 for, 3 against across 1 game."
         },
         {
+          "kind": "high_scoring",
+          "headline": "13 goals in one game",
+          "detail": "Night Raiders edge Rink Ratz D1 7-6 in OT (Sun Dec 6)."
+        },
+        {
+          "kind": "hat_trick",
+          "headline": "Will Coane scored 3",
+          "detail": "A hat trick for Oathe HC D this week."
+        },
+        {
+          "kind": "hat_trick",
+          "headline": "Tomer Shua-Haim scored 3",
+          "detail": "A hat trick for Rink Ratz D1 this week."
+        },
+        {
+          "kind": "hat_trick",
+          "headline": "Bryan Curran scored 5",
+          "detail": "A hat trick for Night Raiders this week."
+        },
+        {
           "kind": "week_leader",
-          "headline": "Antonio Garcia led the week with 4 points",
-          "detail": "3G 1A in 2 games for Puckaneers.",
-          "player_id": 9332
+          "headline": "Bryan Curran led the week with 5 points",
+          "detail": "5G 0A in 1 game for Night Raiders.",
+          "player_id": 7771
         },
         {
           "kind": "mover",
@@ -872,8 +916,8 @@
         },
         {
           "kind": "faller",
-          "headline": "Broward Barracudas slipped to 5th",
-          "detail": "Down from 4th without playing, passed from below."
+          "headline": "Fire Truck Club D slipped to 8th",
+          "detail": "Down from 7th after 1 game."
         }
       ]
     }
@@ -881,8 +925,8 @@
   "league": {
     "league_label": "BH Adult",
     "season_label": "WFall 2026",
-    "as_of": "2026-12-06",
-    "compared_to": "2026-12-01",
+    "as_of": "2026-12-07",
+    "compared_to": "2026-12-02",
     "our_level_id": 79,
     "divisions": [
       {
@@ -921,7 +965,7 @@
           "gp": 7,
           "diff": 23
         },
-        "tightness_rank": 6
+        "tightness_rank": 7
       },
       {
         "level_id": 50,
@@ -940,7 +984,7 @@
           "gp": 9,
           "diff": 27
         },
-        "tightness_rank": 4
+        "tightness_rank": 6
       },
       {
         "level_id": 82,
@@ -959,7 +1003,7 @@
           "gp": 11,
           "diff": 23
         },
-        "tightness_rank": 7
+        "tightness_rank": 8
       },
       {
         "level_id": 81,
@@ -997,7 +1041,7 @@
           "gp": 12,
           "diff": 21
         },
-        "tightness_rank": 8
+        "tightness_rank": 9
       },
       {
         "level_id": 15,
@@ -1006,9 +1050,9 @@
         "team_count": 6,
         "ranked": {
           "teams": 6,
-          "ppg_spread": 0.46,
-          "goals_per_game": 3.96,
-          "mean_abs_diff": 1.46
+          "ppg_spread": 0.43,
+          "goals_per_game": 3.92,
+          "mean_abs_diff": 1.19
         },
         "leader": {
           "name": "Oathe HC C3",
@@ -1016,7 +1060,7 @@
           "gp": 8,
           "diff": 21
         },
-        "tightness_rank": 5
+        "tightness_rank": 3
       },
       {
         "level_id": 25,
@@ -1025,9 +1069,9 @@
         "team_count": 6,
         "ranked": {
           "teams": 6,
-          "ppg_spread": 0.41,
-          "goals_per_game": 4.1,
-          "mean_abs_diff": 1.07
+          "ppg_spread": 0.43,
+          "goals_per_game": 4.25,
+          "mean_abs_diff": 1.3
         },
         "leader": {
           "name": "Lobos",
@@ -1035,7 +1079,7 @@
           "gp": 9,
           "diff": 16
         },
-        "tightness_rank": 3
+        "tightness_rank": 4
       },
       {
         "level_id": 80,
@@ -1044,17 +1088,17 @@
         "team_count": 6,
         "ranked": {
           "teams": 6,
-          "ppg_spread": 0.48,
-          "goals_per_game": 4.13,
-          "mean_abs_diff": 1.78
+          "ppg_spread": 0.45,
+          "goals_per_game": 4.12,
+          "mean_abs_diff": 1.75
         },
         "leader": {
           "name": "Zambronies",
           "pts": 15,
-          "gp": 9,
-          "diff": 18
+          "gp": 10,
+          "diff": 14
         },
-        "tightness_rank": 9
+        "tightness_rank": 5
       },
       {
         "level_id": 79,
@@ -1063,9 +1107,9 @@
         "team_count": 8,
         "ranked": {
           "teams": 8,
-          "ppg_spread": 0.39,
-          "goals_per_game": 4.1,
-          "mean_abs_diff": 1.53
+          "ppg_spread": 0.38,
+          "goals_per_game": 4.16,
+          "mean_abs_diff": 1.46
         },
         "leader": {
           "name": "Mid Ice Crisis",
@@ -1082,15 +1126,15 @@
         "team_count": 4,
         "ranked": {
           "teams": 4,
-          "ppg_spread": 0.53,
-          "goals_per_game": 5.03,
-          "mean_abs_diff": 2.64
+          "ppg_spread": 0.51,
+          "goals_per_game": 5.0,
+          "mean_abs_diff": 2.5
         },
         "leader": {
           "name": "Florida Freeze",
-          "pts": 14,
-          "gp": 9,
-          "diff": 30
+          "pts": 16,
+          "gp": 10,
+          "diff": 31
         },
         "tightness_rank": 11
       }
@@ -1110,23 +1154,23 @@
       },
       {
         "kind": "hat_rarity",
-        "headline": "212 hat tricks league-wide, 10 of them in Adult D1",
+        "headline": "219 hat tricks league-wide, 13 of them in Adult D1",
         "detail": "Goals are harder to come by in bunches down here than anywhere above us."
       },
       {
         "kind": "tightest",
         "headline": "Adult C1 Upper is the tightest race in the league",
-        "detail": "0.26 points-per-game spread across 6 teams. Adult D2 is the most lopsided at 0.53."
+        "detail": "0.26 points-per-game spread across 6 teams. Adult D2 is the most lopsided at 0.51."
       },
       {
         "kind": "goals_per_game",
         "headline": "Adult A is the highest-scoring division",
-        "detail": "6.67 goals per team per game, against 3.96 in Adult C3 Lower."
+        "detail": "6.67 goals per team per game, against 3.92 in Adult C3 Lower."
       },
       {
         "kind": "our_rank",
         "headline": "Adult D1 is the 2nd tightest of 11 ranked divisions",
-        "detail": "0.39 points-per-game spread, 4.1 goals per team per game, average margin 1.53 a game."
+        "detail": "0.38 points-per-game spread, 4.16 goals per team per game, average margin 1.46 a game."
       },
       {
         "kind": "best_record",
@@ -1135,14 +1179,14 @@
       },
       {
         "kind": "week_gainer",
-        "headline": "Daniel Gracia gained 12 points since Dec 1",
+        "headline": "Daniel Gracia gained 12 points since Dec 2",
         "detail": "8G 4A in 2 games for Globo Gym King Cobras C3 (Adult C3 Upper).",
         "player_id": 2399
       },
       {
         "kind": "week_climber",
         "headline": "iOne Sport took 2 points out of the week",
-        "detail": "1 games since Dec 1 (Adult A)."
+        "detail": "1 games since Dec 2 (Adult A)."
       }
     ]
   }

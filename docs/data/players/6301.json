@@ -3,14 +3,14 @@
   "name": "Max Bagnoli",
   "is_ours": false,
   "caliber": {
-    "score": 1.57,
+    "score": 1.6,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 76,
+    "graded_gp": 78,
     "graded_stints": 7,
     "confidence": "high",
-    "base_score": 1.42,
+    "base_score": 1.45,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": null,
@@ -22,18 +22,18 @@
       "swing": null
     },
     "trajectory": {
-      "recent": 1.33,
-      "earlier": 2.06,
-      "delta": -0.73,
+      "recent": 1.31,
+      "earlier": 1.85,
+      "delta": -0.53,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.68,
+    "gap": -0.65,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level C3 (high confidence): 0.30 P/GP in C3 (16th pct over 40 GP); 0.89 P/GP in D (72nd pct over 28 GP); 0.62 P/GP in C4 (48th pct over 8 GP). Adjustments: +0.15 for 2 seasons kept at their top level. Trajectory: fading (2.06 \u2192 1.33). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level C3 (high confidence): 0.32 P/GP in C3 (17th pct over 41 GP); 0.89 P/GP in D (72nd pct over 28 GP); 0.67 P/GP in C4 (58th pct over 9 GP). Adjustments: +0.15 for 2 seasons kept at their top level. Trajectory: fading (1.85 \u2192 1.31). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Bandits",
@@ -70,30 +70,28 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 6,
-      "assists": 2,
-      "points": 8,
-      "points_per_game": 0.8
-    },
-    "L20": {
-      "gp": 20,
       "goals": 7,
       "assists": 2,
       "points": 9,
-      "points_per_game": 0.45
+      "points_per_game": 0.9
+    },
+    "L20": {
+      "gp": 20,
+      "goals": 8,
+      "assists": 2,
+      "points": 10,
+      "points_per_game": 0.5
     },
     "All": {
-      "gp": 76,
-      "goals": 30,
+      "gp": 78,
+      "goals": 32,
       "assists": 12,
-      "points": 42,
-      "points_per_game": 0.55
+      "points": 44,
+      "points_per_game": 0.56
     }
   },
   "trend": {
     "sparkline": [
-      1,
-      0,
       1,
       1,
       0,
@@ -101,25 +99,27 @@
       1,
       0,
       3,
-      0
+      0,
+      1,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,16.0 L 13.3,11.3 L 20.0,11.3 L 26.7,16.0 L 33.3,11.3 L 40.0,11.3 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,11.3 L 13.3,16.0 L 20.0,11.3 L 26.7,11.3 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,11.3 L 60.0,11.3\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.5,
-      "label": "+0.50/gm"
+      "direction": "steady",
+      "value": 0.25,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 8,
-      "goals": 4,
+      "gp": 9,
+      "goals": 5,
       "assists": 1,
-      "points": 5,
-      "points_per_game": 0.62,
-      "division_avg_ppg": 0.78,
-      "pct": 47.8
+      "points": 6,
+      "points_per_game": 0.67,
+      "division_avg_ppg": 0.77,
+      "pct": 57.8
     },
     {
       "tier": "D",
@@ -133,13 +133,13 @@
     },
     {
       "tier": "C3",
-      "gp": 40,
-      "goals": 9,
+      "gp": 41,
+      "goals": 10,
       "assists": 3,
-      "points": 12,
-      "points_per_game": 0.3,
-      "division_avg_ppg": 0.86,
-      "pct": 15.7
+      "points": 13,
+      "points_per_game": 0.32,
+      "division_avg_ppg": 0.87,
+      "pct": 16.8
     }
   ],
   "seasons": [
@@ -184,15 +184,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 15,
-      "points": 8,
-      "goals": 6,
+      "gp": 17,
+      "points": 10,
+      "goals": 8,
       "assists": 2,
       "teams": [
         "Bandits (Adult C4)",
         "Fire Truck Club C3 (Adult C3 Upper)"
       ],
-      "points_per_game": 0.53
+      "points_per_game": 0.59
     }
   ],
   "stints": [
@@ -208,24 +208,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 8,
-      "goals": 4,
+      "gp": 9,
+      "goals": 5,
       "assists": 1,
-      "points": 5,
+      "points": 6,
       "pims": 0,
-      "points_per_game": 0.62,
+      "points_per_game": 0.67,
       "rank": {
-        "pct": 47.8,
-        "rank": 48,
+        "pct": 57.8,
+        "rank": 39,
         "of": 91,
-        "division_avg_ppg": 0.78,
+        "division_avg_ppg": 0.77,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-11-22",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.47,
-      "weight": 7.9
+      "rung": 1.62,
+      "weight": 9.0
     },
     {
       "team": "Fire Truck Club C3",
@@ -239,24 +239,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 7,
-      "goals": 2,
+      "gp": 8,
+      "goals": 3,
       "assists": 1,
-      "points": 3,
+      "points": 4,
       "pims": 27,
-      "points_per_game": 0.43,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 37.2,
-        "rank": 55,
-        "of": 87,
-        "division_avg_ppg": 0.79,
+        "pct": 40.2,
+        "rank": 49,
+        "of": 88,
+        "division_avg_ppg": 0.84,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-12-05",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 2.06,
-      "weight": 7.0
+      "rung": 2.1,
+      "weight": 8.0
     },
     {
       "team": "Fire Truck Club C3",
@@ -287,7 +287,7 @@
       "last_date": "2026-08-29",
       "graded": true,
       "rung": 2.03,
-      "weight": 8.2
+      "weight": 8.19
     },
     {
       "team": "Bandits",
@@ -318,7 +318,7 @@
       "last_date": "2026-08-29",
       "graded": true,
       "rung": 1.06,
-      "weight": 10.02
+      "weight": 10.01
     },
     {
       "team": "Florida Freeze",
@@ -349,7 +349,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.56,
-      "weight": 11.71
+      "weight": 11.7
     },
     {
       "team": "Fire Truck Club C3",
@@ -380,7 +380,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.0,
-      "weight": 10.87
+      "weight": 10.86
     },
     {
       "team": "Florida Freeze",
@@ -411,7 +411,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 1.1,
-      "weight": 10.43
+      "weight": 10.42
     }
   ],
   "log": [
@@ -1554,6 +1554,36 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9683,
+      "team": "Fire Truck Club C3",
+      "opponent": "Hockers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9685,
+      "team": "Bandits",
+      "opponent": "Zambronies",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1567,16 +1597,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-12-05",
-    "days": 426,
+    "last_date": "2026-12-06",
+    "days": 427,
     "seasons": 4
   },
   "league_mix": {
-    "games": 76,
+    "games": 78,
     "our_league_pct": 100,
-    "d_pct": 37,
+    "d_pct": 36,
     "by_league": {
-      "BH Adult": 76
+      "BH Adult": 78
     }
   },
   "vs_us": {

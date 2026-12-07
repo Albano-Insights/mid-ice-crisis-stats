@@ -3,11 +3,11 @@
   "name": "Alex Watts",
   "is_ours": false,
   "caliber": {
-    "score": 1.08,
+    "score": 1.09,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 32,
+    "graded_gp": 33,
     "graded_stints": 4,
     "confidence": "high",
     "base_score": 1.16,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.02,
-      "earlier": 1.82,
-      "delta": -0.8,
+      "earlier": 1.69,
+      "delta": -0.67,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.42,
+    "gap": -0.41,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (high confidence): 0.29 P/GP in C3 (4th pct over 7 GP); 0.76 P/GP in D (50th pct over 21 GP); 1.00 P/GP in C4 (71st pct over 4 GP). Adjustments: -0.07 with-vs-without (-0.24 goal diff/game dressed vs +0.33 without). Trajectory: fading (1.82 \u2192 1.02). Right where the numbers say they belong.",
+  "verdict": "Solid D (high confidence): 0.29 P/GP in C3 (4th pct over 7 GP); 0.76 P/GP in D (50th pct over 21 GP); 0.80 P/GP in C4 (63rd pct over 5 GP). Adjustments: -0.07 with-vs-without (-0.24 goal diff/game dressed vs +0.33 without). Trajectory: fading (1.69 \u2192 1.02). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Bandits",
@@ -72,16 +72,15 @@
       "points_per_game": 0.8
     },
     "All": {
-      "gp": 32,
+      "gp": 33,
       "goals": 13,
       "assists": 9,
       "points": 22,
-      "points_per_game": 0.69
+      "points_per_game": 0.67
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       2,
@@ -90,9 +89,10 @@
       0,
       3,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,6.7 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,6.7 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.4,
@@ -102,13 +102,13 @@
   "levels": [
     {
       "tier": "C4",
-      "gp": 4,
+      "gp": 5,
       "goals": 1,
       "assists": 3,
       "points": 4,
-      "points_per_game": 1.0,
-      "division_avg_ppg": 0.78,
-      "pct": 71.1
+      "points_per_game": 0.8,
+      "division_avg_ppg": 0.77,
+      "pct": 62.8
     },
     {
       "tier": "D",
@@ -171,14 +171,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-08",
-      "gp": 4,
+      "gp": 5,
       "points": 4,
       "goals": 1,
       "assists": 3,
       "teams": [
         "Bandits (Adult C4)"
       ],
-      "points_per_game": 1.0
+      "points_per_game": 0.8
     }
   ],
   "stints": [
@@ -194,24 +194,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 4,
+      "gp": 5,
       "goals": 1,
       "assists": 3,
       "points": 4,
-      "pims": 0,
-      "points_per_game": 1.0,
+      "pims": 4,
+      "points_per_game": 0.8,
       "rank": {
-        "pct": 71.1,
-        "rank": 23,
+        "pct": 62.8,
+        "rank": 33,
         "of": 91,
-        "division_avg_ppg": 0.78,
+        "division_avg_ppg": 0.77,
         "peers": "all skaters"
       },
       "first_date": "2026-10-08",
-      "last_date": "2026-11-22",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.82,
-      "weight": 4.0
+      "rung": 1.69,
+      "weight": 5.0
     },
     {
       "team": "Bandits",
@@ -242,7 +242,7 @@
       "last_date": "2026-08-29",
       "graded": true,
       "rung": 1.06,
-      "weight": 6.46
+      "weight": 6.37
     },
     {
       "team": "Florida Freeze",
@@ -273,7 +273,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.6,
-      "weight": 6.78
+      "weight": 6.69
     },
     {
       "team": "Florida Freeze",
@@ -304,7 +304,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 0.64,
-      "weight": 9.81
+      "weight": 9.68
     }
   ],
   "log": [
@@ -787,6 +787,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9685,
+      "team": "Bandits",
+      "opponent": "Zambronies",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 4
     }
   ],
   "position": null,
@@ -799,16 +814,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-11-22",
-    "days": 413,
+    "last_date": "2026-12-06",
+    "days": 427,
     "seasons": 4
   },
   "league_mix": {
-    "games": 32,
+    "games": 33,
     "our_league_pct": 100,
-    "d_pct": 66,
+    "d_pct": 64,
     "by_league": {
-      "BH Adult": 32
+      "BH Adult": 33
     }
   },
   "vs_us": {

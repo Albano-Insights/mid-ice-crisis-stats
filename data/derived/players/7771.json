@@ -3,37 +3,37 @@
   "name": "Bryan Curran",
   "is_ours": false,
   "caliber": {
-    "score": 2.55,
+    "score": 2.54,
     "tier": "C2",
     "descriptor": "Entry-level",
     "label": "Entry-level C2",
-    "graded_gp": 31,
+    "graded_gp": 32,
     "graded_stints": 3,
     "confidence": "high",
-    "base_score": 2.3,
+    "base_score": 2.29,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.25,
     "wowy": {
-      "with_diff": -1.5,
+      "with_diff": -1.0,
       "without_diff": -4.5,
-      "with_gp": 4,
+      "with_gp": 5,
       "without_gp": 4,
-      "swing": 3.0
+      "swing": 3.5
     },
     "trajectory": {
-      "recent": 2.71,
-      "earlier": 1.87,
-      "delta": 0.84,
+      "recent": 2.39,
+      "earlier": 2.0,
+      "delta": 0.39,
       "direction": "rising"
     }
   },
   "fit": {
     "direction": "above",
-    "gap": 0.8,
+    "gap": 0.79,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Entry-level C2 (high confidence): 0.77 P/GP in C2 (63rd pct over 13 GP); 0.57 P/GP in C3 (58th pct over 14 GP); 1.75 P/GP in D (98th pct over 4 GP). Adjustments: +0.25 with-vs-without (-1.50 goal diff/game dressed vs -4.50 without). Trajectory: rising (1.87 \u2192 2.71). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C2 (high confidence): 0.77 P/GP in C2 (63rd pct over 13 GP); 0.57 P/GP in C3 (58th pct over 14 GP); 2.40 P/GP in D (100th pct over 5 GP). Adjustments: +0.25 with-vs-without (-1.00 goal diff/game dressed vs -4.50 without). Trajectory: rising (2.00 \u2192 2.39). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Tusken Skaters C3",
@@ -52,36 +52,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 8,
+      "goals": 10,
       "assists": 2,
-      "points": 10,
-      "points_per_game": 2.0
+      "points": 12,
+      "points_per_game": 2.4
     },
     "L10": {
       "gp": 10,
-      "goals": 9,
+      "goals": 14,
       "assists": 3,
-      "points": 12,
-      "points_per_game": 1.2
+      "points": 17,
+      "points_per_game": 1.7
     },
     "L20": {
       "gp": 20,
-      "goals": 12,
-      "assists": 6,
-      "points": 18,
-      "points_per_game": 0.9
+      "goals": 17,
+      "assists": 5,
+      "points": 22,
+      "points_per_game": 1.1
     },
     "All": {
-      "gp": 31,
-      "goals": 15,
+      "gp": 32,
+      "goals": 20,
       "assists": 10,
-      "points": 25,
-      "points_per_game": 0.81
+      "points": 30,
+      "points_per_game": 0.94
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       2,
@@ -90,25 +89,26 @@
       2,
       2,
       2,
-      1
+      1,
+      5
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,6.7 L 26.7,16.0 L 33.3,2.0 L 40.0,6.7 L 46.7,6.7 L 53.3,6.7 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,10.4 L 20.0,16.0 L 26.7,7.6 L 33.3,10.4 L 40.0,10.4 L 46.7,10.4 L 53.3,13.2 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
-      "value": 1.95,
-      "label": "+1.95/gm"
+      "value": 1.7,
+      "label": "+1.70/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 4,
-      "goals": 5,
+      "gp": 5,
+      "goals": 10,
       "assists": 2,
-      "points": 7,
-      "points_per_game": 1.75,
+      "points": 12,
+      "points_per_game": 2.4,
       "division_avg_ppg": 0.79,
-      "pct": 97.8
+      "pct": 100.0
     },
     {
       "tier": "C3",
@@ -159,14 +159,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-25",
-      "gp": 4,
-      "points": 7,
-      "goals": 5,
+      "gp": 5,
+      "points": 12,
+      "goals": 10,
       "assists": 2,
       "teams": [
         "Night Raiders (Adult D1)"
       ],
-      "points_per_game": 1.75
+      "points_per_game": 2.4
     }
   ],
   "stints": [
@@ -182,24 +182,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 4,
-      "goals": 5,
+      "gp": 5,
+      "goals": 10,
       "assists": 2,
-      "points": 7,
+      "points": 12,
       "pims": 2,
-      "points_per_game": 1.75,
+      "points_per_game": 2.4,
       "rank": {
-        "pct": 97.8,
-        "rank": 3,
-        "of": 93,
+        "pct": 100.0,
+        "rank": 1,
+        "of": 94,
         "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-10-25",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.97,
-      "weight": 4.0
+      "rung": 2.0,
+      "weight": 5.0
     },
     {
       "team": "Tusken Skaters C3",
@@ -230,7 +230,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 1.87,
-      "weight": 14.0
+      "weight": 13.82
     },
     {
       "team": "Tusken Skaters C3",
@@ -261,7 +261,7 @@
       "last_date": "2026-07-05",
       "graded": true,
       "rung": 2.94,
-      "weight": 11.38
+      "weight": 11.23
     }
   ],
   "log": [
@@ -729,6 +729,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 4
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9682,
+      "team": "Night Raiders",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 5,
+      "assists": 0,
+      "pts": 5,
+      "pims": 0
     }
   ],
   "position": null,
@@ -741,17 +756,17 @@
   ],
   "tenure": {
     "first_date": "2026-03-15",
-    "last_date": "2026-11-22",
-    "days": 252,
+    "last_date": "2026-12-06",
+    "days": 266,
     "seasons": 3
   },
   "league_mix": {
-    "games": 31,
-    "our_league_pct": 13,
-    "d_pct": 13,
+    "games": 32,
+    "our_league_pct": 16,
+    "d_pct": 16,
     "by_league": {
       "ID Adult": 27,
-      "BH Adult": 4
+      "BH Adult": 5
     }
   },
   "vs_us": {
@@ -779,21 +794,21 @@
   },
   "situational": {
     "points_by_period": {
-      "1": 0,
-      "2": 4,
-      "3": 3,
-      "OT": 0
+      "1": 1,
+      "2": 6,
+      "3": 4,
+      "OT": 1
     },
-    "late_close_points": 0,
+    "late_close_points": 2,
     "pp_points": 0,
-    "game_winners": 0
+    "game_winners": 1
   },
   "wowy": {
-    "with_diff": -1.5,
+    "with_diff": -1.0,
     "without_diff": -4.5,
-    "with_gp": 4,
+    "with_gp": 5,
     "without_gp": 4,
-    "swing": 3.0
+    "swing": 3.5
   },
   "plus_minus": null,
   "division_teams_now": [

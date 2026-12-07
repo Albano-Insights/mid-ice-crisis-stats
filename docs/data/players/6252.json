@@ -3,14 +3,14 @@
   "name": "Chris Blanchette",
   "is_ours": false,
   "caliber": {
-    "score": 1.14,
+    "score": 1.13,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 34,
+    "graded_gp": 35,
     "graded_stints": 3,
     "confidence": "high",
-    "base_score": 0.61,
+    "base_score": 0.6,
     "persistence_bonus": 0.3,
     "seasons_at_top_tier": 3,
     "wowy_adjustment": 0.231,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.63,
-      "earlier": 0.55,
-      "delta": 0.08,
+      "earlier": 0.52,
+      "delta": 0.11,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.14,
+    "gap": 0.13,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (high confidence): 0.24 P/GP in D (24th pct over 34 GP). Adjustments: +0.30 for 3 seasons kept at their top level; +0.23 with-vs-without (-0.15 goal diff/game dressed vs -2.00 without). Right where the numbers say they belong.",
+  "verdict": "Solid D (high confidence): 0.23 P/GP in D (23rd pct over 35 GP). Adjustments: +0.30 for 3 seasons kept at their top level; +0.23 with-vs-without (-0.15 goal diff/game dressed vs -2.00 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club",
@@ -67,21 +67,20 @@
     "L20": {
       "gp": 20,
       "goals": 3,
-      "assists": 4,
-      "points": 7,
-      "points_per_game": 0.35
+      "assists": 3,
+      "points": 6,
+      "points_per_game": 0.3
     },
     "All": {
-      "gp": 34,
+      "gp": 35,
       "goals": 3,
       "assists": 5,
       "points": 8,
-      "points_per_game": 0.24
+      "points_per_game": 0.23
     }
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       0,
       2,
@@ -90,9 +89,10 @@
       0,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
       "value": -0.7,
@@ -102,13 +102,13 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 34,
+      "gp": 35,
       "goals": 3,
       "assists": 5,
       "points": 8,
-      "points_per_game": 0.24,
+      "points_per_game": 0.23,
       "division_avg_ppg": 0.56,
-      "pct": 23.7
+      "pct": 23.0
     }
   ],
   "seasons": [
@@ -139,14 +139,14 @@
     {
       "season_label": "ID Fall 2026",
       "first_date": "2026-07-30",
-      "gp": 11,
+      "gp": 12,
       "points": 3,
       "goals": 2,
       "assists": 1,
       "teams": [
         "Fire Truck Club (Adult D)"
       ],
-      "points_per_game": 0.27
+      "points_per_game": 0.25
     }
   ],
   "stints": [
@@ -162,24 +162,24 @@
         "label": "D"
       },
       "is_us": false,
-      "gp": 11,
+      "gp": 12,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 6,
-      "points_per_game": 0.27,
+      "points_per_game": 0.25,
       "rank": {
-        "pct": 19.8,
-        "rank": 78,
+        "pct": 18.2,
+        "rank": 79,
         "of": 97,
         "division_avg_ppg": 0.57,
         "peers": "all skaters"
       },
       "first_date": "2026-07-30",
-      "last_date": "2026-11-22",
+      "last_date": "2026-12-06",
       "graded": true,
-      "rung": 0.55,
-      "weight": 11.0
+      "rung": 0.52,
+      "weight": 12.0
     },
     {
       "team": "Fire Truck Club D",
@@ -210,7 +210,7 @@
       "last_date": "2026-06-04",
       "graded": true,
       "rung": 0.88,
-      "weight": 11.05
+      "weight": 10.91
     },
     {
       "team": "South Side Squabblers",
@@ -241,7 +241,7 @@
       "last_date": "2026-01-25",
       "graded": true,
       "rung": 0.31,
-      "weight": 7.51
+      "weight": 7.41
     }
   ],
   "log": [
@@ -754,6 +754,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9861,
+      "team": "Fire Truck Club",
+      "opponent": "Ice Dogs D",
+      "season_label": "ID Fall 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -767,16 +782,16 @@
   ],
   "tenure": {
     "first_date": "2025-09-21",
-    "last_date": "2026-11-22",
-    "days": 427,
+    "last_date": "2026-12-06",
+    "days": 441,
     "seasons": 3
   },
   "league_mix": {
-    "games": 34,
-    "our_league_pct": 38,
+    "games": 35,
+    "our_league_pct": 37,
     "d_pct": 100,
     "by_league": {
-      "ID Adult": 21,
+      "ID Adult": 22,
       "BH Adult": 13
     }
   },
