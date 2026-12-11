@@ -7,7 +7,7 @@
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 96,
+    "graded_gp": 97,
     "graded_stints": 10,
     "confidence": "high",
     "base_score": 2.15,
@@ -23,8 +23,8 @@
     },
     "trajectory": {
       "recent": 2.28,
-      "earlier": 1.7,
-      "delta": 0.59,
+      "earlier": 1.76,
+      "delta": 0.52,
       "direction": "rising"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.85,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid C3 (high confidence): 1.00 P/GP in C2 (52nd pct over 3 GP); 0.75 P/GP in C3 (57th pct over 85 GP); 0.67 P/GP in D (82nd pct over 9 GP). Trajectory: rising (1.70 \u2192 2.28). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid C3 (high confidence): 1.00 P/GP in C2 (52nd pct over 3 GP); 0.76 P/GP in C3 (58th pct over 86 GP); 0.67 P/GP in D (82nd pct over 9 GP). Trajectory: rising (1.76 \u2192 2.28). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Backdoor Bandits",
@@ -64,35 +64,34 @@
     "L5": {
       "gp": 5,
       "goals": 1,
-      "assists": 3,
-      "points": 4,
-      "points_per_game": 0.8
+      "assists": 2,
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
       "goals": 3,
-      "assists": 7,
-      "points": 10,
-      "points_per_game": 1.0
+      "assists": 8,
+      "points": 11,
+      "points_per_game": 1.1
     },
     "L20": {
       "gp": 20,
-      "goals": 12,
+      "goals": 11,
       "assists": 10,
-      "points": 22,
-      "points_per_game": 1.1
+      "points": 21,
+      "points_per_game": 1.05
     },
     "All": {
-      "gp": 97,
+      "gp": 98,
       "goals": 33,
-      "assists": 40,
-      "points": 73,
-      "points_per_game": 0.75
+      "assists": 41,
+      "points": 74,
+      "points_per_game": 0.76
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       3,
       1,
@@ -101,13 +100,14 @@
       0,
       1,
       1,
-      0
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,11.3 L 26.7,6.7 L 33.3,6.7 L 40.0,16.0 L 46.7,11.3 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,11.3 L 20.0,6.7 L 26.7,6.7 L 33.3,16.0 L 40.0,11.3 L 46.7,11.3 L 53.3,16.0 L 60.0,11.3\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.45,
-      "label": "steady"
+      "direction": "cold",
+      "value": -1.05,
+      "label": "-1.05/gm"
     }
   },
   "levels": [
@@ -123,13 +123,13 @@
     },
     {
       "tier": "C3",
-      "gp": 85,
+      "gp": 86,
       "goals": 31,
-      "assists": 33,
-      "points": 64,
-      "points_per_game": 0.75,
+      "assists": 34,
+      "points": 65,
+      "points_per_game": 0.76,
       "division_avg_ppg": 0.76,
-      "pct": 57.4
+      "pct": 57.5
     },
     {
       "tier": "C2",
@@ -210,15 +210,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 9,
-      "points": 10,
+      "gp": 10,
+      "points": 11,
       "goals": 3,
-      "assists": 7,
+      "assists": 8,
       "teams": [
         "Backdoor Bandits (Adult C2)",
         "Broward Benders (Adult C3 Upper)"
       ],
-      "points_per_game": 1.11
+      "points_per_game": 1.1
     }
   ],
   "stints": [
@@ -251,7 +251,7 @@
       "last_date": "2026-12-07",
       "graded": true,
       "rung": 3.02,
-      "weight": 3.0
+      "weight": 2.99
     },
     {
       "team": "Broward Benders",
@@ -265,24 +265,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 6,
+      "gp": 7,
       "goals": 2,
-      "assists": 5,
-      "points": 7,
+      "assists": 6,
+      "points": 8,
       "pims": 0,
-      "points_per_game": 1.17,
+      "points_per_game": 1.14,
       "rank": {
-        "pct": 77.0,
-        "rank": 21,
-        "of": 88,
-        "division_avg_ppg": 0.84,
+        "pct": 75.0,
+        "rank": 23,
+        "of": 89,
+        "division_avg_ppg": 0.83,
         "peers": "all skaters"
       },
       "first_date": "2026-10-04",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-10",
       "graded": true,
-      "rung": 2.66,
-      "weight": 5.99
+      "rung": 2.62,
+      "weight": 7.0
     },
     {
       "team": "Broward Benders",
@@ -313,7 +313,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 2.64,
-      "weight": 10.04
+      "weight": 10.01
     },
     {
       "team": "Ice Dogs",
@@ -344,7 +344,7 @@
       "last_date": "2026-09-01",
       "graded": true,
       "rung": 1.52,
-      "weight": 10.03
+      "weight": 10.0
     },
     {
       "team": "Broward Benders",
@@ -375,7 +375,7 @@
       "last_date": "2026-06-03",
       "graded": true,
       "rung": 2.59,
-      "weight": 10.89
+      "weight": 10.85
     },
     {
       "team": "Puckaneers",
@@ -429,7 +429,7 @@
       "last_date": "2026-01-15",
       "graded": true,
       "rung": 1.91,
-      "weight": 8.07
+      "weight": 8.05
     },
     {
       "team": "Broward Benders",
@@ -460,7 +460,7 @@
       "last_date": "2026-01-25",
       "graded": true,
       "rung": 2.49,
-      "weight": 8.15
+      "weight": 8.13
     },
     {
       "team": "Motorboatin' Joes",
@@ -491,7 +491,7 @@
       "last_date": "2025-09-07",
       "graded": true,
       "rung": 1.83,
-      "weight": 5.84
+      "weight": 5.82
     },
     {
       "team": "Puckaneers",
@@ -522,7 +522,7 @@
       "last_date": "2025-09-18",
       "graded": true,
       "rung": 1.48,
-      "weight": 5.24
+      "weight": 5.23
     },
     {
       "team": "Puckaneers",
@@ -553,7 +553,7 @@
       "last_date": "2025-01-14",
       "graded": true,
       "rung": 1.43,
-      "weight": 6.74
+      "weight": 6.72
     }
   ],
   "log": [
@@ -2011,6 +2011,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": 9123,
+      "team": "Broward Benders",
+      "opponent": "Hockers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -2026,16 +2041,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-16",
-    "last_date": "2026-12-07",
-    "days": 812,
+    "last_date": "2026-12-10",
+    "days": 815,
     "seasons": 6
   },
   "league_mix": {
-    "games": 97,
+    "games": 98,
     "our_league_pct": 100,
     "d_pct": 9,
     "by_league": {
-      "BH Adult": 97
+      "BH Adult": 98
     }
   },
   "vs_us": null,
