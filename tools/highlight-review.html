@@ -1,0 +1,437 @@
+<title>Highlight Cut Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: sticky player rail on the left, scrolling clip ledger on the right; stacks at phone width. */
+:root {
+  --bg:        #f2f4f6;
+  --surface:   #ffffff;
+  --sunk:      #e6eaee;
+  --line:      #d3dae1;
+  --fg:        #161d24;
+  --fg-dim:    #5a6773;
+  --fg-faint:  #8794a1;
+  --lamp:      #d11f2a;   /* the goal light */
+  --keep:      #11795c;
+  --keep-bg:   #dcf2ea;
+  --cut:       #96a2ad;
+  --cut-bg:    #e4e9ed;
+  --focus:     #1c63d4;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:#11161b; --surface:#1a2129; --sunk:#141a20; --line:#2b353f;
+    --fg:#e8edf2; --fg-dim:#9fadba; --fg-faint:#6d7c8a;
+    --lamp:#ff4b55; --keep:#4fd1a5; --keep-bg:#10332a; --cut:#6d7c8a; --cut-bg:#222a32;
+    --focus:#6aa6ff; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:#11161b; --surface:#1a2129; --sunk:#141a20; --line:#2b353f;
+  --fg:#e8edf2; --fg-dim:#9fadba; --fg-faint:#6d7c8a;
+  --lamp:#ff4b55; --keep:#4fd1a5; --keep-bg:#10332a; --cut:#6d7c8a; --cut-bg:#222a32;
+  --focus:#6aa6ff; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 56px;
+}
+.wrap { max-width: 1240px; margin: 0 auto; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+
+header.top { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 16px; margin-bottom:4px; }
+h1 { font-family: var(--display); font-weight:700; font-size: clamp(27px, 4.2vw, 38px);
+     letter-spacing:.3px; margin:0; text-wrap:balance; text-transform:uppercase; }
+.score { font-family: var(--mono); font-weight:600; font-size:14px; color: var(--fg-dim);
+         font-variant-numeric: tabular-nums; }
+.sub { color: var(--fg-dim); font-size:13.5px; margin:0 0 18px; max-width:66ch; }
+
+.cols { display:grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap:22px; align-items:start; }
+@media (max-width: 900px) { .cols { grid-template-columns: 1fr; } }
+
+/* ---- player rail ---- */
+.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 8px); display:grid; gap:12px; min-width:0; }
+@media (max-width: 900px) { .rail { position: static; } }
+.screen { background:#000; border:1px solid var(--line); border-radius:8px; overflow:hidden;
+          aspect-ratio: 16/9; display:grid; place-items:center; position:relative; }
+.screen video { width:100%; height:100%; display:block; object-fit:contain; background:#000; }
+.pick { text-align:center; padding:22px 18px; color:#c3ccd5; display:grid; gap:12px; justify-items:center; }
+.pick p { margin:0; font-size:13px; max-width:40ch; line-height:1.45; color:#9aa6b2; }
+.pick strong { color:#e8edf2; font-size:14.5px; font-weight:600; display:block; margin-bottom:2px; }
+
+.nowline { display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-height:24px; }
+.nowtag { font-family:var(--display); text-transform:uppercase; letter-spacing:.6px; font-weight:700;
+          font-size:13px; padding:2px 8px; border-radius:3px; color:#fff; background:var(--lamp); }
+.nowtag.pen { background: var(--fg-dim); }
+.nowtxt { font-weight:600; font-size:14.5px; min-width:0; }
+.nowclock { font-family:var(--mono); font-size:12.5px; color:var(--fg-dim); font-variant-numeric:tabular-nums; }
+
+.track { height:8px; background:var(--sunk); border:1px solid var(--line); border-radius:99px;
+         position:relative; overflow:hidden; }
+.track i { position:absolute; inset:0 100% 0 0; background:var(--lamp); display:block; }
+.track b { position:absolute; top:0; bottom:0; width:2px; background:var(--fg); opacity:.55; }
+
+.controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+button { font:inherit; font-size:13.5px; font-weight:500; cursor:pointer; border-radius:6px;
+         border:1px solid var(--line); background:var(--surface); color:var(--fg);
+         padding:7px 12px; transition: background .12s, border-color .12s; }
+button:hover:not(:disabled) { background:var(--sunk); }
+button:disabled { opacity:.42; cursor:not-allowed; }
+button.primary { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+button.primary:hover:not(:disabled) { opacity:.88; background:var(--fg); }
+button.keep { background:var(--keep-bg); border-color:var(--keep); color:var(--keep); font-weight:600; }
+button.cut  { background:var(--cut-bg); border-color:var(--cut); color:var(--fg-dim); font-weight:600; }
+.spacer { flex:1 1 auto; }
+.nudge { display:flex; gap:0; }
+.nudge button { border-radius:0; padding:7px 9px; font-family:var(--mono); font-size:12px; margin-left:-1px; }
+.nudge button:first-child { border-radius:6px 0 0 6px; margin-left:0; }
+.nudge button:last-child { border-radius:0 6px 6px 0; }
+.nudgelabel { font-size:11.5px; color:var(--fg-faint); text-transform:uppercase; letter-spacing:.5px;
+              align-self:center; margin-right:2px; font-weight:600; }
+
+/* ---- ledger ---- */
+.ledger { display:grid; gap:7px; min-width:0; }
+.tally { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline; padding:11px 13px;
+         background:var(--surface); border:1px solid var(--line); border-radius:8px; }
+.tally span { font-size:13px; color:var(--fg-dim); }
+.tally b { font-family:var(--mono); font-variant-numeric:tabular-nums; color:var(--fg); font-weight:600; }
+
+.clip { display:grid; grid-template-columns: 30px 1fr auto; gap:11px; align-items:center;
+        padding:9px 12px; background:var(--surface); border:1px solid var(--line);
+        border-radius:8px; cursor:pointer; text-align:left; width:100%; }
+.clip:hover { background:var(--sunk); }
+.clip.on { border-color:var(--fg); box-shadow: inset 3px 0 0 var(--lamp); }
+.clip.is-cut { opacity:.5; }
+.clip .n { font-family:var(--mono); font-size:11.5px; color:var(--fg-faint); font-variant-numeric:tabular-nums; }
+.clip .m { min-width:0; display:grid; gap:1px; }
+.clip .t { font-weight:600; font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.clip .d { font-family:var(--mono); font-size:11.5px; color:var(--fg-dim); font-variant-numeric:tabular-nums; }
+.clip .s { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.6px;
+           padding:2px 7px; border-radius:99px; white-space:nowrap; }
+.s.undec { background:var(--sunk); color:var(--fg-faint); }
+.s.kept  { background:var(--keep-bg); color:var(--keep); }
+.s.cutd  { background:var(--cut-bg); color:var(--fg-dim); }
+
+.note { display:grid; gap:6px; padding:11px 13px; background:var(--surface);
+        border:1px solid var(--line); border-radius:8px; }
+.note label { font-size:11.5px; text-transform:uppercase; letter-spacing:.5px; color:var(--fg-faint); font-weight:600; }
+.note textarea { font:inherit; font-size:13.5px; width:100%; min-height:62px; resize:vertical;
+                 background:var(--sunk); color:var(--fg); border:1px solid var(--line);
+                 border-radius:6px; padding:8px 10px; }
+
+.status { font-size:12.5px; color:var(--fg-faint); padding:9px 13px; background:var(--surface);
+          border:1px solid var(--line); border-radius:8px; }
+.status.warn { color:var(--lamp); border-color:var(--lamp); }
+kbd { font-family:var(--mono); font-size:11px; background:var(--sunk); border:1px solid var(--line);
+      border-bottom-width:2px; border-radius:4px; padding:1px 5px; color:var(--fg-dim); }
+.keys { font-size:12px; color:var(--fg-faint); display:flex; flex-wrap:wrap; gap:4px 11px; align-items:center; }
+.hid { display:none; }
+@media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1>Highlight Cut Review</h1>
+    <div class="score">GAME 9132 &middot; MID ICE CRISIS 8 &ndash; OATHE HC D 2 &middot; DEC 12 2026</div>
+  </header>
+  <p class="sub">Fourteen clips cut from the hand-keyed anchors. Watch each one, keep it or drop it, and
+    nudge the in and out points where the camera was slow. The video stays on your machine &mdash; nothing is uploaded.</p>
+
+  <div class="cols">
+    <div class="rail">
+      <div class="screen">
+        <div class="pick" id="pick">
+          <div>
+            <strong>Load the game master</strong>
+            <p>Pick <span class="mono">2026-12-12 North Rink_youtube.mp4</span> from the game folder. It is read
+               straight from disk by this page and never leaves your computer.</p>
+          </div>
+          <button class="primary" id="pickbtn" type="button">Choose video file</button>
+          <input type="file" id="file" accept="video/mp4,video/*" class="hid">
+        </div>
+        <video id="v" playsinline preload="metadata" class="hid"></video>
+      </div>
+
+      <div class="nowline">
+        <span class="nowtag" id="nowtag">GOAL</span>
+        <span class="nowtxt" id="nowtxt">&mdash;</span>
+        <span class="nowclock" id="nowclock"></span>
+      </div>
+
+      <div class="track" id="track"><i id="fill"></i><b id="mark"></b></div>
+
+      <div class="controls">
+        <button class="primary" id="play" type="button" disabled>Play clip</button>
+        <button id="prev" type="button">Previous</button>
+        <button id="next" type="button">Next</button>
+        <span class="spacer"></span>
+        <button class="keep" id="keep" type="button">Keep</button>
+        <button class="cut" id="cut" type="button">Drop</button>
+      </div>
+
+      <div class="controls">
+        <span class="nudgelabel">In</span>
+        <span class="nudge">
+          <button id="in-5" type="button" title="Start 5s earlier">&minus;5</button>
+          <button id="in-2" type="button" title="Start 2s earlier">&minus;2</button>
+          <button id="in+2" type="button" title="Start 2s later">+2</button>
+          <button id="in+5" type="button" title="Start 5s later">+5</button>
+        </span>
+        <span class="nudgelabel" style="margin-left:6px">Out</span>
+        <span class="nudge">
+          <button id="out-5" type="button" title="End 5s earlier">&minus;5</button>
+          <button id="out-2" type="button" title="End 2s earlier">&minus;2</button>
+          <button id="out+2" type="button" title="End 2s later">+2</button>
+          <button id="out+5" type="button" title="End 5s later">+5</button>
+        </span>
+        <span class="spacer"></span>
+        <button id="reset" type="button">Reset</button>
+      </div>
+
+      <div class="keys">
+        <span><kbd>Space</kbd> play</span><span><kbd>K</kbd> keep</span><span><kbd>D</kbd> drop</span>
+        <span><kbd>J</kbd>/<kbd>L</kbd> prev / next</span><span><kbd>&larr;</kbd>/<kbd>&rarr;</kbd> scrub 2s</span>
+      </div>
+    </div>
+
+    <div class="ledger">
+      <div class="tally">
+        <span>Keeping <b id="t-keep">0</b></span>
+        <span>Dropped <b id="t-cut">0</b></span>
+        <span>Undecided <b id="t-und">14</b></span>
+        <span>Reel <b id="t-len">0:00</b></span>
+      </div>
+      <div id="list"></div>
+      <div class="note">
+        <label for="notes">Notes for this clip</label>
+        <textarea id="notes" placeholder="e.g. camera swings late, start 5s earlier"></textarea>
+      </div>
+      <div class="status" id="status">Connecting&hellip;</div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Anchors are the RAW event instants from data/film_anchors/9132.json. The clip window is this
+// page's own; the 20 s lead-in that film_sync applies to the dashboard links is not in them.
+var GAME = "9132";
+var PRE = 20, POST = 12;
+var EVENTS = [
+  { t: 378,  kind: "PENALTY", text: "Mid Ice Crisis #31 Slashing",      when: "1st 10:52" },
+  { t: 1172, kind: "GOAL",    text: "Mid Ice Crisis — John Shortreed",  when: "1st 14.4" },
+  { t: 1358, kind: "GOAL",    text: "Mid Ice Crisis — Kevin Zimmerman", when: "2nd 13:34" },
+  { t: 1714, kind: "GOAL",    text: "Mid Ice Crisis — Matthew Killeen", when: "2nd 9:12" },
+  { t: 2042, kind: "GOAL",    text: "Mid Ice Crisis — Derek Dettman",   when: "2nd 5:32" },
+  { t: 2162, kind: "GOAL",    text: "Mid Ice Crisis — Derek Dettman",   when: "2nd 4:25" },
+  { t: 2390, kind: "GOAL",    text: "Oathe HC D — Yossi Miller",        when: "2nd 2:06" },
+  { t: 2513, kind: "PENALTY", text: "Oathe HC D #8 Tripping",          when: "2nd 54.0" },
+  { t: 2596, kind: "PENALTY", text: "Oathe HC D #3 Roughing",          when: "2nd 03.2" },
+  { t: 3088, kind: "GOAL",    text: "Oathe HC D",                      when: "3rd 9:47" },
+  { t: 3196, kind: "GOAL",    text: "Mid Ice Crisis — Ryan Smith",     when: "3rd 8:32" },
+  { t: 3270, kind: "GOAL",    text: "Mid Ice Crisis — Derek Dettman",  when: "3rd 7:51" },
+  { t: 3338, kind: "GOAL",    text: "Mid Ice Crisis — Brad Leitch",    when: "3rd 7:20" },
+  { t: 3718, kind: "PENALTY", text: "Oathe HC D #19 Hooking",          when: "3rd 1:29" }
+];
+
+var state = EVENTS.map(function (e, i) {
+  return { i: i, ev: e, pre: PRE, post: POST, decision: null, note: "" };
+});
+var cur = 0, db = null, saveTimer = null, loaded = false;
+
+function $(id) { return document.getElementById(id); }
+function clipStart(c) { return Math.max(0, c.ev.t - c.pre); }
+function clipEnd(c)   { return c.ev.t + c.post; }
+function fmt(s) {
+  s = Math.max(0, Math.round(s));
+  var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
+  return (h ? h + ":" + String(m).padStart(2, "0") : String(m)) + ":" + String(x).padStart(2, "0");
+}
+
+function renderList() {
+  var box = $("list");
+  box.textContent = "";
+  state.forEach(function (c, i) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "clip" + (i === cur ? " on" : "") + (c.decision === "cut" ? " is-cut" : "");
+    var n = document.createElement("span"); n.className = "n"; n.textContent = String(i + 1).padStart(2, "0");
+    var m = document.createElement("span"); m.className = "m";
+    var t = document.createElement("span"); t.className = "t";
+    t.textContent = (c.ev.kind === "GOAL" ? "● " : "■ ") + c.ev.text;
+    var d = document.createElement("span"); d.className = "d";
+    d.textContent = c.ev.when + "  ·  " + fmt(clipStart(c)) + "–" + fmt(clipEnd(c)) +
+                    "  ·  " + (c.pre + c.post) + "s";
+    m.appendChild(t); m.appendChild(d);
+    var s = document.createElement("span");
+    s.className = "s " + (c.decision === "keep" ? "kept" : c.decision === "cut" ? "cutd" : "undec");
+    s.textContent = c.decision === "keep" ? "Keep" : c.decision === "cut" ? "Drop" : "—";
+    b.appendChild(n); b.appendChild(m); b.appendChild(s);
+    b.addEventListener("click", function () { select(i); });
+    box.appendChild(b);
+  });
+  var k = state.filter(function (c) { return c.decision === "keep"; });
+  var u = state.filter(function (c) { return !c.decision; });
+  $("t-keep").textContent = k.length;
+  $("t-cut").textContent = state.filter(function (c) { return c.decision === "cut"; }).length;
+  $("t-und").textContent = u.length;
+  $("t-len").textContent = fmt(k.reduce(function (n, c) { return n + c.pre + c.post; }, 0));
+}
+
+function renderNow() {
+  var c = state[cur];
+  $("nowtag").textContent = c.ev.kind;
+  $("nowtag").className = "nowtag" + (c.ev.kind === "PENALTY" ? " pen" : "");
+  $("nowtxt").textContent = c.ev.text;
+  $("nowclock").textContent = c.ev.when + "  ·  " + fmt(clipStart(c)) + " → " + fmt(clipEnd(c));
+  $("notes").value = c.note || "";
+  $("keep").style.opacity = c.decision === "keep" ? "1" : ".75";
+  $("cut").style.opacity = c.decision === "cut" ? "1" : ".75";
+}
+
+function select(i) {
+  cur = Math.max(0, Math.min(state.length - 1, i));
+  renderNow(); renderList();
+  var v = $("v");
+  if (loaded) { try { v.pause(); v.currentTime = clipStart(state[cur]); } catch (e) {} }
+  updateTrack();
+}
+
+function updateTrack() {
+  var c = state[cur], v = $("v");
+  var s = clipStart(c), e = clipEnd(c), span = Math.max(1, e - s);
+  var p = loaded ? Math.max(0, Math.min(1, (v.currentTime - s) / span)) : 0;
+  $("fill").style.right = (100 - p * 100) + "%";
+  $("mark").style.left = ((c.ev.t - s) / span * 100) + "%";
+}
+
+function decide(d) {
+  var c = state[cur];
+  c.decision = (c.decision === d) ? null : d;
+  renderList(); renderNow(); save(c);
+}
+
+function nudge(which, by) {
+  var c = state[cur];
+  if (which === "in") c.pre = Math.max(2, Math.min(90, c.pre + by));
+  else c.post = Math.max(2, Math.min(90, c.post + by));
+  renderNow(); renderList(); updateTrack(); save(c);
+  if (loaded) { try { $("v").currentTime = clipStart(c); } catch (e) {} }
+}
+
+// ---- persistence: decisions live in the artifact's shared store so they can be read back.
+function save(c) {
+  if (!db) { setStatus("Saved in this window only — the shared store is not available.", true); return; }
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(function () {
+    db.doc("clips/" + GAME + "-" + String(c.i + 1).padStart(2, "0")).set({
+      game: GAME, idx: c.i + 1, kind: c.ev.kind, text: c.ev.text, when: c.ev.when,
+      anchor: c.ev.t, pre: c.pre, post: c.post,
+      start: clipStart(c), end: clipEnd(c),
+      decision: c.decision, note: c.note || "", updatedAt: Date.now()
+    }).then(function () { setStatus("Saved. " + $("t-und").textContent + " clip(s) still undecided."); })
+      .catch(function (e) { setStatus("Could not save: " + (e && e.message ? e.message : "unknown"), true); });
+  }, 350);
+}
+
+function setStatus(msg, warn) {
+  var el = $("status");
+  el.textContent = msg;
+  el.className = "status" + (warn ? " warn" : "");
+}
+
+$("notes").addEventListener("input", function () { state[cur].note = this.value; save(state[cur]); });
+
+// ---- video
+$("pickbtn").addEventListener("click", function () { $("file").click(); });
+$("file").addEventListener("change", function () {
+  var f = this.files && this.files[0];
+  if (!f) return;
+  var v = $("v");
+  v.src = URL.createObjectURL(f);
+  v.classList.remove("hid");
+  $("pick").classList.add("hid");
+  loaded = true;
+  $("play").disabled = false;
+  v.addEventListener("loadedmetadata", function () {
+    try { v.currentTime = clipStart(state[cur]); } catch (e) {}
+    if (v.duration && v.duration < clipEnd(state[state.length - 1])) {
+      setStatus("That file is only " + fmt(v.duration) + " long — the encode may still be running.", true);
+    }
+  }, { once: true });
+});
+
+$("play").addEventListener("click", function () {
+  var v = $("v"), c = state[cur];
+  if (!loaded) return;
+  if (!v.paused) { v.pause(); this.textContent = "Play clip"; return; }
+  if (v.currentTime < clipStart(c) || v.currentTime >= clipEnd(c)) v.currentTime = clipStart(c);
+  v.play(); this.textContent = "Pause";
+});
+$("v").addEventListener("timeupdate", function () {
+  updateTrack();
+  if (this.currentTime >= clipEnd(state[cur])) { this.pause(); $("play").textContent = "Play clip"; }
+});
+$("v").addEventListener("pause", function () { $("play").textContent = "Play clip"; });
+
+$("prev").addEventListener("click", function () { select(cur - 1); });
+$("next").addEventListener("click", function () { select(cur + 1); });
+$("keep").addEventListener("click", function () { decide("keep"); });
+$("cut").addEventListener("click", function () { decide("cut"); });
+$("reset").addEventListener("click", function () {
+  var c = state[cur]; c.pre = PRE; c.post = POST; renderNow(); renderList(); updateTrack(); save(c);
+});
+[["in", -5], ["in", -2], ["in", 2], ["in", 5], ["out", -5], ["out", -2], ["out", 2], ["out", 5]]
+  .forEach(function (p) {
+    var id = p[0] + (p[1] > 0 ? "+" : "") + p[1];
+    var el = $(id);
+    if (el) el.addEventListener("click", function () { nudge(p[0], p[1]); });
+  });
+
+document.addEventListener("keydown", function (e) {
+  if (e.target && /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+  var v = $("v");
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+  else if (e.key === "k" || e.key === "K") { e.preventDefault(); decide("keep"); }
+  else if (e.key === "d" || e.key === "D") { e.preventDefault(); decide("cut"); }
+  else if (e.key === "j" || e.key === "J") { e.preventDefault(); select(cur - 1); }
+  else if (e.key === "l" || e.key === "L") { e.preventDefault(); select(cur + 1); }
+  else if (e.key === "ArrowLeft" && loaded) { e.preventDefault(); v.currentTime = Math.max(0, v.currentTime - 2); }
+  else if (e.key === "ArrowRight" && loaded) { e.preventDefault(); v.currentTime += 2; }
+});
+
+renderList(); renderNow();
+
+// The store answers later than first paint, and may never answer; the page is fully usable either way.
+var waited = setTimeout(function () {
+  if (!db) setStatus("Working offline — decisions are kept in this window only.", true);
+}, 10000);
+
+(window.claude && window.claude.use ? window.claude.use("db") : Promise.resolve(null))
+  .then(function (d) {
+    clearTimeout(waited);
+    db = d;
+    if (!db) { setStatus("Working offline — decisions are kept in this window only.", true); return; }
+    return db.collection("clips").where("game", "==", GAME).get().then(function (snap) {
+      var n = 0;
+      snap.docs.forEach(function (doc) {
+        var r = doc.data(); var c = state[(r.idx || 0) - 1];
+        if (!c) return;
+        if (r.decision) c.decision = r.decision;
+        if (typeof r.pre === "number") c.pre = r.pre;
+        if (typeof r.post === "number") c.post = r.post;
+        if (r.note) c.note = r.note;
+        n++;
+      });
+      renderList(); renderNow();
+      setStatus(n ? "Picked up " + n + " saved decision(s)." : "Ready. Your decisions save as you make them.");
+    });
+  })
+  .catch(function () { clearTimeout(waited); setStatus("Working offline — decisions are kept in this window only.", true); });
+</script>
