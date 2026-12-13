@@ -1501,6 +1501,7 @@ function help() {
   node livebarn.mjs sheet  <folder|files...> [--every 60]
   node livebarn.mjs detect <folder|files...> [--handshake-min 60] [--handshake-max 300] [--start-offset 0] [--no-refine]
   node livebarn.mjs build  <folder|files...> [--start T] [--end T] [--out file.mp4] [--encoder x264|nvenc] [--preset medium|slow] [--crf N] [--no-boost] [--dry-run]   encodes 2560x1440 by default (YouTube VP9 tier); --no-boost for native 1080p
+  node livebarn.mjs highlights <master.mp4> --game ID [--goals-only] [--chances] [--pre 20] [--post 12] [--out file.mp4] [--dry-run]   goal/penalty reel cut from the hand-keyed anchors
   node livebarn.mjs describe [folder] --game ID | --date YYYY-MM-DD [--us "Team Name"] [--repo path] [--notes notes.txt] [--force-title] [--no-pull]   (--us: which side is ours for a game that isn't in the dashboard data)
   node livebarn.mjs update <videoId|url> [--dir folder] [--title "..."] [--title-file f] [--desc-file f] [--privacy p] [--dry-run] [--refresh]
   node livebarn.mjs playlist list | playlist create "<title>" [--desc "..."] [--privacy public|unlisted]   manage channel playlists (upload --playlist <id> files into one)
@@ -1521,6 +1522,140 @@ async function cmdStatus(pos, opt) {
   (live view: node livebarn.mjs status --serve)`);
 }
 
-const commands = { status: cmdStatus, doctor: cmdDoctor, whichgame: cmdWhichGame, probe: cmdProbe, sheet: cmdSheet, detect: cmdDetect, build: cmdBuild, upload: cmdUpload, describe: cmdDescribe, update: cmdUpdate, refresh: cmdRefresh, link: cmdLink, film: cmdFilm, fetch: cmdFetch, playlist: cmdPlaylist };
+// ------------------------------------------------------------------- highlights (goal/penalty reel)
+// A reel is cheap ONLY because the anchors already exist: data/film_anchors/<id>.json holds the raw
+// instant of every goal and penalty, hand-keyed by the clock-freeze procedure. `film`'s automatic
+// estimates are NOT a substitute -- they are off by up to 67 s, and a 32-second clip built on a
+// 67-second error contains no goal at all. So this refuses to run without anchors rather than
+// quietly producing a reel of neutral-zone play.
+//
+// Note the anchors are RAW event instants; the 20 s LEAD_IN that film_sync applies for the ▶ links
+// is not in them, so the pre-roll here is this command's own and is independent of that.
+
+// drawtext's parser eats : \ ' and %
+function escDraw(s) {
+  return String(s).replace(/\\/g, '\\\\').replace(/:/g, '\\:').replace(/'/g, '\u2019').replace(/%/g, '\\%');
+}
+const DRAW_FONT = ['C:/Windows/Fonts/arialbd.ttf', 'C:/Windows/Fonts/arial.ttf']
+  .find(p => fs.existsSync(p));
+
+function periodWord(p) {
+  return p === '1' ? '1st' : p === '2' ? '2nd' : p === '3' ? '3rd' : String(p);
+}
+
+async function cmdHighlights(pos, opt) {
+  const gameId = String(opt.game || '').trim();
+  if (!gameId) throw new Error('Give --game <id>.');
+  const repo = resolveRepo({ repo: opt.repo, game: gameId });
+
+  const gamePath = path.join(repo, 'data', 'derived', 'games', `${gameId}.json`);
+  if (!fs.existsSync(gamePath)) throw new Error(`No box score at ${gamePath}`);
+  const game = JSON.parse(fs.readFileSync(gamePath, 'utf8'));
+
+  const ancPath = path.join(repo, 'data', 'film_anchors', `${gameId}.json`);
+  if (!fs.existsSync(ancPath)) {
+    throw new Error(`No anchors at ${ancPath}.\n` +
+      "  A highlight reel needs hand-keyed anchors. film's estimates are off by up to 67 s --\n" +
+      '  more than a clip is long -- so a reel built on them would contain no goals.\n' +
+      '  Key them with the clock-freeze procedure in SKILL.md first.');
+  }
+  const anc = JSON.parse(fs.readFileSync(ancPath, 'utf8'));
+
+  const master = pos[0] || opt.master;
+  if (!master || !fs.existsSync(master)) throw new Error('Give the master mp4 (the file `build` produced).');
+
+  const sideName = s => (s === 'home' ? game.home_name : game.away_name);
+  const nameOf = (side, num) => {
+    if (num == null) return null;
+    const r = (game.rosters || {})[sideName(side)] || [];
+    const hit = r.find(p => Number(p.number) === Number(num));
+    return hit ? hit.name : `#${num}`;
+  };
+
+  const pre = Number(opt.pre || 20), post = Number(opt.post || 12);
+  const wantPens = !opt['goals-only'];
+  const wantChances = !!opt.chances;
+
+  const events = [];
+  for (const a of anc.by_goal || []) {
+    const g = (game.goals || []).find(x => x.team === a.team && String(x.period) === String(a.period) && String(x.time) === String(a.time));
+    const who = g ? nameOf(a.team, g.scorer_number) : null;
+    events.push({ t: a.video_t, kind: 'GOAL',
+      label: `GOAL  ${sideName(a.team)}${who ? ` - ${who}` : ''}  (${periodWord(a.period)} ${a.time})` });
+  }
+  if (wantPens) {
+    for (const a of anc.by_penalty || []) {
+      const list = ((game.penalties || {})[a.team]) || [];
+      const p = list.find(x => String(x.period) === String(a.period) && String(x.off_ice) === String(a.time));
+      events.push({ t: a.video_t, kind: 'PENALTY',
+        label: `PENALTY  ${sideName(a.team)}${p ? ` #${p.number} ${p.infraction}` : ''}  (${periodWord(a.period)} ${a.time})` });
+    }
+  }
+  // by_chance is the same shape as by_goal but has no scoresheet row behind it: a chance exists
+  // only on the tape, so `label` is carried in the anchor itself.
+  if (wantChances) {
+    for (const a of anc.by_chance || []) {
+      events.push({ t: a.video_t, kind: 'CHANCE', label: a.label || `CHANCE  (${periodWord(a.period)} ${a.time || ''})`.trim() });
+    }
+    if (!(anc.by_chance || []).length) console.log('NOTE: --chances was given but this game has no by_chance anchors; building goals/penalties only.');
+  }
+  if (!events.length) throw new Error('No anchored events to cut.');
+
+  events.sort((a, b) => a.t - b.t);
+
+  // Probe the master so no clip can run past its end.
+  const dur = Number(spawnSync(FFPROBE, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', master], { encoding: 'utf8' }).stdout.trim()) || 0;
+
+  let clips = events.map(e => ({ s: Math.max(0, e.t - pre), e: Math.min(dur || e.t + post, e.t + post), labels: [e.label] }));
+  // Two goals 40 s apart would otherwise repeat the same footage and jump-cut mid-play.
+  const merged = [];
+  for (const c of clips) {
+    const last = merged[merged.length - 1];
+    if (last && c.s <= last.e) { last.e = Math.max(last.e, c.e); last.labels.push(...c.labels); }
+    else merged.push(c);
+  }
+  clips = merged;
+
+  const out = opt.out || path.join(path.dirname(master), `${gameId}_highlights.mp4`);
+  const total = clips.reduce((n, c) => n + (c.e - c.s), 0);
+  console.log(`${events.length} event(s) -> ${clips.length} clip(s), ${fmtTime(total)} of reel`);
+  for (const c of clips) console.log(`  ${fmtTime(c.s)} - ${fmtTime(c.e)}   ${c.labels.join(' + ')}`);
+
+  // One input, N trims, concat. Each segment's PTS is reset to zero exactly as `build` does -- the
+  // concat filter requires it, and the audio clock is rebuilt the same way for the same reason.
+  const fontArg = DRAW_FONT ? `fontfile='${DRAW_FONT.replace(/:/g, '\\:')}':` : '';
+  const parts = [], vlab = [], alab = [];
+  clips.forEach((c, i) => {
+    const text = escDraw(c.labels.join('   |   '));
+    // Hold the caption for the first 5 s of the clip, then let the hockey speak.
+    const draw = `,drawtext=${fontArg}text='${text}':x=(w-text_w)/2:y=h-120:fontsize=44:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=18:enable='lt(t,5)'`;
+    parts.push(`[0:v]trim=start=${c.s.toFixed(3)}:end=${c.e.toFixed(3)},setpts=N/FRAME_RATE/TB${draw}[v${i}]`);
+    parts.push(`[0:a]atrim=start=${c.s.toFixed(3)}:end=${c.e.toFixed(3)},asetpts=N/SR/TB[a${i}]`);
+    vlab.push(`[v${i}]`); alab.push(`[a${i}]`);
+  });
+  const graph = parts.join(';') + ';' +
+    clips.map((_, i) => `[v${i}][a${i}]`).join('') + `concat=n=${clips.length}:v=1:a=1[v][a]`;
+
+  const fps = 30;
+  const args = ['-y', '-i', master, '-filter_complex', graph, '-map', '[v]', '-map', '[a]',
+    ...encoderArgs(opt.encoder === 'nvenc' ? 'nvenc' : 'x264', fps, true, opt.preset, opt.crf),
+    '-c:a', 'aac', '-b:a', '384k', '-ar', '48000', '-movflags', '+faststart', out];
+  if (opt['dry-run']) { console.log(FFMPEG + ' ' + args.map(a => /[ ';]/.test(a) ? `"${a}"` : a).join(' ')); return; }
+
+  console.log(`\nEncoding ${out} ...`);
+  const r = spawnSync(FFMPEG, args, { stdio: 'inherit' });
+  if (r.status !== 0) throw new Error('ffmpeg failed building the highlight reel.');
+
+  // Same verification `build` does: a truncated encode exits 0 and the container reports the
+  // LONGEST stream, so check each stream against what was asked for.
+  const sd = k => Number(spawnSync(FFPROBE, ['-v', 'error', '-select_streams', k, '-show_entries', 'stream=duration', '-of', 'csv=p=0', out], { encoding: 'utf8' }).stdout.trim()) || 0;
+  const v = sd('v:0'), a = sd('a:0');
+  const ok = Math.abs(v - total) < 2 && Math.abs(a - total) < 2;
+  console.log(ok
+    ? `Done: ${out}  (${fmtTime(v)}, video and audio both match the requested clips)`
+    : `THIS REEL IS BROKEN: asked for ${fmtTime(total)} but video is ${fmtTime(v)} and audio ${fmtTime(a)}.`);
+}
+
+const commands = { status: cmdStatus, doctor: cmdDoctor, whichgame: cmdWhichGame, probe: cmdProbe, sheet: cmdSheet, detect: cmdDetect, build: cmdBuild, upload: cmdUpload, describe: cmdDescribe, update: cmdUpdate, refresh: cmdRefresh, link: cmdLink, film: cmdFilm, fetch: cmdFetch, playlist: cmdPlaylist, highlights: cmdHighlights };
 if (!cmd || cmd === 'help' || !commands[cmd]) { help(); process.exit(cmd && cmd !== 'help' ? 1 : 0); }
 commands[cmd](pos, opt).catch(e => { console.error('\nERROR: ' + e.message); process.exit(1); });
