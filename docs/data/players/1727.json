@@ -3,37 +3,37 @@
   "name": "Aryeh Love",
   "is_ours": false,
   "caliber": {
-    "score": 1.21,
+    "score": 1.13,
     "tier": "D",
-    "descriptor": "Top-end",
-    "label": "Top-end D",
-    "graded_gp": 17,
+    "descriptor": "Solid",
+    "label": "Solid D",
+    "graded_gp": 18,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 1.21,
+    "base_score": 1.13,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
     "wowy": {
-      "with_diff": 1.86,
+      "with_diff": 0.88,
       "without_diff": null,
-      "with_gp": 7,
+      "with_gp": 8,
       "without_gp": 2,
       "swing": null
     },
     "trajectory": {
-      "recent": 1.27,
-      "earlier": 1.17,
-      "delta": 0.1,
+      "recent": 1.17,
+      "earlier": 1.08,
+      "delta": 0.09,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.21,
+    "gap": 0.13,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (medium confidence): 0.65 P/GP in D (57th pct over 17 GP). Right where the numbers say they belong.",
+  "verdict": "Solid D (medium confidence): 0.61 P/GP in D (51st pct over 18 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Ice Dogs D",
@@ -52,10 +52,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
+      "goals": 1,
       "assists": 1,
-      "points": 3,
-      "points_per_game": 0.6
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
@@ -72,16 +72,15 @@
       "points_per_game": 0.6
     },
     "All": {
-      "gp": 61,
+      "gp": 62,
       "goals": 15,
       "assists": 11,
       "points": 26,
-      "points_per_game": 0.43
+      "points_per_game": 0.42
     }
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       0,
       1,
@@ -89,26 +88,27 @@
       1,
       1,
       1,
+      0,
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,2.0 L 26.7,2.0 L 33.3,2.0 L 40.0,2.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,2.0 L 20.0,2.0 L 26.7,2.0 L 33.3,2.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.0,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.5,
+      "label": "-0.50/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 17,
+      "gp": 18,
       "goals": 8,
       "assists": 3,
       "points": 11,
-      "points_per_game": 0.65,
-      "division_avg_ppg": 0.66,
-      "pct": 57.4
+      "points_per_game": 0.61,
+      "division_avg_ppg": 0.67,
+      "pct": 51.4
     }
   ],
   "seasons": [
@@ -175,14 +175,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 7,
+      "gp": 8,
       "points": 5,
       "goals": 4,
       "assists": 1,
       "teams": [
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 0.71
+      "points_per_game": 0.62
     }
   ],
   "stints": [
@@ -198,24 +198,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 4,
       "assists": 1,
       "points": 5,
       "pims": 0,
-      "points_per_game": 0.71,
+      "points_per_game": 0.62,
       "rank": {
-        "pct": 51.6,
-        "rank": 46,
+        "pct": 38.7,
+        "rank": 58,
         "of": 94,
-        "division_avg_ppg": 0.79,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-10-04",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-12",
       "graded": true,
-      "rung": 1.27,
-      "weight": 6.9
+      "rung": 1.08,
+      "weight": 8.0
     },
     {
       "team": "Ice Dogs D",
@@ -246,7 +246,7 @@
       "last_date": "2026-12-06",
       "graded": true,
       "rung": 1.17,
-      "weight": 10.0
+      "weight": 9.94
     },
     {
       "team": "Ice Dogs D",
@@ -1240,6 +1240,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-12",
+      "game_id": 9132,
+      "team": "Oathe HC D",
+      "opponent": "Mid Ice Crisis",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1252,34 +1267,43 @@
   ],
   "tenure": {
     "first_date": "2024-09-22",
-    "last_date": "2026-12-06",
-    "days": 805,
+    "last_date": "2026-12-12",
+    "days": 811,
     "seasons": 6
   },
   "league_mix": {
-    "games": 61,
-    "our_league_pct": 11,
-    "d_pct": 28,
+    "games": 62,
+    "our_league_pct": 13,
+    "d_pct": 29,
     "by_league": {
       "Other / tournaments": 44,
       "ID Adult": 10,
-      "BH Adult": 7
+      "BH Adult": 8
     }
   },
   "vs_us": {
-    "gp": 1,
+    "gp": 2,
     "goals": 0,
     "assists": 0,
     "points": 0,
     "pims": 0,
-    "our_w": 1,
+    "our_w": 2,
     "our_l": 0,
     "our_t": 0,
-    "last_date": "2026-10-04",
+    "last_date": "2026-12-12",
     "games": [
       {
         "game_id": 8829,
         "date": "2026-10-04",
+        "season_label": "WFall 2026",
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
+        "our_result": "W"
+      },
+      {
+        "game_id": 9132,
+        "date": "2026-12-12",
         "season_label": "WFall 2026",
         "goals": 0,
         "assists": 0,
@@ -1301,9 +1325,9 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": 1.86,
+    "with_diff": 0.88,
     "without_diff": null,
-    "with_gp": 7,
+    "with_gp": 8,
     "without_gp": 2,
     "swing": null
   },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:01+00:00",
+  "generated_at": "2026-12-13T14:23+00:00",
   "week": {
     "13": {
       "season_label": "WM Fall 2025",
@@ -716,25 +716,12 @@
     "19": {
       "season_label": "WFall 2026",
       "level_label": "Adult D1",
-      "from": "2026-12-05",
-      "to": "2026-12-12",
-      "label": "Dec 5 \u2013 Dec 12",
+      "from": "2026-12-06",
+      "to": "2026-12-13",
+      "label": "Dec 6 \u2013 Dec 13",
       "is_final_week": false,
       "widened": false,
       "games": [
-        {
-          "game_id": 9101,
-          "iso_date": "2026-12-05",
-          "date": "Sat Dec 5",
-          "decided_in": null,
-          "headline": "Puckaneers edge Fire Truck Club D 3-2",
-          "home": "Puckaneers",
-          "away": "Fire Truck Club D",
-          "hf": 3,
-          "af": 2,
-          "video": null,
-          "is_ours": false
-        },
         {
           "game_id": 9682,
           "iso_date": "2026-12-06",
@@ -760,40 +747,29 @@
           "af": 5,
           "video": null,
           "is_ours": false
+        },
+        {
+          "game_id": 9132,
+          "iso_date": "2026-12-12",
+          "date": "Sat Dec 12",
+          "decided_in": null,
+          "headline": "Mid Ice Crisis rout Oathe HC D 8-2",
+          "home": "Oathe HC D",
+          "away": "Mid Ice Crisis",
+          "hf": 2,
+          "af": 8,
+          "video": null,
+          "is_ours": true
         }
       ],
       "movers": [
         {
-          "name": "Night Raiders",
-          "is_us": false,
-          "from_rank": 8,
-          "to_rank": 7,
+          "name": "Mid Ice Crisis",
+          "is_us": true,
+          "from_rank": 1,
+          "to_rank": 1,
           "pts_gained": 2,
           "played": 1
-        },
-        {
-          "name": "Oathe HC D",
-          "is_us": false,
-          "from_rank": 2,
-          "to_rank": 2,
-          "pts_gained": 2,
-          "played": 1
-        },
-        {
-          "name": "Rink Ratz D1",
-          "is_us": false,
-          "from_rank": 3,
-          "to_rank": 3,
-          "pts_gained": 1,
-          "played": 1
-        },
-        {
-          "name": "Fire Truck Club D",
-          "is_us": false,
-          "from_rank": 7,
-          "to_rank": 8,
-          "pts_gained": 0,
-          "played": 0
         }
       ],
       "leaders": [
@@ -806,6 +782,16 @@
           "a": 0,
           "p": 5,
           "is_us": false
+        },
+        {
+          "player_id": 6323,
+          "name": "Derek Dettman",
+          "team": "Mid Ice Crisis",
+          "gp": 1,
+          "g": 3,
+          "a": 0,
+          "p": 3,
+          "is_us": true
         },
         {
           "player_id": 7648,
@@ -821,7 +807,7 @@
           "player_id": 888,
           "name": "Will Coane",
           "team": "Oathe HC D",
-          "gp": 1,
+          "gp": 2,
           "g": 3,
           "a": 0,
           "p": 3,
@@ -836,23 +822,28 @@
           "a": 0,
           "p": 2,
           "is_us": false
-        },
-        {
-          "player_id": 6391,
-          "name": "Michael Davidson",
-          "team": "Rink Ratz D1",
-          "gp": 1,
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "is_us": false
         }
       ],
       "notes": [
         {
+          "kind": "our_week",
+          "headline": "We went 1-0-0 over this week",
+          "detail": "8 for, 2 against across 1 game."
+        },
+        {
+          "kind": "biggest_win",
+          "headline": "Mid Ice Crisis rout Oathe HC D 8-2",
+          "detail": "The week's widest margin, Sat Dec 12."
+        },
+        {
           "kind": "high_scoring",
           "headline": "13 goals in one game",
           "detail": "Night Raiders edge Rink Ratz D1 7-6 in OT (Sun Dec 6)."
+        },
+        {
+          "kind": "hat_trick",
+          "headline": "Derek Dettman scored 3",
+          "detail": "A hat trick for Mid Ice Crisis this week."
         },
         {
           "kind": "hat_trick",
@@ -874,16 +865,6 @@
           "headline": "Bryan Curran led the week with 5 points",
           "detail": "5G 0A in 1 game for Night Raiders.",
           "player_id": 7771
-        },
-        {
-          "kind": "mover",
-          "headline": "Night Raiders climbed to 7th",
-          "detail": "Up from 8th on 2 points this week."
-        },
-        {
-          "kind": "faller",
-          "headline": "Fire Truck Club D slipped to 8th",
-          "detail": "Down from 7th without playing, passed from below."
         }
       ]
     }
@@ -891,8 +872,8 @@
   "league": {
     "league_label": "BH Adult",
     "season_label": "WFall 2026",
-    "as_of": "2026-12-12",
-    "compared_to": "2026-12-07",
+    "as_of": "2026-12-13",
+    "compared_to": "2026-12-08",
     "our_level_id": 79,
     "divisions": [
       {
@@ -950,7 +931,7 @@
           "gp": 10,
           "diff": 20
         },
-        "tightness_rank": 2
+        "tightness_rank": 3
       },
       {
         "level_id": 82,
@@ -1017,8 +998,8 @@
         "ranked": {
           "teams": 6,
           "ppg_spread": 0.39,
-          "goals_per_game": 3.94,
-          "mean_abs_diff": 1.05
+          "goals_per_game": 3.96,
+          "mean_abs_diff": 1.19
         },
         "leader": {
           "name": "Oathe HC C3",
@@ -1054,9 +1035,9 @@
         "team_count": 6,
         "ranked": {
           "teams": 6,
-          "ppg_spread": 0.45,
-          "goals_per_game": 4.12,
-          "mean_abs_diff": 1.75
+          "ppg_spread": 0.41,
+          "goals_per_game": 4.05,
+          "mean_abs_diff": 1.55
         },
         "leader": {
           "name": "Zambronies",
@@ -1073,17 +1054,17 @@
         "team_count": 8,
         "ranked": {
           "teams": 8,
-          "ppg_spread": 0.38,
-          "goals_per_game": 4.16,
-          "mean_abs_diff": 1.46
+          "ppg_spread": 0.36,
+          "goals_per_game": 4.18,
+          "mean_abs_diff": 1.4
         },
         "leader": {
           "name": "Mid Ice Crisis",
-          "pts": 15,
-          "gp": 10,
-          "diff": 21
+          "pts": 17,
+          "gp": 11,
+          "diff": 27
         },
-        "tightness_rank": 3
+        "tightness_rank": 2
       },
       {
         "level_id": 78,
@@ -1120,7 +1101,7 @@
       },
       {
         "kind": "hat_rarity",
-        "headline": "230 hat tricks league-wide, 12 of them in Adult D1",
+        "headline": "233 hat tricks league-wide, 13 of them in Adult D1",
         "detail": "Goals are harder to come by in bunches down here than anywhere above us."
       },
       {
@@ -1131,12 +1112,12 @@
       {
         "kind": "goals_per_game",
         "headline": "Adult B1 is the highest-scoring division",
-        "detail": "6.48 goals per team per game, against 3.94 in Adult C3 Lower."
+        "detail": "6.48 goals per team per game, against 3.96 in Adult C3 Lower."
       },
       {
         "kind": "our_rank",
-        "headline": "Adult D1 is the 3rd tightest of 11 ranked divisions",
-        "detail": "0.38 points-per-game spread, 4.16 goals per team per game, average margin 1.46 a game."
+        "headline": "Adult D1 is the 2nd tightest of 11 ranked divisions",
+        "detail": "0.36 points-per-game spread, 4.18 goals per team per game, average margin 1.4 a game."
       },
       {
         "kind": "best_record",
@@ -1145,14 +1126,14 @@
       },
       {
         "kind": "week_gainer",
-        "headline": "Matthew Stanchek gained 18 points since Dec 7",
-        "detail": "12G 6A in 1 games for AlliBladers (Adult D2).",
-        "player_id": 4965
+        "headline": "Adam Gorelick gained 11 points since Dec 8",
+        "detail": "3G 8A in 4 games for Broward Blueberry Bulldogs (Adult B1).",
+        "player_id": 6429
       },
       {
         "kind": "week_climber",
         "headline": "iOne Sport took 2 points out of the week",
-        "detail": "1 games since Dec 7 (Adult A)."
+        "detail": "1 games since Dec 8 (Adult A)."
       }
     ]
   }
