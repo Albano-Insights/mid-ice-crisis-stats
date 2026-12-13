@@ -808,6 +808,9 @@ async function resumeOffset(session, size) {
 async function cmdUpload(pos, opt) {
   const file = pos[0];
   if (!file || !fs.existsSync(file)) throw new Error('Give the video file to upload.');
+  // Steps that run AFTER the bytes are on YouTube and so must not fail the upload -- collected
+  // here and reprinted loudly at the end (see the end of this function).
+  const postFailures = [];
   // --title-file mirrors `update`, which has always taken one. `describe` writes the title to
   // youtube-title.txt precisely so it does not have to be retyped, and the documented new-game flow
   // says to pass that file here -- but upload only ever read --title, so following the flow failed
@@ -918,6 +921,8 @@ async function cmdUpload(pos, opt) {
           prog.stage('describe', { status: 'failed', detail: e.message.slice(0, 90) });
           console.log(`  (chapters not written: ${e.message})`);
           console.log(`  Run: node livebarn.mjs describe "${path.dirname(file)}" && node livebarn.mjs update ${id} --dir "${path.dirname(file)}"`);
+          postFailures.push(['describe/update (chapters)', e.message,
+            `node livebarn.mjs describe "${path.dirname(file)}" && node livebarn.mjs update ${id} --dir "${path.dirname(file)}"`]);
         }
       }
       if (!opt.refresh) {
@@ -929,9 +934,27 @@ async function cmdUpload(pos, opt) {
     } catch (e) {
       console.log(`  (could not link this video to its game: ${e.message})`);
       console.log(`  Run: node livebarn.mjs link ${id}`);
+      postFailures.push([`link ${id}`, e.message, `node livebarn.mjs link ${id}`]);
     }
   }
   if (opt.refresh) await cmdRefresh([], opt);
+
+  // The upload itself has succeeded by now, so these steps only warn -- but they scroll past in a
+  // log hundreds of lines long and the command still exits 0, which is how game 9090 ended up
+  // published with no dashboard link while the run looked clean. Repeat them at the very end,
+  // where they are the last thing on screen, and exit non-zero so a script cannot miss them.
+  if (postFailures.length) {
+    console.log('');
+    console.log('='.repeat(72));
+    console.log(`THE UPLOAD SUCCEEDED, BUT ${postFailures.length} FOLLOW-UP STEP(S) DID NOT:`);
+    for (const [what, why, fix] of postFailures) {
+      console.log(`  - ${what}: ${why}`);
+      console.log(`      fix: ${fix}`);
+    }
+    console.log('The video is on YouTube. The dashboard does NOT yet link it.');
+    console.log('='.repeat(72));
+    process.exitCode = 1;
+  }
 }
 
 // playlist create "<title>" [--desc "..."] [--privacy public|unlisted|private]   -> prints the id
@@ -966,15 +989,40 @@ function defaultPlaylistId(repo) {
 async function cmdRefresh(pos, opt) {
   const repo = resolveRepo({ repo: opt.repo, game: opt.game });
   const gh = args => spawnSync('gh', args, { cwd: repo, encoding: 'utf8', shell: IS_WIN });
+  const newest = () => {
+    const l = gh(['run', 'list', '--workflow', 'refresh-data.yml', '--limit', '1', '--json', 'databaseId,status,url,headSha']);
+    if (l.status !== 0) return null;
+    try { return JSON.parse(l.stdout)[0] || null; } catch { return null; }
+  };
+  // Remember which run was newest BEFORE dispatching, so we can tell the new one apart from it.
+  const before = newest();
   const run = gh(['workflow', 'run', 'refresh-data.yml']);
   if (run.status !== 0) throw new Error('gh workflow run failed (is GitHub CLI installed and logged in? `gh auth login`): ' + (run.stderr || run.stdout || '').trim());
   console.log('Triggered the stats refresh workflow (Refresh stats data): scrape -> link video to game -> film-sync goals (~10 min per new video) -> commit.');
   if (!opt.wait) { console.log('Follow it with: node livebarn.mjs refresh --wait   (or: gh run list --workflow refresh-data.yml)'); return; }
-  // `workflow run` doesn't return the run id; give GitHub a moment to register it, then take the newest
-  await new Promise(r => setTimeout(r, 8000));
-  const list = gh(['run', 'list', '--workflow', 'refresh-data.yml', '--limit', '1', '--json', 'databaseId,status,url']);
-  const latest = list.status === 0 ? JSON.parse(list.stdout)[0] : null;
-  if (!latest) { console.log('Could not find the run to watch; check: gh run list --workflow refresh-data.yml'); return; }
+
+  // `workflow run` does not return the run id. The old code slept 8 s and took the newest run --
+  // but GitHub often takes longer than that to register a workflow_dispatch, so it picked up the
+  // PREVIOUS run, which was already finished, `gh run watch` returned instantly, and this printed
+  // a clean "Refresh finished" having dispatched work that nobody waited for. On 2026-12-03 that
+  // reported success against a run from 05:40 at a sha predating every commit of the day, and the
+  // game-9090 film sync sat unpublished behind a green message. Poll for a genuinely NEW run id.
+  let latest = null;
+  for (let i = 0; i < 30; i++) {
+    await new Promise(r => setTimeout(r, 4000));
+    const n = newest();
+    if (n && (!before || n.databaseId !== before.databaseId)) { latest = n; break; }
+  }
+  if (!latest) {
+    console.log('WARNING: dispatched the refresh but no new run appeared within 2 minutes.');
+    console.log('NOTHING HAS BEEN VERIFIED. Check: gh run list --workflow refresh-data.yml');
+    return;
+  }
+  // A run at the wrong sha cannot contain the commit we just pushed, so watching it proves nothing.
+  const head = spawnSync('git', ['-C', repo, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).stdout.trim();
+  if (head && latest.headSha && latest.headSha !== head) {
+    console.log(`WARNING: the new run is at ${latest.headSha.slice(0, 7)} but local HEAD is ${head.slice(0, 7)} -- it may not include your latest commit.`);
+  }
   console.log(`Watching ${latest.url} ...`);
   const w = spawnSync('gh', ['run', 'watch', String(latest.databaseId), '--exit-status'], { cwd: repo, stdio: 'inherit', shell: IS_WIN });
   console.log(w.status === 0 ? 'Refresh finished: the dashboard now links this video (GitHub Pages redeploys within a minute or two).' : 'Refresh run did not succeed; see the URL above.');
@@ -1198,7 +1246,7 @@ async function cmdFilm(pos, opt) {
   const outPath = path.join(repo, 'data', 'derived', 'film_sync.json');
   const git = a => spawnSync('git', ['-C', repo, ...a], { encoding: 'utf8' });
   if (!git(['status', '--porcelain', '--', rawPath, outPath]).stdout.trim()) { console.log('Nothing new to commit.'); return; }
-  git(['add', '--', rawPath, outPath]);
+  if (!gitAddPaths(git, [rawPath, outPath])) { console.log('Nothing to stage.'); return; }
   const c = git(['commit', '-q', '-m', `Film-sync game ${gameId} from the local master (${videoId})\n\nScoreboard analysis run on the laptop by the livebarn-youtube skill.`]);
   if (c.status !== 0) throw new Error('git commit failed: ' + (c.stderr || c.stdout));
   if (opt['no-push']) { console.log('Committed locally (not pushed).'); return; }
@@ -1206,6 +1254,22 @@ async function cmdFilm(pos, opt) {
   if (p.status !== 0) throw new Error('git push failed: ' + (p.stderr || p.stdout));
   console.log('Committed and pushed the film sync. Run `refresh` (or wait for the nightly run) to publish the ▶ links.');
   if (opt.refresh) await cmdRefresh([], opt);
+}
+
+// `git add -- a.json b.json` is ATOMIC on pathspec errors: if ANY path does not exist, git aborts
+// with "fatal: pathspec ... did not match any files" and stages NOTHING -- including the files that
+// do exist. The commit that follows then dies with the misleading "nothing added to commit but
+// untracked files present", and every retry fails identically because the cause is not transient.
+// This bit game 9090 on 2026-12-03: `link` passed durations.json, which that repo has never had
+// (the duration comes back 0 while YouTube is still processing, so it is never written), so the
+// youtube/<id>.json beside it was never staged and the link silently did not land.
+// Stage only what exists, and fail loudly if git still refuses.
+function gitAddPaths(git, paths) {
+  const present = paths.filter(p => fs.existsSync(p));
+  if (!present.length) return false;
+  const a = git(['add', '--', ...present]);
+  if (a.status !== 0) throw new Error('git add failed: ' + (a.stderr || a.stdout || '').trim());
+  return true;
 }
 
 function findPython() {
@@ -1253,7 +1317,7 @@ async function cmdLink(pos, opt) {
   const git = args => spawnSync('git', ['-C', repo, ...args], { encoding: 'utf8' });
   const changed = git(['status', '--porcelain', '--', ytPath, durPath]).stdout.trim();
   if (!changed) { console.log('Nothing new to commit.'); return; }
-  git(['add', '--', ytPath, durPath]);
+  if (!gitAddPaths(git, [ytPath, durPath])) { console.log('Nothing to stage.'); return; }
   const c = git(['commit', '-q', '-m', `Link YouTube ${videoId} to game ${gameId}\n\nDescription cache + duration written by the livebarn-youtube skill (the GitHub runner is bot-blocked by YouTube).`]);
   if (c.status !== 0) throw new Error('git commit failed: ' + (c.stderr || c.stdout));
   if (opt['no-push']) { console.log('Committed locally (not pushed).'); return; }

@@ -85,6 +85,40 @@ YouTube bot-blocks GitHub's runner: the nightly scrape gets an empty description
 - `node $LB film <videoId> "<game folder>\<name>_youtube.mp4"` — runs the repo's `scripts/film_sync.py` on the local master (`--local-file`), i.e. the scoreboard analysis that estimates a video time for every goal (`method: "estimate"`, each backed off by `EST_LEAD_IN_S = 75`). Prints each goal's video time; commits `data/raw/film/<id>.json` + `data/derived/film_sync.json`; pushes. **Sanity-check the output**: goal times must be in game order and minutes apart — if the board was "seen" in fewer than ~20% of samples or the times are bunched together, the rink's scoreboard probably has no template yet: crop one into `data/film/templates/<rink>.png` with a `<rink>.json` giving `score_boxes` (fractions of the crop where the two red score digits sit) and `min_match`, then re-run. Existing: `seatgeek_rink`, `south_rink` (Baptist Health IcePlex). These estimates drive the dashboard's ▶ button only; they are **not** published as description links or chapters (see *Goal and penalty deep links* above) — that needs hand-keyed anchors from the clock-freeze procedure below.
 - Then `refresh --wait` publishes both. Needs Python 3.12 with `pip install -r requirements-film.txt` (python.org installer; `winget` is not on this laptop) — `film` finds it under `%LOCALAPPDATA%\Programs\Python`.
 
+### Three silent failures, fixed 2026-12-13 — and the check that catches the next one
+
+All three let the pipeline report success while a step had not happened. They were found on game
+9090, whose film sync sat unpublished behind a green "Refresh finished".
+
+- **`git add` is atomic on pathspec errors.** `git add -- a.json b.json` where `b.json` does not
+  exist aborts and stages *nothing*, including `a.json`. `link` passed `durations.json`, which a
+  repo need never have (the duration comes back `0` while YouTube is still processing, so it is
+  never written), so the `youtube/<id>.json` beside it was never staged and the commit died with
+  the misleading "nothing added to commit but untracked files present" — identically on every
+  retry, because nothing about it is transient. Both commit sites now go through `gitAddPaths()`,
+  which stages only what exists and throws if git still refuses.
+- **`refresh --wait` watched the wrong run.** It slept 8 s and took the newest run, but GitHub
+  often takes longer to register a `workflow_dispatch`, so it picked up the *previous*, already
+  finished run; `gh run watch` returned instantly and it printed a clean success. It now records
+  the newest run id *before* dispatching, polls up to 2 min for a genuinely new id, and warns if
+  that run's `headSha` is not local HEAD. **This was the dangerous one** — it is the only failure
+  of the three that produced no error text at all.
+- **`upload`'s follow-up steps exit 0.** `link`, `describe`/`update` and `refresh` run after the
+  bytes are on YouTube, so they must not fail the upload — but their warnings scroll past in a log
+  hundreds of lines long. They are now collected and reprinted in a banner as the last thing on
+  screen, and `upload` exits non-zero.
+
+**Never trust a refresh's own success message. Verify the data landed:** the workflow's whole job
+is to copy `data/derived/film_sync.json` into `docs/data/film_sync.json`, so compare them.
+
+```sh
+git pull -q
+python -c "import json;a=json.load(open('data/derived/film_sync.json'));b=json.load(open('docs/data/film_sync.json'));g='9132';print(g in a, g in b)"
+```
+
+Both `True` means the dashboard ▶ buttons are genuinely live. `True False` means the refresh did
+not land, whatever it printed — dispatch it by hand with `gh workflow run refresh-data.yml`.
+
 
 ## Linking the video to the dashboard (how the sync works, and `refresh`)
 
