@@ -3,37 +3,37 @@
   "name": "Roma Zidan",
   "is_ours": false,
   "caliber": {
-    "score": 1.87,
+    "score": 1.88,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 62,
+    "graded_gp": 64,
     "graded_stints": 7,
     "confidence": "high",
-    "base_score": 1.42,
+    "base_score": 1.41,
     "persistence_bonus": 0.3,
     "seasons_at_top_tier": 3,
-    "wowy_adjustment": 0.15,
+    "wowy_adjustment": 0.162,
     "wowy": {
-      "with_diff": 1.31,
+      "with_diff": 1.41,
       "without_diff": 0.11,
-      "with_gp": 16,
+      "with_gp": 17,
       "without_gp": 36,
-      "swing": 1.2
+      "swing": 1.3
     },
     "trajectory": {
-      "recent": 1.39,
-      "earlier": 1.41,
-      "delta": -0.02,
+      "recent": 1.36,
+      "earlier": 1.43,
+      "delta": -0.07,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.38,
+    "gap": -0.37,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 0.09 P/GP in C3 (1st pct over 35 GP); 0.74 P/GP in D (66th pct over 31 GP). Adjustments: +0.30 for 3 seasons kept at their top level; +0.15 with-vs-without (+1.31 goal diff/game dressed vs +0.11 without). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 0.11 P/GP in C3 (2nd pct over 36 GP); 0.72 P/GP in D (65th pct over 32 GP). Adjustments: +0.30 for 3 seasons kept at their top level; +0.16 with-vs-without (+1.41 goal diff/game dressed vs +0.11 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Dynamo Miami",
@@ -64,72 +64,72 @@
     "L5": {
       "gp": 5,
       "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "points_per_game": 0.2
+      "assists": 2,
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
       "goals": 1,
-      "assists": 1,
-      "points": 2,
-      "points_per_game": 0.2
+      "assists": 2,
+      "points": 3,
+      "points_per_game": 0.3
     },
     "L20": {
       "gp": 20,
-      "goals": 5,
-      "assists": 7,
+      "goals": 4,
+      "assists": 8,
       "points": 12,
       "points_per_game": 0.6
     },
     "All": {
-      "gp": 66,
+      "gp": 68,
       "goals": 11,
-      "assists": 15,
-      "points": 26,
-      "points_per_game": 0.39
+      "assists": 16,
+      "points": 27,
+      "points_per_game": 0.4
     }
   },
   "trend": {
     "sparkline": [
-      0,
-      0,
       1,
       0,
       0,
       0,
       0,
+      0,
+      1,
       0,
       1,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.05,
+      "value": 0.15,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 31,
+      "gp": 32,
       "goals": 10,
       "assists": 13,
       "points": 23,
-      "points_per_game": 0.74,
+      "points_per_game": 0.72,
       "division_avg_ppg": 0.62,
-      "pct": 66.2
+      "pct": 64.6
     },
     {
       "tier": "C3",
-      "gp": 35,
+      "gp": 36,
       "goals": 1,
-      "assists": 2,
-      "points": 3,
-      "points_per_game": 0.09,
-      "division_avg_ppg": 0.94,
-      "pct": 0.6
+      "assists": 3,
+      "points": 4,
+      "points_per_game": 0.11,
+      "division_avg_ppg": 0.93,
+      "pct": 1.6
     }
   ],
   "seasons": [
@@ -199,15 +199,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-16",
-      "gp": 11,
-      "points": 4,
+      "gp": 13,
+      "points": 5,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "teams": [
         "Dynamo Miami (Adult C3 Upper)",
         "PB Hooker$ D (Adult D1)"
       ],
-      "points_per_game": 0.36
+      "points_per_game": 0.38
     }
   ],
   "stints": [
@@ -223,24 +223,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
-      "assists": 0,
-      "points": 0,
+      "assists": 1,
+      "points": 1,
       "pims": 0,
-      "points_per_game": 0.0,
+      "points_per_game": 0.12,
       "rank": {
-        "pct": 2.8,
+        "pct": 6.7,
         "rank": 84,
-        "of": 89,
-        "division_avg_ppg": 0.83,
+        "of": 90,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 1.54,
-      "weight": 7.0
+      "rung": 1.6,
+      "weight": 8.0
     },
     {
       "team": "PB Hooker$ D",
@@ -254,24 +254,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 4,
+      "gp": 5,
       "goals": 1,
       "assists": 3,
       "points": 4,
       "pims": 0,
-      "points_per_game": 1.0,
+      "points_per_game": 0.8,
       "rank": {
-        "pct": 74.2,
-        "rank": 23,
+        "pct": 62.9,
+        "rank": 34,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-16",
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 1.61,
-      "weight": 3.98
+      "rung": 1.44,
+      "weight": 5.0
     },
     {
       "team": "PB Hooker$ D",
@@ -302,7 +302,7 @@
       "last_date": "2026-08-16",
       "graded": true,
       "rung": 1.73,
-      "weight": 3.6
+      "weight": 3.57
     },
     {
       "team": "PB Hooker$ D",
@@ -356,7 +356,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 0.84,
-      "weight": 5.21
+      "weight": 5.18
     },
     {
       "team": "Dynamo Miami",
@@ -387,7 +387,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 1.5,
-      "weight": 11.2
+      "weight": 11.12
     },
     {
       "team": "PB Hooker$ D",
@@ -418,7 +418,7 @@
       "last_date": "2025-09-11",
       "graded": true,
       "rung": 1.27,
-      "weight": 9.12
+      "weight": 9.06
     },
     {
       "team": "Dynamo Miami",
@@ -449,7 +449,7 @@
       "last_date": "2025-09-09",
       "graded": true,
       "rung": 1.5,
-      "weight": 7.15
+      "weight": 7.11
     },
     {
       "team": "Dynamo Miami",
@@ -1488,6 +1488,36 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9691,
+      "team": "Dynamo Miami",
+      "opponent": "Lobos",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9694,
+      "team": "PB Hooker$ D",
+      "opponent": "Broward Barracudas",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1501,16 +1531,16 @@
   ],
   "tenure": {
     "first_date": "2025-03-09",
-    "last_date": "2026-12-06",
-    "days": 637,
+    "last_date": "2026-12-13",
+    "days": 644,
     "seasons": 6
   },
   "league_mix": {
-    "games": 66,
+    "games": 68,
     "our_league_pct": 100,
     "d_pct": 47,
     "by_league": {
-      "BH Adult": 66
+      "BH Adult": 68
     }
   },
   "vs_us": {
@@ -1566,11 +1596,11 @@
     "game_winners": 1
   },
   "wowy": {
-    "with_diff": 1.31,
+    "with_diff": 1.41,
     "without_diff": 0.11,
-    "with_gp": 16,
+    "with_gp": 17,
     "without_gp": 36,
-    "swing": 1.2
+    "swing": 1.3
   },
   "plus_minus": {
     "plus": 1,

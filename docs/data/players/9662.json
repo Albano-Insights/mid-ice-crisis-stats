@@ -7,43 +7,43 @@
   "verdict": "Not enough graded games to place Jason Keese on the ladder yet -- a stint needs 3+ games in a division we can rank.",
   "current_teams": [
     {
-      "team": "Puckaneers",
-      "level_label": "Adult D1",
-      "league_label": "BH Adult",
+      "team": "Panthers Warriors D",
+      "level_label": "Adult D",
+      "league_label": "ID Adult",
       "tier": {
         "name": "D",
-        "rung": 1.25,
-        "label": "D1"
+        "rung": 1.0,
+        "label": "D"
       },
       "is_us": false
     }
   ],
-  "latest_season_label": "WFall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
-      "gp": 1,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "L10": {
-      "gp": 1,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "L20": {
-      "gp": 1,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "All": {
-      "gp": 1,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -52,19 +52,21 @@
   },
   "trend": {
     "sparkline": [
+      0,
+      0,
       0
     ],
-    "spark_svg": "",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 30.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.0,
-      "label": "not enough games yet"
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 1,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -77,7 +79,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-11-05",
-      "gp": 1,
+      "gp": 2,
       "points": 0,
       "goals": 0,
       "assists": 0,
@@ -85,9 +87,44 @@
         "Puckaneers (Adult D1)"
       ],
       "points_per_game": 0.0
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-13",
+      "gp": 1,
+      "points": 0,
+      "goals": 0,
+      "assists": 0,
+      "teams": [
+        "Panthers Warriors D (Adult D)"
+      ],
+      "points_per_game": 0.0
     }
   ],
   "stints": [
+    {
+      "team": "Panthers Warriors D",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult D",
+      "tier": {
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 0,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "graded": false
+    },
     {
       "team": "Puckaneers",
       "season_label": "WFall 2026",
@@ -100,7 +137,7 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -108,7 +145,7 @@
       "points_per_game": 0.0,
       "rank": null,
       "first_date": "2026-11-05",
-      "last_date": "2026-11-05",
+      "last_date": "2026-11-12",
       "graded": false
     }
   ],
@@ -127,10 +164,41 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-11-12",
+      "game_id": 9006,
+      "team": "Puckaneers",
+      "opponent": "Mid Ice Crisis",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9924,
+      "team": "Panthers Warriors D",
+      "opponent": "Ice Dogs D",
+      "season_label": "Winter 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
   "teams": [
+    "Panthers Warriors D",
     "Puckaneers"
   ],
   "division_teams": [
@@ -138,16 +206,17 @@
   ],
   "tenure": {
     "first_date": "2026-11-05",
-    "last_date": "2026-11-05",
-    "days": 0,
-    "seasons": 1
+    "last_date": "2026-12-13",
+    "days": 38,
+    "seasons": 2
   },
   "league_mix": {
-    "games": 1,
-    "our_league_pct": 100,
+    "games": 3,
+    "our_league_pct": 67,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 1
+      "BH Adult": 2,
+      "ID Adult": 1
     }
   },
   "vs_us": {
@@ -176,9 +245,9 @@
   "situational": null,
   "wowy": {
     "with_diff": null,
-    "without_diff": -0.88,
+    "without_diff": -1.89,
     "with_gp": 2,
-    "without_gp": 8,
+    "without_gp": 9,
     "swing": null
   },
   "plus_minus": null,

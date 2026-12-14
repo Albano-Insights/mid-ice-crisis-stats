@@ -7,7 +7,7 @@
     "tier": "C2",
     "descriptor": "Entry-level",
     "label": "Entry-level C2",
-    "graded_gp": 157,
+    "graded_gp": 158,
     "graded_stints": 18,
     "confidence": "high",
     "base_score": 2.68,
@@ -22,9 +22,9 @@
       "swing": -1.4
     },
     "trajectory": {
-      "recent": 2.66,
-      "earlier": 2.78,
-      "delta": -0.12,
+      "recent": 2.6,
+      "earlier": 2.83,
+      "delta": -0.23,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.74,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level C2 (high confidence): 0.84 P/GP in C2 (55th pct over 73 GP); 1.29 P/GP in C3 (79th pct over 80 GP); 0.80 P/GP in D (61st pct over 5 GP). Adjustments: -0.17 with-vs-without (+0.40 goal diff/game dressed vs +1.80 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level C2 (high confidence): 0.84 P/GP in C2 (55th pct over 73 GP); 1.30 P/GP in C3 (79th pct over 81 GP); 0.80 P/GP in D (63rd pct over 5 GP). Adjustments: -0.17 with-vs-without (+0.40 goal diff/game dressed vs +1.80 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Cheapskates",
@@ -52,36 +52,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 6,
+      "goals": 3,
       "assists": 5,
-      "points": 11,
-      "points_per_game": 2.2
+      "points": 8,
+      "points_per_game": 1.6
     },
     "L10": {
       "gp": 10,
       "goals": 6,
-      "assists": 7,
-      "points": 13,
-      "points_per_game": 1.3
+      "assists": 9,
+      "points": 15,
+      "points_per_game": 1.5
     },
     "L20": {
       "gp": 20,
       "goals": 8,
-      "assists": 10,
-      "points": 18,
-      "points_per_game": 0.9
+      "assists": 11,
+      "points": 19,
+      "points_per_game": 0.95
     },
     "All": {
-      "gp": 159,
+      "gp": 160,
       "goals": 85,
-      "assists": 84,
-      "points": 169,
-      "points_per_game": 1.06
+      "assists": 86,
+      "points": 171,
+      "points_per_game": 1.07
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       1,
@@ -90,13 +89,14 @@
       1,
       3,
       1,
-      1
+      1,
+      2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,13.2 L 26.7,13.2 L 33.3,2.0 L 40.0,13.2 L 46.7,7.6 L 53.3,13.2 L 60.0,13.2\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,13.2 L 20.0,13.2 L 26.7,2.0 L 33.3,13.2 L 40.0,7.6 L 46.7,13.2 L 53.3,13.2 L 60.0,10.4\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 2.1,
-      "label": "+2.10/gm"
+      "direction": "steady",
+      "value": 0.2,
+      "label": "steady"
     }
   },
   "levels": [
@@ -117,18 +117,18 @@
       "assists": 2,
       "points": 4,
       "points_per_game": 0.8,
-      "division_avg_ppg": 0.8,
-      "pct": 60.8
+      "division_avg_ppg": 0.81,
+      "pct": 62.9
     },
     {
       "tier": "C3",
-      "gp": 80,
+      "gp": 81,
       "goals": 54,
-      "assists": 49,
-      "points": 103,
-      "points_per_game": 1.29,
+      "assists": 51,
+      "points": 105,
+      "points_per_game": 1.3,
       "division_avg_ppg": 0.8,
-      "pct": 78.9
+      "pct": 79.3
     },
     {
       "tier": "C2",
@@ -270,10 +270,10 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-18",
-      "gp": 21,
-      "points": 21,
+      "gp": 22,
+      "points": 23,
       "goals": 11,
-      "assists": 10,
+      "assists": 12,
       "teams": [
         "Mighty Schmucks (Adult C4)",
         "Lobos (Adult C3 Upper)",
@@ -281,7 +281,7 @@
         "Hockers (Adult C3 Upper)",
         "Oathe HC C3 (Adult C3 Lower)"
       ],
-      "points_per_game": 1.0
+      "points_per_game": 1.05
     }
   ],
   "stints": [
@@ -350,16 +350,16 @@
       "pims": 6,
       "points_per_game": 0.8,
       "rank": {
-        "pct": 60.8,
-        "rank": 37,
+        "pct": 62.9,
+        "rank": 34,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-10-20",
       "last_date": "2026-12-12",
       "graded": true,
-      "rung": 1.41,
+      "rung": 1.44,
       "weight": 5.0
     },
     {
@@ -381,16 +381,16 @@
       "pims": 0,
       "points_per_game": 0.75,
       "rank": {
-        "pct": 57.4,
-        "rank": 37,
-        "of": 89,
-        "division_avg_ppg": 0.83,
+        "pct": 58.4,
+        "rank": 36,
+        "of": 90,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-10-19",
       "last_date": "2026-12-10",
       "graded": true,
-      "rung": 2.36,
+      "rung": 2.38,
       "weight": 7.98
     },
     {
@@ -405,24 +405,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 6,
+      "gp": 7,
       "goals": 6,
-      "assists": 3,
-      "points": 9,
+      "assists": 5,
+      "points": 11,
       "pims": 0,
-      "points_per_game": 1.5,
+      "points_per_game": 1.57,
       "rank": {
-        "pct": 91.7,
-        "rank": 8,
+        "pct": 92.9,
+        "rank": 7,
         "of": 85,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.75,
         "peers": "all skaters"
       },
       "first_date": "2026-10-18",
-      "last_date": "2026-11-22",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 2.38,
-      "weight": 5.89
+      "rung": 2.39,
+      "weight": 7.0
     },
     {
       "team": "Cheapskates",
@@ -515,7 +515,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 2.64,
-      "weight": 7.27
+      "weight": 7.26
     },
     {
       "team": "Hockers",
@@ -546,7 +546,7 @@
       "last_date": "2026-06-03",
       "graded": true,
       "rung": 2.59,
-      "weight": 12.5
+      "weight": 12.49
     },
     {
       "team": "BlackhawkTuas",
@@ -577,7 +577,7 @@
       "last_date": "2026-05-25",
       "graded": true,
       "rung": 3.18,
-      "weight": 10.74
+      "weight": 10.73
     },
     {
       "team": "Hockers",
@@ -608,7 +608,7 @@
       "last_date": "2026-02-04",
       "graded": true,
       "rung": 2.43,
-      "weight": 8.19
+      "weight": 8.18
     },
     {
       "team": "Cheapskates",
@@ -639,7 +639,7 @@
       "last_date": "2026-02-03",
       "graded": true,
       "rung": 2.67,
-      "weight": 5.95
+      "weight": 5.94
     },
     {
       "team": "Shooters",
@@ -670,7 +670,7 @@
       "last_date": "2025-09-14",
       "graded": true,
       "rung": 3.07,
-      "weight": 5.85
+      "weight": 5.84
     },
     {
       "team": "Hockers",
@@ -732,7 +732,7 @@
       "last_date": "2025-08-10",
       "graded": true,
       "rung": 3.05,
-      "weight": 5.03
+      "weight": 5.02
     },
     {
       "team": "Hockers",
@@ -763,7 +763,7 @@
       "last_date": "2025-05-08",
       "graded": true,
       "rung": 2.84,
-      "weight": 4.6
+      "weight": 4.59
     },
     {
       "team": "Shooters",
@@ -856,7 +856,7 @@
       "last_date": "2025-01-14",
       "graded": true,
       "rung": 2.48,
-      "weight": 5.68
+      "weight": 5.67
     },
     {
       "team": "No Regretzkys",
@@ -3275,6 +3275,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 2
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9692,
+      "team": "Oathe HC C3",
+      "opponent": "Pylons",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 2,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": null,
@@ -3294,16 +3309,16 @@
   ],
   "tenure": {
     "first_date": "2024-05-05",
-    "last_date": "2026-12-12",
-    "days": 951,
+    "last_date": "2026-12-13",
+    "days": 952,
     "seasons": 11
   },
   "league_mix": {
-    "games": 159,
+    "games": 160,
     "our_league_pct": 81,
     "d_pct": 3,
     "by_league": {
-      "BH Adult": 129,
+      "BH Adult": 130,
       "ID Adult": 30
     }
   },

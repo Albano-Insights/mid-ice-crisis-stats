@@ -3,37 +3,37 @@
   "name": "Aryeh Gold",
   "is_ours": false,
   "caliber": {
-    "score": 0.51,
+    "score": 0.55,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 44,
+    "graded_gp": 45,
     "graded_stints": 6,
     "confidence": "high",
     "base_score": 0.38,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": 0.129,
+    "wowy_adjustment": 0.167,
     "wowy": {
-      "with_diff": -0.85,
+      "with_diff": -0.54,
       "without_diff": -1.88,
-      "with_gp": 34,
+      "with_gp": 35,
       "without_gp": 17,
-      "swing": 1.03
+      "swing": 1.34
     },
     "trajectory": {
-      "recent": 0.37,
-      "earlier": 0.5,
-      "delta": -0.13,
-      "direction": "flat"
+      "recent": 0.3,
+      "earlier": 0.71,
+      "delta": -0.41,
+      "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.74,
+    "gap": -0.7,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.00 P/GP in C3 (2nd pct over 4 GP); 0.10 P/GP in D (5th pct over 40 GP). Adjustments: +0.13 with-vs-without (-0.85 goal diff/game dressed vs -1.88 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.00 P/GP in C3 (2nd pct over 4 GP); 0.10 P/GP in D (5th pct over 41 GP). Adjustments: +0.17 with-vs-without (-0.54 goal diff/game dressed vs -1.88 without). Trajectory: fading (0.71 \u2192 0.30). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -71,9 +71,9 @@
     "L10": {
       "gp": 10,
       "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "points_per_game": 0.1
+      "assists": 0,
+      "points": 0,
+      "points_per_game": 0.0
     },
     "L20": {
       "gp": 20,
@@ -83,7 +83,7 @@
       "points_per_game": 0.1
     },
     "All": {
-      "gp": 44,
+      "gp": 45,
       "goals": 0,
       "assists": 4,
       "points": 4,
@@ -92,7 +92,7 @@
   },
   "trend": {
     "sparkline": [
-      1,
+      0,
       0,
       0,
       0,
@@ -103,23 +103,23 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.2,
+      "value": 0.0,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 40,
+      "gp": 41,
       "goals": 0,
       "assists": 4,
       "points": 4,
       "points_per_game": 0.1,
-      "division_avg_ppg": 0.61,
-      "pct": 5.2
+      "division_avg_ppg": 0.62,
+      "pct": 5.1
     },
     {
       "tier": "C3",
@@ -173,7 +173,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 11,
+      "gp": 12,
       "points": 2,
       "goals": 0,
       "assists": 2,
@@ -181,7 +181,7 @@
         "Rink Ratz D1 (Adult D1)",
         "Rink Ratz D2 (Adult D2)"
       ],
-      "points_per_game": 0.18
+      "points_per_game": 0.17
     }
   ],
   "stints": [
@@ -197,24 +197,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 5,
+      "gp": 6,
       "goals": 0,
       "assists": 1,
       "points": 1,
       "pims": 0,
-      "points_per_game": 0.2,
+      "points_per_game": 0.17,
       "rank": {
         "pct": 0.0,
         "rank": 94,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-10-10",
-      "last_date": "2026-11-08",
+      "last_date": "2026-12-13",
       "graded": true,
       "rung": 0.5,
-      "weight": 5.0
+      "weight": 6.0
     },
     {
       "team": "Rink Ratz D2",
@@ -245,7 +245,7 @@
       "last_date": "2026-11-01",
       "graded": true,
       "rung": 0.52,
-      "weight": 5.96
+      "weight": 5.77
     },
     {
       "team": "Frozen Ratz",
@@ -276,7 +276,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 0.25,
-      "weight": 10.26
+      "weight": 9.93
     },
     {
       "team": "Frozen Ratz",
@@ -307,7 +307,7 @@
       "last_date": "2026-05-30",
       "graded": true,
       "rung": 0.25,
-      "weight": 12.86
+      "weight": 12.44
     },
     {
       "team": "Wolves",
@@ -338,7 +338,7 @@
       "last_date": "2025-11-13",
       "graded": true,
       "rung": 1.02,
-      "weight": 2.84
+      "weight": 2.75
     },
     {
       "team": "Frozen Ratz",
@@ -369,7 +369,7 @@
       "last_date": "2026-01-21",
       "graded": true,
       "rung": 0.25,
-      "weight": 2.28
+      "weight": 2.2
     }
   ],
   "log": [
@@ -1032,6 +1032,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9689,
+      "team": "Rink Ratz D1",
+      "opponent": "Puckaneers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1048,16 +1063,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-02",
-    "last_date": "2026-11-08",
-    "days": 402,
+    "last_date": "2026-12-13",
+    "days": 437,
     "seasons": 4
   },
   "league_mix": {
-    "games": 44,
+    "games": 45,
     "our_league_pct": 100,
     "d_pct": 91,
     "by_league": {
-      "BH Adult": 44
+      "BH Adult": 45
     }
   },
   "vs_us": {
@@ -1140,11 +1155,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": -0.85,
+    "with_diff": -0.54,
     "without_diff": -1.88,
-    "with_gp": 34,
+    "with_gp": 35,
     "without_gp": 17,
-    "swing": 1.03
+    "swing": 1.34
   },
   "plus_minus": {
     "plus": 0,

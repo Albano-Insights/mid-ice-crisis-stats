@@ -16,24 +16,24 @@
     "wowy_adjustment": -0.25,
     "wowy": {
       "with_diff": -2.0,
-      "without_diff": 0.6,
+      "without_diff": 0.0,
       "with_gp": 5,
-      "without_gp": 5,
-      "swing": -2.6
+      "without_gp": 6,
+      "swing": -2.0
     },
     "trajectory": {
-      "recent": 1.79,
-      "earlier": 2.21,
-      "delta": -0.43,
+      "recent": 1.64,
+      "earlier": 2.51,
+      "delta": -0.87,
       "direction": "fading"
     }
   },
   "fit": {
-    "direction": "above",
-    "gap": 0.61,
-    "text": "Producing above this division -- a candidate to play up."
+    "direction": "below",
+    "gap": -1.64,
+    "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level C3 (high confidence): 0.30 P/GP in C2 (10th pct over 46 GP); 0.29 P/GP in D (14th pct over 14 GP). Adjustments: -0.25 with-vs-without (-2.00 goal diff/game dressed vs +0.60 without). Trajectory: fading (2.21 \u2192 1.79). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (high confidence): 0.30 P/GP in C2 (10th pct over 47 GP); 0.33 P/GP in D (14th pct over 15 GP). Adjustments: -0.25 with-vs-without (-2.00 goal diff/game dressed vs +0.00 without). Trajectory: fading (2.51 \u2192 1.64). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Panthers Warriors D",
@@ -45,44 +45,53 @@
         "label": "D"
       },
       "is_us": false
+    },
+    {
+      "team": "Solar Bears",
+      "level_label": "Adult C2 Upper",
+      "league_label": "ID Adult",
+      "tier": {
+        "name": "C2",
+        "rung": 3.25,
+        "label": "C2 Upper"
+      },
+      "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 1,
-      "assists": 1,
+      "goals": 0,
+      "assists": 2,
       "points": 2,
       "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
-      "goals": 3,
-      "assists": 1,
-      "points": 4,
-      "points_per_game": 0.4
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "points_per_game": 0.3
     },
     "L20": {
       "gp": 20,
       "goals": 4,
-      "assists": 1,
-      "points": 5,
-      "points_per_game": 0.25
+      "assists": 2,
+      "points": 6,
+      "points_per_game": 0.3
     },
     "All": {
-      "gp": 60,
+      "gp": 62,
       "goals": 10,
-      "assists": 8,
-      "points": 18,
-      "points_per_game": 0.3
+      "assists": 9,
+      "points": 19,
+      "points_per_game": 0.31
     }
   },
   "trend": {
     "sparkline": [
-      1,
-      1,
       0,
       0,
       0,
@@ -90,29 +99,31 @@
       1,
       0,
       0,
-      1
+      1,
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,2.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.05,
+      "value": 0.15,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 14,
+      "gp": 15,
       "goals": 3,
-      "assists": 1,
-      "points": 4,
-      "points_per_game": 0.29,
-      "division_avg_ppg": 0.65,
-      "pct": 14.1
+      "assists": 2,
+      "points": 5,
+      "points_per_game": 0.33,
+      "division_avg_ppg": 0.66,
+      "pct": 13.7
     },
     {
       "tier": "C2",
-      "gp": 46,
+      "gp": 47,
       "goals": 7,
       "assists": 7,
       "points": 14,
@@ -194,9 +205,68 @@
         "Broward Barracudas (Adult D1)"
       ],
       "points_per_game": 0.4
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-13",
+      "gp": 2,
+      "points": 1,
+      "goals": 0,
+      "assists": 1,
+      "teams": [
+        "Panthers Warriors D (Adult D)",
+        "Solar Bears (Adult C2 Upper)"
+      ],
+      "points_per_game": 0.5
     }
   ],
   "stints": [
+    {
+      "team": "Panthers Warriors D",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult D",
+      "tier": {
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "pims": 0,
+      "points_per_game": 1.0,
+      "rank": null,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "graded": false
+    },
+    {
+      "team": "Solar Bears",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C2 Upper",
+      "tier": {
+        "name": "C2",
+        "rung": 3.25,
+        "label": "C2 Upper"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 0,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "graded": false
+    },
     {
       "team": "Broward Barracudas",
       "season_label": "WFall 2026",
@@ -216,17 +286,17 @@
       "pims": 0,
       "points_per_game": 0.4,
       "rank": {
-        "pct": 18.8,
+        "pct": 17.7,
         "rank": 76,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-10-21",
       "last_date": "2026-12-06",
       "graded": true,
-      "rung": 0.78,
-      "weight": 5.0
+      "rung": 0.77,
+      "weight": 4.97
     },
     {
       "team": "Panthers Warriors D",
@@ -257,7 +327,7 @@
       "last_date": "2026-11-08",
       "graded": true,
       "rung": 0.42,
-      "weight": 8.76
+      "weight": 8.71
     },
     {
       "team": "Solar Bears",
@@ -288,7 +358,7 @@
       "last_date": "2026-08-23",
       "graded": true,
       "rung": 2.57,
-      "weight": 7.24
+      "weight": 7.19
     },
     {
       "team": "Solar Bears",
@@ -319,7 +389,7 @@
       "last_date": "2026-02-22",
       "graded": true,
       "rung": 2.25,
-      "weight": 9.9
+      "weight": 9.83
     },
     {
       "team": "Crunch",
@@ -373,7 +443,7 @@
       "last_date": "2025-08-31",
       "graded": true,
       "rung": 2.25,
-      "weight": 7.74
+      "weight": 7.69
     },
     {
       "team": "Solar Bears",
@@ -404,7 +474,7 @@
       "last_date": "2025-03-16",
       "graded": true,
       "rung": 2.77,
-      "weight": 6.6
+      "weight": 6.55
     }
   ],
   "log": [
@@ -1307,6 +1377,36 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9924,
+      "team": "Panthers Warriors D",
+      "opponent": "Ice Dogs D",
+      "season_label": "Winter 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9925,
+      "team": "Solar Bears",
+      "opponent": "SF Stars",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C2 Upper",
+      "tier": "C2",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1321,16 +1421,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-15",
-    "last_date": "2026-12-06",
-    "days": 812,
-    "seasons": 6
+    "last_date": "2026-12-13",
+    "days": 819,
+    "seasons": 7
   },
   "league_mix": {
-    "games": 60,
-    "our_league_pct": 22,
-    "d_pct": 23,
+    "games": 62,
+    "our_league_pct": 21,
+    "d_pct": 24,
     "by_league": {
-      "ID Adult": 47,
+      "ID Adult": 49,
       "BH Adult": 13
     }
   },
@@ -1370,10 +1470,10 @@
   },
   "wowy": {
     "with_diff": -2.0,
-    "without_diff": 0.6,
+    "without_diff": 0.0,
     "with_gp": 5,
-    "without_gp": 5,
-    "swing": -2.6
+    "without_gp": 6,
+    "swing": -2.0
   },
   "plus_minus": {
     "plus": 0,

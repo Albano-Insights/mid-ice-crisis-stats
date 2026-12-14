@@ -7,10 +7,10 @@
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 81,
+    "graded_gp": 82,
     "graded_stints": 7,
     "confidence": "high",
-    "base_score": 1.47,
+    "base_score": 1.48,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.008,
@@ -22,9 +22,9 @@
       "swing": -0.06
     },
     "trajectory": {
-      "recent": 1.43,
-      "earlier": 1.52,
-      "delta": -0.1,
+      "recent": 1.44,
+      "earlier": 1.54,
+      "delta": -0.11,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.03,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.14 P/GP in C3 (18th pct over 14 GP); 1.21 P/GP in D (84th pct over 61 GP); 0.75 P/GP in C4 (60th pct over 8 GP). Adjustments: -0.01 with-vs-without (-1.81 goal diff/game dressed vs -1.75 without). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.14 P/GP in C3 (18th pct over 14 GP); 1.21 P/GP in D (84th pct over 61 GP); 0.67 P/GP in C4 (60th pct over 9 GP). Adjustments: -0.01 with-vs-without (-1.81 goal diff/game dressed vs -1.75 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Ice Dogs",
@@ -63,36 +63,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 7,
-      "assists": 2,
-      "points": 9,
-      "points_per_game": 1.8
+      "goals": 4,
+      "assists": 1,
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
       "gp": 10,
       "goals": 8,
-      "assists": 4,
-      "points": 12,
-      "points_per_game": 1.2
+      "assists": 3,
+      "points": 11,
+      "points_per_game": 1.1
     },
     "L20": {
       "gp": 20,
-      "goals": 23,
+      "goals": 22,
       "assists": 10,
-      "points": 33,
-      "points_per_game": 1.65
+      "points": 32,
+      "points_per_game": 1.6
     },
     "All": {
-      "gp": 83,
+      "gp": 84,
       "goals": 61,
       "assists": 21,
       "points": 82,
-      "points_per_game": 0.99
+      "points_per_game": 0.98
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       0,
       0,
@@ -101,24 +100,25 @@
       1,
       0,
       1,
-      3
+      3,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,9.0 L 33.3,2.0 L 40.0,12.5 L 46.7,16.0 L 53.3,12.5 L 60.0,5.5\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,2.0 L 33.3,12.5 L 40.0,16.0 L 46.7,12.5 L 53.3,5.5 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 1.5,
-      "label": "+1.50/gm"
+      "direction": "steady",
+      "value": -0.2,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 8,
+      "gp": 9,
       "goals": 4,
       "assists": 2,
       "points": 6,
-      "points_per_game": 0.75,
-      "division_avg_ppg": 0.76,
+      "points_per_game": 0.67,
+      "division_avg_ppg": 0.73,
       "pct": 60.0
     },
     {
@@ -196,7 +196,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-24",
-      "gp": 17,
+      "gp": 18,
       "points": 30,
       "goals": 20,
       "assists": 10,
@@ -204,7 +204,7 @@
         "Ice Dogs (Adult C4)",
         "AlliBladers (Adult D2)"
       ],
-      "points_per_game": 1.76
+      "points_per_game": 1.67
     }
   ],
   "stints": [
@@ -220,24 +220,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 4,
       "assists": 2,
       "points": 6,
       "pims": 0,
-      "points_per_game": 0.75,
+      "points_per_game": 0.67,
       "rank": {
         "pct": 60.0,
-        "rank": 36,
+        "rank": 37,
         "of": 91,
-        "division_avg_ppg": 0.76,
+        "division_avg_ppg": 0.73,
         "peers": "all skaters"
       },
       "first_date": "2026-10-04",
-      "last_date": "2026-12-03",
+      "last_date": "2026-12-13",
       "graded": true,
       "rung": 1.65,
-      "weight": 8.0
+      "weight": 9.0
     },
     {
       "team": "AlliBladers",
@@ -268,7 +268,7 @@
       "last_date": "2026-12-03",
       "graded": true,
       "rung": 1.48,
-      "weight": 9.0
+      "weight": 8.91
     },
     {
       "team": "AlliBladers",
@@ -299,7 +299,7 @@
       "last_date": "2026-09-03",
       "graded": true,
       "rung": 1.55,
-      "weight": 8.25
+      "weight": 8.18
     },
     {
       "team": "AlliBladers",
@@ -330,7 +330,7 @@
       "last_date": "2026-05-30",
       "graded": true,
       "rung": 1.53,
-      "weight": 11.72
+      "weight": 11.61
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -384,7 +384,7 @@
       "last_date": "2026-02-03",
       "graded": true,
       "rung": 1.38,
-      "weight": 10.5
+      "weight": 10.4
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -415,7 +415,7 @@
       "last_date": "2026-02-04",
       "graded": true,
       "rung": 1.27,
-      "weight": 9.01
+      "weight": 8.92
     },
     {
       "team": "AlliBladers",
@@ -446,7 +446,7 @@
       "last_date": "2025-09-11",
       "graded": true,
       "rung": 1.48,
-      "weight": 9.8
+      "weight": 9.71
     }
   ],
   "log": [
@@ -1694,6 +1694,21 @@
       "assists": 0,
       "pts": 3,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9688,
+      "team": "Ice Dogs",
+      "opponent": "Mighty Schmucks",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1707,16 +1722,16 @@
   ],
   "tenure": {
     "first_date": "2025-06-13",
-    "last_date": "2026-12-03",
-    "days": 538,
+    "last_date": "2026-12-13",
+    "days": 548,
     "seasons": 5
   },
   "league_mix": {
-    "games": 83,
+    "games": 84,
     "our_league_pct": 100,
     "d_pct": 73,
     "by_league": {
-      "BH Adult": 83
+      "BH Adult": 84
     }
   },
   "vs_us": {

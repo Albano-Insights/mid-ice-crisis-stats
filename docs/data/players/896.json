@@ -22,9 +22,9 @@
       "swing": 2.05
     },
     "trajectory": {
-      "recent": 1.29,
-      "earlier": 0.89,
-      "delta": 0.41,
+      "recent": 1.22,
+      "earlier": 0.94,
+      "delta": 0.28,
       "direction": "rising"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.37,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.60 P/GP in C2 (55th pct over 10 GP); 0.15 P/GP in C3 (16th pct over 39 GP); 0.25 P/GP in D (32nd pct over 63 GP). Adjustments: +0.25 with-vs-without (-1.13 goal diff/game dressed vs -3.18 without). Trajectory: rising (0.89 \u2192 1.29). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.60 P/GP in C2 (55th pct over 10 GP); 0.15 P/GP in C3 (16th pct over 39 GP); 0.25 P/GP in D (32nd pct over 64 GP). Adjustments: +0.25 with-vs-without (-1.13 goal diff/game dressed vs -3.18 without). Trajectory: rising (0.94 \u2192 1.22). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Tusken Skaters C3",
@@ -72,7 +72,7 @@
       "points_per_game": 0.35
     },
     "All": {
-      "gp": 120,
+      "gp": 121,
       "goals": 12,
       "assists": 17,
       "points": 29,
@@ -82,8 +82,8 @@
   "trend": {
     "sparkline": [
       0,
-      0,
       1,
+      0,
       0,
       0,
       0,
@@ -92,7 +92,7 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": -0.25,
@@ -102,7 +102,7 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 63,
+      "gp": 64,
       "goals": 5,
       "assists": 11,
       "points": 16,
@@ -258,17 +258,41 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-21",
-      "gp": 4,
+      "gp": 5,
       "points": 0,
       "goals": 0,
       "assists": 0,
       "teams": [
+        "Puckaneers (Adult D1)",
         "AlliBladers (Adult D2)"
       ],
       "points_per_game": 0.0
     }
   ],
   "stints": [
+    {
+      "team": "Puckaneers",
+      "season_label": "WFall 2026",
+      "season_id": 19,
+      "league_label": "BH Adult",
+      "level_label": "Adult D1",
+      "tier": {
+        "name": "D",
+        "rung": 1.25,
+        "label": "D1"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 0,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "graded": false
+    },
     {
       "team": "AlliBladers",
       "season_label": "WFall 2026",
@@ -298,7 +322,7 @@
       "last_date": "2026-12-03",
       "graded": true,
       "rung": 0.18,
-      "weight": 4.0
+      "weight": 3.96
     },
     {
       "team": "Tusken Skaters C3",
@@ -329,7 +353,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 1.57,
-      "weight": 10.89
+      "weight": 10.78
     },
     {
       "team": "AlliBladers",
@@ -360,7 +384,7 @@
       "last_date": "2026-08-20",
       "graded": true,
       "rung": 1.15,
-      "weight": 5.43
+      "weight": 5.38
     },
     {
       "team": "AlliBladers",
@@ -391,7 +415,7 @@
       "last_date": "2026-05-30",
       "graded": true,
       "rung": 0.4,
-      "weight": 4.19
+      "weight": 4.15
     },
     {
       "team": "Tusken Skaters C3",
@@ -422,7 +446,7 @@
       "last_date": "2026-07-05",
       "graded": true,
       "rung": 2.83,
-      "weight": 8.66
+      "weight": 8.58
     },
     {
       "team": "FLs Bar and Lounge",
@@ -453,7 +477,7 @@
       "last_date": "2026-01-14",
       "graded": true,
       "rung": 1.02,
-      "weight": 2.21
+      "weight": 2.19
     },
     {
       "team": "AlliBladers",
@@ -484,7 +508,7 @@
       "last_date": "2025-12-18",
       "graded": true,
       "rung": 0.25,
-      "weight": 6.46
+      "weight": 6.39
     },
     {
       "team": "Tusken Skaters C3",
@@ -515,7 +539,7 @@
       "last_date": "2026-02-22",
       "graded": true,
       "rung": 1.01,
-      "weight": 7.64
+      "weight": 7.56
     },
     {
       "team": "AlliBladers",
@@ -546,7 +570,7 @@
       "last_date": "2025-09-11",
       "graded": true,
       "rung": 1.04,
-      "weight": 6.54
+      "weight": 6.47
     },
     {
       "team": "Tusken Skaters C3",
@@ -577,7 +601,7 @@
       "last_date": "2025-08-31",
       "graded": true,
       "rung": 0.94,
-      "weight": 6.47
+      "weight": 6.41
     },
     {
       "team": "AlliBladers",
@@ -608,7 +632,7 @@
       "last_date": "2024-12-15",
       "graded": true,
       "rung": 0.33,
-      "weight": 4.55
+      "weight": 4.51
     },
     {
       "team": "Ice Dogs D",
@@ -658,7 +682,7 @@
       "last_date": "2024-12-16",
       "graded": true,
       "rung": 1.16,
-      "weight": 6.07
+      "weight": 6.02
     },
     {
       "team": "FLs Bar and Lounge",
@@ -689,7 +713,7 @@
       "last_date": "2024-08-29",
       "graded": true,
       "rung": 1.08,
-      "weight": 5.93
+      "weight": 5.88
     }
   ],
   "log": [
@@ -2492,6 +2516,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9689,
+      "team": "Puckaneers",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -2499,23 +2538,25 @@
     "AlliBladers",
     "FLs Bar and Lounge",
     "Ice Dogs D",
+    "Puckaneers",
     "Tusken Skaters C3"
   ],
   "division_teams": [
-    "AlliBladers"
+    "AlliBladers",
+    "Puckaneers"
   ],
   "tenure": {
     "first_date": "2024-05-16",
-    "last_date": "2026-12-03",
-    "days": 931,
+    "last_date": "2026-12-13",
+    "days": 941,
     "seasons": 11
   },
   "league_mix": {
-    "games": 120,
+    "games": 121,
     "our_league_pct": 52,
-    "d_pct": 52,
+    "d_pct": 53,
     "by_league": {
-      "BH Adult": 62,
+      "BH Adult": 63,
       "ID Adult": 50,
       "Other / tournaments": 8
     }
@@ -2572,6 +2613,7 @@
   },
   "plus_minus": null,
   "division_teams_now": [
-    "AlliBladers"
+    "AlliBladers",
+    "Puckaneers"
   ]
 }

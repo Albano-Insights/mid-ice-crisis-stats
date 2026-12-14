@@ -3,37 +3,37 @@
   "name": "Alex Lam",
   "is_ours": true,
   "caliber": {
-    "score": 0.65,
+    "score": 0.62,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 31,
+    "graded_gp": 32,
     "graded_stints": 3,
     "confidence": "high",
-    "base_score": 0.6,
+    "base_score": 0.58,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": 0.048,
+    "wowy_adjustment": 0.036,
     "wowy": {
-      "with_diff": 0.09,
+      "with_diff": 0.0,
       "without_diff": -0.29,
-      "with_gp": 32,
+      "with_gp": 33,
       "without_gp": 21,
-      "swing": 0.38
+      "swing": 0.29
     },
     "trajectory": {
       "recent": 0.5,
-      "earlier": 1.05,
-      "delta": -0.55,
+      "earlier": 0.89,
+      "delta": -0.39,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.6,
+    "gap": -0.63,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.38 P/GP in D (20th pct over 32 GP). Adjustments: +0.05 with-vs-without (+0.09 goal diff/game dressed vs -0.29 without). Trajectory: fading (1.05 \u2192 0.50). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.36 P/GP in D (19th pct over 33 GP). Adjustments: +0.04 with-vs-without (+0.00 goal diff/game dressed vs -0.29 without). Trajectory: fading (0.89 \u2192 0.50). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Broward Barracudas",
@@ -52,10 +52,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 3,
+      "goals": 1,
       "assists": 0,
-      "points": 3,
-      "points_per_game": 0.6
+      "points": 1,
+      "points_per_game": 0.2
     },
     "L10": {
       "gp": 10,
@@ -66,22 +66,21 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 6,
+      "goals": 5,
       "assists": 2,
-      "points": 8,
-      "points_per_game": 0.4
+      "points": 7,
+      "points_per_game": 0.35
     },
     "All": {
-      "gp": 32,
+      "gp": 33,
       "goals": 7,
       "assists": 5,
       "points": 12,
-      "points_per_game": 0.38
+      "points_per_game": 0.36
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       0,
@@ -90,25 +89,26 @@
       1,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,9.0 L 33.3,2.0 L 40.0,9.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,2.0 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.5,
-      "label": "+0.50/gm"
+      "direction": "cold",
+      "value": -0.5,
+      "label": "-0.50/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 32,
+      "gp": 33,
       "goals": 7,
       "assists": 5,
       "points": 12,
-      "points_per_game": 0.38,
-      "division_avg_ppg": 0.71,
-      "pct": 20.1
+      "points_per_game": 0.36,
+      "division_avg_ppg": 0.72,
+      "pct": 18.6
     }
   ],
   "seasons": [
@@ -151,14 +151,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-20",
-      "gp": 5,
+      "gp": 6,
       "points": 3,
       "goals": 3,
       "assists": 0,
       "teams": [
         "Broward Barracudas (Adult D1)"
       ],
-      "points_per_game": 0.6
+      "points_per_game": 0.5
     }
   ],
   "stints": [
@@ -174,24 +174,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 5,
+      "gp": 6,
       "goals": 3,
       "assists": 0,
       "points": 3,
       "pims": 2,
-      "points_per_game": 0.6,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 36.6,
-        "rank": 59,
+        "pct": 25.8,
+        "rank": 68,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
-      "last_date": "2026-11-15",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 1.05,
-      "weight": 5.0
+      "rung": 0.89,
+      "weight": 6.0
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -245,7 +245,7 @@
       "last_date": "2026-05-17",
       "graded": true,
       "rung": 0.25,
-      "weight": 10.1
+      "weight": 9.83
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -276,7 +276,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 0.72,
-      "weight": 10.66
+      "weight": 10.38
     }
   ],
   "log": [
@@ -759,6 +759,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9694,
+      "team": "Broward Barracudas",
+      "opponent": "PB Hooker$ D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": "F",
@@ -772,16 +787,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-11-15",
-    "days": 406,
+    "last_date": "2026-12-13",
+    "days": 434,
     "seasons": 4
   },
   "league_mix": {
-    "games": 32,
+    "games": 33,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 32
+      "BH Adult": 33
     }
   },
   "vs_us": null,
@@ -797,11 +812,11 @@
     "game_winners": 1
   },
   "wowy": {
-    "with_diff": 0.09,
+    "with_diff": 0.0,
     "without_diff": -0.29,
-    "with_gp": 32,
+    "with_gp": 33,
     "without_gp": 21,
-    "swing": 0.38
+    "swing": 0.29
   },
   "plus_minus": null,
   "division_teams_now": [

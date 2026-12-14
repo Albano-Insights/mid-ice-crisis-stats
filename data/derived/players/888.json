@@ -7,7 +7,7 @@
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 201,
+    "graded_gp": 202,
     "graded_stints": 22,
     "confidence": "high",
     "base_score": 1.68,
@@ -33,7 +33,7 @@
     "gap": 0.9,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Solid C3 (high confidence): 0.33 P/GP in C2 (24th pct over 12 GP); 0.62 P/GP in C3 (44th pct over 97 GP); 1.19 P/GP in D (85th pct over 93 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.07 with-vs-without (+1.70 goal diff/game dressed vs +1.12 without). Producing above this division -- a candidate to play up.",
+  "verdict": "Solid C3 (high confidence): 0.33 P/GP in C2 (24th pct over 12 GP); 0.61 P/GP in C3 (44th pct over 98 GP); 1.19 P/GP in D (85th pct over 93 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.07 with-vs-without (+1.70 goal diff/game dressed vs +1.12 without). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Panthers Warriors D",
@@ -59,10 +59,10 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 10,
+      "goals": 8,
       "assists": 7,
-      "points": 17,
-      "points_per_game": 1.7
+      "points": 15,
+      "points_per_game": 1.5
     },
     "L20": {
       "gp": 20,
@@ -72,16 +72,15 @@
       "points_per_game": 1.2
     },
     "All": {
-      "gp": 208,
+      "gp": 209,
       "goals": 114,
       "assists": 66,
       "points": 180,
-      "points_per_game": 0.87
+      "points_per_game": 0.86
     }
   },
   "trend": {
     "sparkline": [
-      2,
       4,
       3,
       4,
@@ -90,13 +89,14 @@
       1,
       0,
       3,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,2.0 L 13.3,5.5 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,12.5 L 46.7,16.0 L 53.3,5.5 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,5.5 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,12.5 L 40.0,16.0 L 46.7,5.5 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
-      "value": -2.0,
-      "label": "-2.00/gm"
+      "value": -1.5,
+      "label": "-1.50/gm"
     }
   },
   "levels": [
@@ -112,13 +112,13 @@
     },
     {
       "tier": "C3",
-      "gp": 97,
+      "gp": 98,
       "goals": 33,
       "assists": 27,
       "points": 60,
-      "points_per_game": 0.62,
+      "points_per_game": 0.61,
       "division_avg_ppg": 0.77,
-      "pct": 44.5
+      "pct": 44.4
     },
     {
       "tier": "C2",
@@ -278,7 +278,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-04",
-      "gp": 13,
+      "gp": 14,
       "points": 20,
       "goals": 11,
       "assists": 9,
@@ -286,7 +286,7 @@
         "Oathe HC C3 (Adult C3 Lower)",
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 1.54
+      "points_per_game": 1.43
     }
   ],
   "stints": [
@@ -302,24 +302,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 6,
+      "gp": 7,
       "goals": 2,
       "assists": 4,
       "points": 6,
       "pims": 0,
-      "points_per_game": 1.0,
+      "points_per_game": 0.86,
       "rank": {
-        "pct": 70.8,
-        "rank": 23,
+        "pct": 65.5,
+        "rank": 30,
         "of": 85,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.75,
         "peers": "all skaters"
       },
       "first_date": "2026-10-11",
-      "last_date": "2026-11-12",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 2.06,
-      "weight": 5.83
+      "rung": 1.98,
+      "weight": 7.0
     },
     {
       "team": "Oathe HC D",
@@ -340,17 +340,17 @@
       "pims": 0,
       "points_per_game": 2.0,
       "rank": {
-        "pct": 98.9,
+        "pct": 98.4,
         "rank": 2,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-10-04",
       "last_date": "2026-12-12",
       "graded": true,
       "rung": 1.98,
-      "weight": 7.0
+      "weight": 6.99
     },
     {
       "team": "Panthers Warriors D",
@@ -381,7 +381,7 @@
       "last_date": "2026-11-08",
       "graded": true,
       "rung": 1.0,
-      "weight": 6.78
+      "weight": 6.77
     },
     {
       "team": "Oathe HC C3",
@@ -412,7 +412,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 1.2,
-      "weight": 9.09
+      "weight": 9.08
     },
     {
       "team": "Panthers Warriors D",
@@ -505,7 +505,7 @@
       "last_date": "2026-06-04",
       "graded": true,
       "rung": 1.69,
-      "weight": 11.68
+      "weight": 11.67
     },
     {
       "team": "FLs Bar and Lounge",
@@ -621,7 +621,7 @@
       "last_date": "2026-01-28",
       "graded": true,
       "rung": 2.17,
-      "weight": 8.87
+      "weight": 8.86
     },
     {
       "team": "Oathe HC C3",
@@ -652,7 +652,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 1.6,
-      "weight": 8.91
+      "weight": 8.9
     },
     {
       "team": "Panthers Warriors D",
@@ -683,7 +683,7 @@
       "last_date": "2026-03-01",
       "graded": true,
       "rung": 1.28,
-      "weight": 7.62
+      "weight": 7.61
     },
     {
       "team": "FLs Bar and Lounge",
@@ -745,7 +745,7 @@
       "last_date": "2025-09-18",
       "graded": true,
       "rung": 1.73,
-      "weight": 8.48
+      "weight": 8.47
     },
     {
       "team": "Narwhals C3",
@@ -807,7 +807,7 @@
       "last_date": "2025-08-31",
       "graded": true,
       "rung": 1.61,
-      "weight": 5.13
+      "weight": 5.12
     },
     {
       "team": "FLs Bar and Lounge",
@@ -838,7 +838,7 @@
       "last_date": "2025-05-19",
       "graded": true,
       "rung": 1.66,
-      "weight": 5.81
+      "weight": 5.8
     },
     {
       "team": "Narwhals C3",
@@ -1012,7 +1012,7 @@
       "last_date": "2024-08-29",
       "graded": true,
       "rung": 1.99,
-      "weight": 6.34
+      "weight": 6.33
     }
   ],
   "log": [
@@ -4135,6 +4135,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9692,
+      "team": "Oathe HC C3",
+      "opponent": "Pylons",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -4155,16 +4170,16 @@
   ],
   "tenure": {
     "first_date": "2024-05-21",
-    "last_date": "2026-12-12",
-    "days": 935,
+    "last_date": "2026-12-13",
+    "days": 936,
     "seasons": 12
   },
   "league_mix": {
-    "games": 208,
+    "games": 209,
     "our_league_pct": 77,
-    "d_pct": 45,
+    "d_pct": 44,
     "by_league": {
-      "BH Adult": 160,
+      "BH Adult": 161,
       "ID Adult": 48
     }
   },

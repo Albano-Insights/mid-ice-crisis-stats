@@ -3,21 +3,21 @@
   "name": "Anton Anisimov",
   "is_ours": false,
   "caliber": {
-    "score": 0.82,
+    "score": 0.77,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 9,
+    "graded_gp": 10,
     "graded_stints": 1,
-    "confidence": "low",
-    "base_score": 0.82,
+    "confidence": "medium",
+    "base_score": 0.77,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
     "wowy": {
-      "with_diff": 0.67,
+      "with_diff": 0.9,
       "without_diff": null,
-      "with_gp": 9,
+      "with_gp": 10,
       "without_gp": 1,
       "swing": null
     },
@@ -25,10 +25,10 @@
   },
   "fit": {
     "direction": "level",
-    "gap": -0.43,
+    "gap": -0.48,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (low confidence): 0.44 P/GP in D (22nd pct over 9 GP). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.40 P/GP in D (18th pct over 10 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "PB Hooker$ D",
@@ -53,25 +53,25 @@
       "points_per_game": 0.0
     },
     "L10": {
-      "gp": 9,
+      "gp": 10,
       "goals": 1,
       "assists": 3,
       "points": 4,
-      "points_per_game": 0.44
+      "points_per_game": 0.4
     },
     "L20": {
-      "gp": 9,
+      "gp": 10,
       "goals": 1,
       "assists": 3,
       "points": 4,
-      "points_per_game": 0.44
+      "points_per_game": 0.4
     },
     "All": {
-      "gp": 9,
+      "gp": 10,
       "goals": 1,
       "assists": 3,
       "points": 4,
-      "points_per_game": 0.44
+      "points_per_game": 0.4
     }
   },
   "trend": {
@@ -84,39 +84,40 @@
       0,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,16.0 L 15.0,16.0 L 22.5,2.0 L 30.0,16.0 L 37.5,16.0 L 45.0,16.0 L 52.5,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
-      "value": -1.062,
-      "label": "-1.06/gm"
+      "value": -0.85,
+      "label": "-0.85/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 9,
+      "gp": 10,
       "goals": 1,
       "assists": 3,
       "points": 4,
-      "points_per_game": 0.44,
-      "division_avg_ppg": 0.8,
-      "pct": 21.5
+      "points_per_game": 0.4,
+      "division_avg_ppg": 0.81,
+      "pct": 17.7
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-16",
-      "gp": 9,
+      "gp": 10,
       "points": 4,
       "goals": 1,
       "assists": 3,
       "teams": [
         "PB Hooker$ D (Adult D1)"
       ],
-      "points_per_game": 0.44
+      "points_per_game": 0.4
     }
   ],
   "stints": [
@@ -132,24 +133,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 9,
+      "gp": 10,
       "goals": 1,
       "assists": 3,
       "points": 4,
       "pims": 4,
-      "points_per_game": 0.44,
+      "points_per_game": 0.4,
       "rank": {
-        "pct": 21.5,
-        "rank": 74,
+        "pct": 17.7,
+        "rank": 76,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-16",
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 0.82,
-      "weight": 9.0
+      "rung": 0.77,
+      "weight": 10.0
     }
   ],
   "log": [
@@ -287,6 +288,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9694,
+      "team": "PB Hooker$ D",
+      "opponent": "Broward Barracudas",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -298,16 +314,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-16",
-    "last_date": "2026-12-01",
-    "days": 76,
+    "last_date": "2026-12-13",
+    "days": 88,
     "seasons": 1
   },
   "league_mix": {
-    "games": 9,
+    "games": 10,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 9
+      "BH Adult": 10
     }
   },
   "vs_us": {
@@ -345,9 +361,9 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": 0.67,
+    "with_diff": 0.9,
     "without_diff": null,
-    "with_gp": 9,
+    "with_gp": 10,
     "without_gp": 1,
     "swing": null
   },

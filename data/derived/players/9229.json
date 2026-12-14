@@ -3,14 +3,14 @@
   "name": "Nikolay Bukharov",
   "is_ours": false,
   "caliber": {
-    "score": 1.58,
+    "score": 1.6,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
     "graded_gp": 9,
     "graded_stints": 1,
     "confidence": "low",
-    "base_score": 1.58,
+    "base_score": 1.6,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
@@ -24,54 +24,54 @@
     "trajectory": null
   },
   "fit": {
-    "direction": "level",
-    "gap": 0.33,
-    "text": "Right where the numbers say they belong."
+    "direction": "above",
+    "gap": 0.6,
+    "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Entry-level C3 (low confidence): 0.89 P/GP in D (72nd pct over 9 GP). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (low confidence): 0.80 P/GP in D (73rd pct over 10 GP). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
-      "team": "Night Raiders",
-      "level_label": "Adult D1",
-      "league_label": "BH Adult",
+      "team": "Ice Dogs D",
+      "level_label": "Adult D",
+      "league_label": "ID Adult",
       "tier": {
         "name": "D",
-        "rung": 1.25,
-        "label": "D1"
+        "rung": 1.0,
+        "label": "D"
       },
       "is_us": false
     }
   ],
-  "latest_season_label": "WFall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 7,
+      "goals": 4,
       "assists": 1,
-      "points": 8,
-      "points_per_game": 1.6
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
-      "gp": 9,
+      "gp": 10,
       "goals": 7,
       "assists": 1,
       "points": 8,
-      "points_per_game": 0.89
+      "points_per_game": 0.8
     },
     "L20": {
-      "gp": 9,
+      "gp": 10,
       "goals": 7,
       "assists": 1,
       "points": 8,
-      "points_per_game": 0.89
+      "points_per_game": 0.8
     },
     "All": {
-      "gp": 9,
+      "gp": 10,
       "goals": 7,
       "assists": 1,
       "points": 8,
-      "points_per_game": 0.89
+      "points_per_game": 0.8
     }
   },
   "trend": {
@@ -84,25 +84,26 @@
       0,
       4,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,16.0 L 15.0,16.0 L 22.5,16.0 L 30.0,5.5 L 37.5,16.0 L 45.0,2.0 L 52.5,16.0 L 60.0,12.5\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,5.5 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,12.5 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 1.95,
-      "label": "+1.95/gm"
+      "direction": "steady",
+      "value": 0.45,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 9,
+      "gp": 10,
       "goals": 7,
       "assists": 1,
       "points": 8,
-      "points_per_game": 0.89,
-      "division_avg_ppg": 0.8,
-      "pct": 72.0
+      "points_per_game": 0.8,
+      "division_avg_ppg": 0.81,
+      "pct": 73.1
     }
   ],
   "seasons": [
@@ -117,9 +118,44 @@
         "Night Raiders (Adult D1)"
       ],
       "points_per_game": 0.89
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-13",
+      "gp": 1,
+      "points": 0,
+      "goals": 0,
+      "assists": 0,
+      "teams": [
+        "Ice Dogs D (Adult D)"
+      ],
+      "points_per_game": 0.0
     }
   ],
   "stints": [
+    {
+      "team": "Ice Dogs D",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult D",
+      "tier": {
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 2,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "graded": false
+    },
     {
       "team": "Night Raiders",
       "season_label": "WFall 2026",
@@ -139,17 +175,17 @@
       "pims": 14,
       "points_per_game": 0.89,
       "rank": {
-        "pct": 72.0,
-        "rank": 27,
+        "pct": 73.1,
+        "rank": 26,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
       "last_date": "2026-12-06",
       "graded": true,
-      "rung": 1.58,
-      "weight": 9.0
+      "rung": 1.6,
+      "weight": 8.94
     }
   ],
   "log": [
@@ -287,10 +323,26 @@
       "assists": 1,
       "pts": 1,
       "pims": 2
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9924,
+      "team": "Ice Dogs D",
+      "opponent": "Panthers Warriors D",
+      "season_label": "Winter 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 2
     }
   ],
   "position": null,
   "teams": [
+    "Ice Dogs D",
     "Night Raiders"
   ],
   "division_teams": [
@@ -298,16 +350,17 @@
   ],
   "tenure": {
     "first_date": "2026-09-20",
-    "last_date": "2026-12-06",
-    "days": 77,
-    "seasons": 1
+    "last_date": "2026-12-13",
+    "days": 84,
+    "seasons": 2
   },
   "league_mix": {
-    "games": 9,
-    "our_league_pct": 100,
+    "games": 10,
+    "our_league_pct": 90,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 9
+      "BH Adult": 9,
+      "ID Adult": 1
     }
   },
   "vs_us": {

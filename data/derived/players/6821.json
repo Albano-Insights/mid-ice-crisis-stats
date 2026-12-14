@@ -3,14 +3,14 @@
   "name": "Chris Rhomberg",
   "is_ours": true,
   "caliber": {
-    "score": 2.07,
+    "score": 2.08,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 10,
+    "graded_gp": 11,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 1.82,
+    "base_score": 1.83,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.25,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.64,
-      "earlier": 2.13,
-      "delta": -0.49,
+      "earlier": 2.08,
+      "delta": -0.44,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.93,
+    "gap": -0.92,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid C3 (medium confidence): 1.57 P/GP in D (93rd pct over 7 GP); 1.67 P/GP in C4 (92nd pct over 3 GP). Adjustments: +0.25 with-vs-without (+2.71 goal diff/game dressed vs -1.44 without). Trajectory: fading (2.13 \u2192 1.64). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid C3 (medium confidence): 1.57 P/GP in D (93rd pct over 7 GP); 1.50 P/GP in C4 (89th pct over 4 GP). Adjustments: +0.25 with-vs-without (+2.71 goal diff/game dressed vs -1.44 without). Trajectory: fading (2.08 \u2192 1.64). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Globo Gym King Cobras C2",
@@ -70,29 +70,28 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 11,
+      "goals": 12,
       "assists": 2,
-      "points": 13,
-      "points_per_game": 1.3
+      "points": 14,
+      "points_per_game": 1.4
     },
     "L20": {
-      "gp": 11,
-      "goals": 14,
+      "gp": 12,
+      "goals": 15,
       "assists": 2,
-      "points": 16,
-      "points_per_game": 1.45
+      "points": 17,
+      "points_per_game": 1.42
     },
     "All": {
-      "gp": 11,
-      "goals": 14,
+      "gp": 12,
+      "goals": 15,
       "assists": 2,
-      "points": 16,
-      "points_per_game": 1.45
+      "points": 17,
+      "points_per_game": 1.42
     }
   },
   "trend": {
     "sparkline": [
-      0,
       2,
       2,
       1,
@@ -101,25 +100,26 @@
       0,
       0,
       2,
-      3
+      3,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,6.7 L 13.3,6.7 L 20.0,11.3 L 26.7,6.7 L 33.3,11.3 L 40.0,16.0 L 46.7,16.0 L 53.3,6.7 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,6.7 L 6.7,6.7 L 13.3,11.3 L 20.0,6.7 L 26.7,11.3 L 33.3,16.0 L 40.0,16.0 L 46.7,6.7 L 53.3,2.0 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.25,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.5,
+      "label": "-0.50/gm"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 3,
-      "goals": 4,
+      "gp": 4,
+      "goals": 5,
       "assists": 1,
-      "points": 5,
-      "points_per_game": 1.67,
-      "division_avg_ppg": 0.76,
-      "pct": 92.2
+      "points": 6,
+      "points_per_game": 1.5,
+      "division_avg_ppg": 0.73,
+      "pct": 88.9
     },
     {
       "tier": "D",
@@ -158,15 +158,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-19",
-      "gp": 4,
-      "points": 5,
-      "goals": 4,
+      "gp": 5,
+      "points": 6,
+      "goals": 5,
       "assists": 1,
       "teams": [
         "Globo Gym King Cobras C2 (Adult C2)",
         "Skateful Dead (Adult C4)"
       ],
-      "points_per_game": 1.25
+      "points_per_game": 1.2
     }
   ],
   "stints": [
@@ -205,24 +205,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 3,
-      "goals": 4,
+      "gp": 4,
+      "goals": 5,
       "assists": 1,
-      "points": 5,
+      "points": 6,
       "pims": 4,
-      "points_per_game": 1.67,
+      "points_per_game": 1.5,
       "rank": {
-        "pct": 92.2,
-        "rank": 8,
+        "pct": 88.9,
+        "rank": 11,
         "of": 91,
-        "division_avg_ppg": 0.76,
+        "division_avg_ppg": 0.73,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-11-21",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 2.13,
-      "weight": 3.0
+      "rung": 2.08,
+      "weight": 4.0
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -253,7 +253,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 1.64,
-      "weight": 5.3
+      "weight": 5.19
     }
   ],
   "log": [
@@ -421,6 +421,21 @@
       "assists": 0,
       "pts": 3,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9693,
+      "team": "Skateful Dead",
+      "opponent": "Zambronies",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": "F",
@@ -434,16 +449,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-19",
-    "last_date": "2026-11-21",
-    "days": 398,
+    "last_date": "2026-12-13",
+    "days": 420,
     "seasons": 2
   },
   "league_mix": {
-    "games": 11,
+    "games": 12,
     "our_league_pct": 100,
-    "d_pct": 64,
+    "d_pct": 58,
     "by_league": {
-      "BH Adult": 11
+      "BH Adult": 12
     }
   },
   "vs_us": null,

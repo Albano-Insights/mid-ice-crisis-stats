@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 41,
+    "graded_gp": 42,
     "graded_stints": 4,
     "confidence": "high",
     "base_score": 1.13,
@@ -23,8 +23,8 @@
     },
     "trajectory": {
       "recent": 1.11,
-      "earlier": 1.35,
-      "delta": -0.24,
+      "earlier": 1.27,
+      "delta": -0.16,
       "direction": "flat"
     }
   },
@@ -33,8 +33,19 @@
     "gap": -0.4,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (high confidence): 0.68 P/GP in D (57th pct over 37 GP); 0.50 P/GP in C4 (40th pct over 4 GP). Adjustments: -0.03 with-vs-without (+0.82 goal diff/game dressed vs +1.07 without). Right where the numbers say they belong.",
+  "verdict": "Solid D (high confidence): 0.74 P/GP in D (57th pct over 38 GP); 0.40 P/GP in C4 (35th pct over 5 GP). Adjustments: -0.03 with-vs-without (+0.82 goal diff/game dressed vs +1.07 without). Right where the numbers say they belong.",
   "current_teams": [
+    {
+      "team": "PB Hooker$ D",
+      "level_label": "Adult D1",
+      "league_label": "BH Adult",
+      "tier": {
+        "name": "D",
+        "rung": 1.25,
+        "label": "D1"
+      },
+      "is_us": false
+    },
     {
       "team": "Zambronies",
       "level_label": "Adult C4",
@@ -53,36 +64,34 @@
     "L5": {
       "gp": 5,
       "goals": 3,
-      "assists": 1,
-      "points": 4,
-      "points_per_game": 0.8
+      "assists": 2,
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
       "gp": 10,
-      "goals": 5,
+      "goals": 7,
       "assists": 2,
-      "points": 7,
-      "points_per_game": 0.7
+      "points": 9,
+      "points_per_game": 0.9
     },
     "L20": {
       "gp": 20,
-      "goals": 8,
-      "assists": 2,
-      "points": 10,
-      "points_per_game": 0.5
+      "goals": 9,
+      "assists": 3,
+      "points": 12,
+      "points_per_game": 0.6
     },
     "All": {
-      "gp": 41,
-      "goals": 19,
-      "assists": 8,
-      "points": 27,
-      "points_per_game": 0.66
+      "gp": 43,
+      "goals": 21,
+      "assists": 9,
+      "points": 30,
+      "points_per_game": 0.7
     }
   },
   "trend": {
     "sparkline": [
-      1,
-      0,
       0,
       0,
       2,
@@ -90,33 +99,35 @@
       0,
       0,
       2,
-      0
+      0,
+      0,
+      3
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,6.7 L 20.0,6.7 L 26.7,16.0 L 33.3,16.0 L 40.0,6.7 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.25,
+      "value": 0.15,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 4,
+      "gp": 5,
       "goals": 1,
       "assists": 1,
       "points": 2,
-      "points_per_game": 0.5,
-      "division_avg_ppg": 0.76,
-      "pct": 40.0
+      "points_per_game": 0.4,
+      "division_avg_ppg": 0.73,
+      "pct": 35.0
     },
     {
       "tier": "D",
-      "gp": 37,
-      "goals": 18,
-      "assists": 7,
-      "points": 25,
-      "points_per_game": 0.68,
+      "gp": 38,
+      "goals": 20,
+      "assists": 8,
+      "points": 28,
+      "points_per_game": 0.74,
       "division_avg_ppg": 0.65,
       "pct": 57.0
     }
@@ -161,17 +172,41 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-11",
-      "gp": 4,
-      "points": 2,
-      "goals": 1,
-      "assists": 1,
+      "gp": 6,
+      "points": 5,
+      "goals": 3,
+      "assists": 2,
       "teams": [
+        "PB Hooker$ D (Adult D1)",
         "Zambronies (Adult C4)"
       ],
-      "points_per_game": 0.5
+      "points_per_game": 0.83
     }
   ],
   "stints": [
+    {
+      "team": "PB Hooker$ D",
+      "season_label": "WFall 2026",
+      "season_id": 19,
+      "league_label": "BH Adult",
+      "level_label": "Adult D1",
+      "tier": {
+        "name": "D",
+        "rung": 1.25,
+        "label": "D1"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "pims": 0,
+      "points_per_game": 3.0,
+      "rank": null,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "graded": false
+    },
     {
       "team": "Zambronies",
       "season_label": "WFall 2026",
@@ -184,24 +219,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 4,
+      "gp": 5,
       "goals": 1,
       "assists": 1,
       "points": 2,
       "pims": 0,
-      "points_per_game": 0.5,
+      "points_per_game": 0.4,
       "rank": {
-        "pct": 40.0,
-        "rank": 53,
+        "pct": 35.0,
+        "rank": 59,
         "of": 91,
-        "division_avg_ppg": 0.76,
+        "division_avg_ppg": 0.73,
         "peers": "all skaters"
       },
       "first_date": "2026-10-11",
-      "last_date": "2026-11-08",
+      "last_date": "2026-12-13",
       "graded": true,
-      "rung": 1.35,
-      "weight": 4.0
+      "rung": 1.27,
+      "weight": 5.0
     },
     {
       "team": "PB Hooker$ D",
@@ -232,7 +267,7 @@
       "last_date": "2026-09-03",
       "graded": true,
       "rung": 1.25,
-      "weight": 11.27
+      "weight": 10.9
     },
     {
       "team": "PB Hooker$ D",
@@ -263,7 +298,7 @@
       "last_date": "2026-05-27",
       "graded": true,
       "rung": 0.67,
-      "weight": 8.55
+      "weight": 8.27
     },
     {
       "team": "PB Hooker$ D",
@@ -294,7 +329,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 1.28,
-      "weight": 11.47
+      "weight": 11.09
     }
   ],
   "log": [
@@ -912,6 +947,36 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9693,
+      "team": "Zambronies",
+      "opponent": "Skateful Dead",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9694,
+      "team": "PB Hooker$ D",
+      "opponent": "Broward Barracudas",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 2,
+      "assists": 1,
+      "pts": 3,
+      "pims": 0
     }
   ],
   "position": null,
@@ -924,16 +989,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-11-08",
-    "days": 399,
+    "last_date": "2026-12-13",
+    "days": 434,
     "seasons": 4
   },
   "league_mix": {
-    "games": 41,
+    "games": 43,
     "our_league_pct": 100,
-    "d_pct": 90,
+    "d_pct": 88,
     "by_league": {
-      "BH Adult": 41
+      "BH Adult": 43
     }
   },
   "vs_us": {
@@ -998,11 +1063,11 @@
   "situational": {
     "points_by_period": {
       "1": 8,
-      "2": 7,
-      "3": 9,
+      "2": 8,
+      "3": 11,
       "OT": 0
     },
-    "late_close_points": 6,
+    "late_close_points": 7,
     "pp_points": 1,
     "game_winners": 4
   },
@@ -1019,5 +1084,7 @@
     "plus_minus": 2,
     "goals_tagged": 2
   },
-  "division_teams_now": []
+  "division_teams_now": [
+    "PB Hooker$ D"
+  ]
 }

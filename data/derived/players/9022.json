@@ -21,19 +21,14 @@
       "without_gp": 2,
       "swing": null
     },
-    "trajectory": {
-      "recent": 0.97,
-      "earlier": 0.77,
-      "delta": 0.2,
-      "direction": "flat"
-    }
+    "trajectory": null
   },
   "fit": {
     "direction": "level",
     "gap": -0.15,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (medium confidence): 0.44 P/GP in D (33rd pct over 18 GP). Right where the numbers say they belong.",
+  "verdict": "Solid D (medium confidence): 0.42 P/GP in D (33rd pct over 19 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Ice Dogs D",
@@ -47,7 +42,7 @@
       "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
@@ -60,28 +55,27 @@
     "L10": {
       "gp": 10,
       "goals": 4,
-      "assists": 4,
-      "points": 8,
-      "points_per_game": 0.8
+      "assists": 3,
+      "points": 7,
+      "points_per_game": 0.7
     },
     "L20": {
-      "gp": 18,
+      "gp": 19,
       "goals": 4,
       "assists": 4,
       "points": 8,
-      "points_per_game": 0.44
+      "points_per_game": 0.42
     },
     "All": {
-      "gp": 18,
+      "gp": 19,
       "goals": 4,
       "assists": 4,
       "points": 8,
-      "points_per_game": 0.44
+      "points_per_game": 0.42
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       1,
       2,
@@ -90,23 +84,24 @@
       0,
       1,
       2,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,16.0 L 13.3,9.0 L 20.0,2.0 L 26.7,9.0 L 33.3,16.0 L 40.0,16.0 L 46.7,9.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,2.0 L 20.0,9.0 L 26.7,16.0 L 33.3,16.0 L 40.0,9.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -0.5,
-      "label": "-0.50/gm"
+      "direction": "steady",
+      "value": -0.3,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 18,
+      "gp": 19,
       "goals": 4,
       "assists": 4,
       "points": 8,
-      "points_per_game": 0.44,
+      "points_per_game": 0.42,
       "division_avg_ppg": 0.66,
       "pct": 33.2
     }
@@ -135,9 +130,44 @@
         "Night Raiders (Adult D1)"
       ],
       "points_per_game": 0.57
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-13",
+      "gp": 1,
+      "points": 0,
+      "goals": 0,
+      "assists": 0,
+      "teams": [
+        "Ice Dogs D (Adult D)"
+      ],
+      "points_per_game": 0.0
     }
   ],
   "stints": [
+    {
+      "team": "Ice Dogs D",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult D",
+      "tier": {
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 0,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "graded": false
+    },
     {
       "team": "Night Raiders",
       "season_label": "WFall 2026",
@@ -160,14 +190,14 @@
         "pct": 31.2,
         "rank": 65,
         "of": 94,
-        "division_avg_ppg": 0.8,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
       "last_date": "2026-11-15",
       "graded": true,
       "rung": 0.97,
-      "weight": 6.86
+      "weight": 6.82
     },
     {
       "team": "Ice Dogs D",
@@ -198,7 +228,7 @@
       "last_date": "2026-12-06",
       "graded": true,
       "rung": 0.77,
-      "weight": 11.0
+      "weight": 10.93
     }
   ],
   "log": [
@@ -471,6 +501,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9924,
+      "team": "Ice Dogs D",
+      "opponent": "Panthers Warriors D",
+      "season_label": "Winter 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -483,16 +528,16 @@
   ],
   "tenure": {
     "first_date": "2026-08-09",
-    "last_date": "2026-12-06",
-    "days": 119,
-    "seasons": 2
+    "last_date": "2026-12-13",
+    "days": 126,
+    "seasons": 3
   },
   "league_mix": {
-    "games": 18,
-    "our_league_pct": 39,
+    "games": 19,
+    "our_league_pct": 37,
     "d_pct": 100,
     "by_league": {
-      "ID Adult": 11,
+      "ID Adult": 12,
       "BH Adult": 7
     }
   },
