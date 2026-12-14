@@ -733,5 +733,28 @@ always pass `--cache <file>.npy`; only the first run pays for the decode.
 
 It cannot see the puck — at pano resolution it is a couple of pixels and occluded most of the time.
 This finds sustained pressure at a net, which correlates with chances and is not the same thing.
-On 9132, 6 of 9 candidates looked like genuine net-front play on inspection. Ship it as candidates
-for a human, never straight into a reel.
+**Measured precision on game 9132: the user kept 1 of 9 candidates.** Judge it by that number, not
+by how the frames look -- from a contact sheet of the peak instants I judged 6 of the 9 to be
+genuine net-front play, and the user cut five of those six. A still at the peak moment says nothing
+about whether the seconds around it are worth watching, so **never estimate precision by eyeballing
+frames**, and never promote candidates into a reel without the human pass. One kept clip out of
+nine is still worth the run: the scan is free once cached, and the cost of a bad candidate is one
+keypress.
+
+Two consequences for the next game. Expect to generate ~10 candidates to gain ~1 clip, so there is
+no point raising `--top` much. And the review page must label them as candidates, in their own
+batch, with the hit rate stated -- a user who thinks these are curated highlights will (rightly)
+lose patience.
+
+A caption like "Candidate 9 - 11.0s hold at the net" is detector jargon: rewrite kept chances as
+"Scoring chance" before they reach a published video.
+
+### Keep the reel OUT of the game-film playlist
+
+`scripts/scrape.py` maps **any** video in that playlist to a game by finding `Game #<id>` in its
+description, and it has a second discovery path that folds in `data/raw/youtube/*.json` caches.
+A highlight reel carrying that token would become a second video claiming the game, and the
+dashboard could serve the reel in place of the full film -- where every `▶` deep link points at a
+timestamp that does not exist in it. Upload reels with `--playlist none --no-link` and a
+description that links to the full game instead of naming `Game #<id>`. Verify afterwards that
+exactly one cache file claims the game id.
