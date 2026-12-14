@@ -17,6 +17,7 @@
   --cut:       #96a2ad;
   --cut-bg:    #e4e9ed;
   --focus:     #1c63d4;
+  --chance:    #6b4fd0;   /* candidate chance: detected, not from the scoresheet */
   --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
   --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
@@ -26,14 +27,14 @@
     --bg:#11161b; --surface:#1a2129; --sunk:#141a20; --line:#2b353f;
     --fg:#e8edf2; --fg-dim:#9fadba; --fg-faint:#6d7c8a;
     --lamp:#ff4b55; --keep:#4fd1a5; --keep-bg:#10332a; --cut:#6d7c8a; --cut-bg:#222a32;
-    --focus:#6aa6ff; color-scheme: dark;
+    --focus:#6aa6ff; --chance:#a68cff; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg:#11161b; --surface:#1a2129; --sunk:#141a20; --line:#2b353f;
   --fg:#e8edf2; --fg-dim:#9fadba; --fg-faint:#6d7c8a;
   --lamp:#ff4b55; --keep:#4fd1a5; --keep-bg:#10332a; --cut:#6d7c8a; --cut-bg:#222a32;
-  --focus:#6aa6ff; color-scheme: dark;
+  --focus:#6aa6ff; --chance:#a68cff; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body {
@@ -70,6 +71,7 @@ h1 { font-family: var(--display); font-weight:700; font-size: clamp(27px, 4.2vw,
 .nowtag { font-family:var(--display); text-transform:uppercase; letter-spacing:.6px; font-weight:700;
           font-size:13px; padding:2px 8px; border-radius:3px; color:#fff; background:var(--lamp); }
 .nowtag.pen { background: var(--fg-dim); }
+.nowtag.chance { background: var(--chance); }
 .nowtxt { font-weight:600; font-size:14.5px; min-width:0; }
 .nowclock { font-family:var(--mono); font-size:12.5px; color:var(--fg-dim); font-variant-numeric:tabular-nums; }
 
@@ -141,8 +143,11 @@ kbd { font-family:var(--mono); font-size:11px; background:var(--sunk); border:1p
     <h1>Highlight Cut Review</h1>
     <div class="score">GAME 9132 &middot; MID ICE CRISIS 8 &ndash; OATHE HC D 2 &middot; DEC 12 2026</div>
   </header>
-  <p class="sub">Fourteen clips cut from the hand-keyed anchors. Watch each one, keep it or drop it, and
-    nudge the in and out points where the camera was slow. The video stays on your machine &mdash; nothing is uploaded.</p>
+  <p class="sub">Clips 1&ndash;14 are the goals and penalties, cut from the hand-keyed anchors &mdash; already reviewed.
+    Clips 15&ndash;23 (<strong>&#9670; candidates</strong>) are new: moments the detector flagged as sustained pressure at
+    our net. It cannot see the puck, so expect roughly a third of them to be duds &mdash; dropping those is the point.
+    Watch each one, keep it or drop it, and nudge the in and out points where the camera was slow.
+    The video stays on your machine &mdash; nothing is uploaded.</p>
 
   <div class="cols">
     <div class="rail">
@@ -237,11 +242,24 @@ var EVENTS = [
   { t: 3196, kind: "GOAL",    text: "Mid Ice Crisis — Ryan Smith",     when: "3rd 8:32" },
   { t: 3270, kind: "GOAL",    text: "Mid Ice Crisis — Derek Dettman",  when: "3rd 7:51" },
   { t: 3338, kind: "GOAL",    text: "Mid Ice Crisis — Brad Leitch",    when: "3rd 7:20" },
-  { t: 3718, kind: "PENALTY", text: "Oathe HC D #19 Hooking",          when: "3rd 1:29" }
+  { t: 3718, kind: "PENALTY", text: "Oathe HC D #19 Hooking",          when: "3rd 1:29" },
+  // Batch 2: DETECTED candidates, not scoresheet events. Appended, never interleaved -- the
+  // store keys decisions by position, so inserting these in time order would silently
+  // reattach the reviewed batch-1 decisions to the wrong clips.
+  { t: 2275, kind: "CHANCE", text: "Candidate 1 - 10.0s hold at the net", when: "2nd period, 37:55", pre: 14, post: 8 },
+  { t: 2636, kind: "CHANCE", text: "Candidate 2 - 15.5s hold at the net", when: "2nd period, 43:56", pre: 14, post: 8 },
+  { t: 2653, kind: "CHANCE", text: "Candidate 3 - 4.5s hold at the net", when: "2nd period, 44:13", pre: 14, post: 8 },
+  { t: 2833, kind: "CHANCE", text: "Candidate 4 - 8.5s hold at the net", when: "2nd period, 47:13", pre: 14, post: 8 },
+  { t: 2876, kind: "CHANCE", text: "Candidate 5 - 8.0s hold at the net", when: "2nd period, 47:56", pre: 14, post: 8 },
+  { t: 2887, kind: "CHANCE", text: "Candidate 6 - 4.5s hold at the net", when: "2nd period, 48:07", pre: 14, post: 8 },
+  { t: 2926, kind: "CHANCE", text: "Candidate 7 - 4.0s hold at the net", when: "2nd period, 48:46", pre: 14, post: 8 },
+  { t: 3528, kind: "CHANCE", text: "Candidate 8 - 14.0s hold at the net", when: "3rd period, 58:48", pre: 14, post: 8 },
+  { t: 3763, kind: "CHANCE", text: "Candidate 9 - 11.0s hold at the net", when: "3rd period, 62:43", pre: 14, post: 8 }
 ];
 
 var state = EVENTS.map(function (e, i) {
-  return { i: i, ev: e, pre: PRE, post: POST, decision: null, note: "" };
+  return { i: i, ev: e, pre: (e.pre == null ? PRE : e.pre),
+           post: (e.post == null ? POST : e.post), decision: null, note: "" };
 });
 var cur = 0, db = null, saveTimer = null, loaded = false;
 
@@ -264,7 +282,7 @@ function renderList() {
     var n = document.createElement("span"); n.className = "n"; n.textContent = String(i + 1).padStart(2, "0");
     var m = document.createElement("span"); m.className = "m";
     var t = document.createElement("span"); t.className = "t";
-    t.textContent = (c.ev.kind === "GOAL" ? "● " : "■ ") + c.ev.text;
+    t.textContent = (c.ev.kind === "GOAL" ? "● " : c.ev.kind === "CHANCE" ? "◆ " : "■ ") + c.ev.text;
     var d = document.createElement("span"); d.className = "d";
     d.textContent = c.ev.when + "  ·  " + fmt(clipStart(c)) + "–" + fmt(clipEnd(c)) +
                     "  ·  " + (c.pre + c.post) + "s";
@@ -287,7 +305,8 @@ function renderList() {
 function renderNow() {
   var c = state[cur];
   $("nowtag").textContent = c.ev.kind;
-  $("nowtag").className = "nowtag" + (c.ev.kind === "PENALTY" ? " pen" : "");
+  $("nowtag").className = "nowtag" + (c.ev.kind === "PENALTY" ? " pen"
+                       : c.ev.kind === "CHANCE" ? " chance" : "");
   $("nowtxt").textContent = c.ev.text;
   $("nowclock").textContent = c.ev.when + "  ·  " + fmt(clipStart(c)) + " → " + fmt(clipEnd(c));
   $("notes").value = c.note || "";

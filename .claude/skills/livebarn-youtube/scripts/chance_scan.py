@@ -1,0 +1,185 @@
+"""Find candidate scoring chances in a LiveBarn PANORAMIC feed.
+
+Why the pano and not the master: the master is cut from the auto-follow camera, which pans and
+zooms, so there is no fixed background to subtract. The pano camera never moves, so a per-column
+brightness background isolates the players as dark blobs. Times are reported on the published
+video's clock via --offset (video_t = pano_t - offset).
+
+WHAT IT MEASURES -- and the mistake not to repeat. The first version scored the CENTROID of all
+player mass and it was worthless: with ten skaters on the ice, four or five are always back at the
+other end, so the centroid sits near centre ice all game. Every "candidate" came back at x~0.5 in
+the first 12 minutes. What works instead is the FRACTION OF MASS INSIDE A FIXED NET ZONE. Validated
+on game 9132: 7 of our 8 goals scored above the 73rd percentile of this signal (4 above the 92nd),
+while the 2 goals AGAINST us scored at the 16th and 21st -- correctly low, since the signal is
+directional and a goal against happens at the other net.
+
+It still cannot see the puck -- at pano resolution it is a couple of pixels and occluded most of
+the time. This finds SUSTAINED PRESSURE AT A NET, which correlates with chances and is not the same
+thing. Output is a CANDIDATE LIST for a human to confirm, never a finished reel.
+"""
+import argparse, json, os, subprocess, sys
+import numpy as np
+
+ICE = (414, 526, 2933, 303)   # the ice band inside the 4080x1360 North Rink pano (x, y, w, h)
+COLS = 480
+# Net zones, read off the per-goal mass profiles: bins 2-3 and 13-14 of 16. Columns 0-45 and
+# 465-480 are behind the goal line and carry almost no mass in any frame.
+LOW_NET, HIGH_NET = (45, 135), (375, 465)
+
+
+def sample_columns(ffmpeg, files, fps, rows=48):
+    w, h = COLS, rows
+    nbytes = w * h
+    for path in files:
+        cmd = [ffmpeg, '-v', 'error', '-i', path,
+               '-vf', f'crop={ICE[2]}:{ICE[3]}:{ICE[0]}:{ICE[1]},scale={w}:{h},format=gray',
+               '-r', str(fps), '-f', 'rawvideo', '-']
+        p = subprocess.Popen(cmd, stdout=subprocess.PIPE, bufsize=nbytes * 8)
+        while True:
+            buf = p.stdout.read(nbytes)
+            if len(buf) < nbytes:
+                break
+            yield np.frombuffer(buf, np.uint8).reshape(h, w).mean(axis=0)
+        p.stdout.close(); p.wait()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('folder', help='folder of PANORAMIC segments')
+    ap.add_argument('--game', required=True)
+    ap.add_argument('--repo', required=True)
+    ap.add_argument('--offset', type=float, required=True, help='video_t = pano_t - offset')
+    ap.add_argument('--ffmpeg', required=True)
+    ap.add_argument('--us', default='away', choices=['away', 'home'], help='which side is our team')
+    ap.add_argument('--fps', type=float, default=2.0)
+    ap.add_argument('--smooth', type=float, default=4.0, help='seconds of smoothing')
+    ap.add_argument('--pct', type=float, default=95.0, help='in-play percentile that counts as pressure')
+    ap.add_argument('--min-hold', type=float, default=4.0)
+    ap.add_argument('--guard', type=float, default=30.0, help='seconds around a known goal/penalty to skip')
+    ap.add_argument('--top', type=int, default=20)
+    ap.add_argument('--cache', help='.npy of per-column samples; reused if present')
+    ap.add_argument('--master-duration', type=float, default=0.0)
+    ap.add_argument('--out', required=True)
+    a = ap.parse_args()
+
+    files = sorted(os.path.join(a.folder, f) for f in os.listdir(a.folder) if f.lower().endswith('.mp4'))
+    if not files:
+        sys.exit('No mp4 segments in ' + a.folder)
+
+    if a.cache and os.path.exists(a.cache):
+        cols = np.load(a.cache)
+        print(f'loaded cached samples from {a.cache}', flush=True)
+    else:
+        print(f'{len(files)} pano segment(s); sampling {a.fps} fps (this decodes the whole feed)', flush=True)
+        cols = np.array(list(sample_columns(a.ffmpeg, files, a.fps)), dtype=np.float32)
+        if a.cache:
+            np.save(a.cache, cols)
+            print(f'cached samples to {a.cache}', flush=True)
+    n = len(cols)
+    print(f'{n} samples ({n / a.fps / 60:.1f} min of tape)', flush=True)
+
+    bg = np.percentile(cols, 90, axis=0)      # a high percentile, not the max: one over-exposed
+    mass = np.clip(bg[None, :] - cols, 0, None)  # frame would otherwise define the background
+    tot = np.maximum(mass.sum(axis=1), 1e-9)
+    frac = {'low': mass[:, LOW_NET[0]:LOW_NET[1]].sum(axis=1) / tot,
+            'high': mass[:, HIGH_NET[0]:HIGH_NET[1]].sum(axis=1) / tot}
+    t_video = np.arange(n) / a.fps - a.offset
+
+    anc_path = os.path.join(a.repo, 'data', 'film_anchors', f'{a.game}.json')
+    if not os.path.exists(anc_path):
+        sys.exit(f'No anchors at {anc_path}; the ice cannot be oriented without them.')
+    anc = json.load(open(anc_path, encoding='utf-8'))
+    goals, pens = anc.get('by_goal', []), anc.get('by_penalty', [])
+    if not goals:
+        sys.exit('No goal anchors to orient the ice with.')
+
+    def idx(t):
+        return min(n - 1, max(0, int(round((t + a.offset) * a.fps))))
+
+    # Which net do WE attack in each period? Vote with every goal: our goal at our attacking net,
+    # their goal at the other one. Then enforce alternation from the best-sampled period, because a
+    # period holding a single goal (a buzzer-beater, say) is not evidence enough on its own.
+    votes = {}
+    for g in goals:
+        i = idx(g['video_t'])
+        end = 'low' if frac['low'][i] > frac['high'][i] else 'high'
+        if g['team'] != a.us:
+            end = 'high' if end == 'low' else 'low'          # their goal -> our attacking end is the other
+        votes.setdefault(str(g['period']), []).append(end)
+    tally = {p: (v.count('low'), v.count('high')) for p, v in votes.items()}
+    best = max(tally, key=lambda p: abs(tally[p][0] - tally[p][1]))
+    best_end = 'low' if tally[best][0] > tally[best][1] else 'high'
+    attack = {}
+    for p in ('1', '2', '3'):
+        flip = (int(p) - int(best)) % 2 == 1
+        attack[p] = ('high' if best_end == 'low' else 'low') if flip else best_end
+    print('attacking net per period (ours), anchored on period '
+          f'{best} {tally[best]} and alternated: ' + str(attack), flush=True)
+    for p, v in sorted(tally.items()):
+        agree = (v[0] if attack[p] == 'low' else v[1]), sum(v)
+        print(f'  period {p}: {agree[0]}/{agree[1]} goal(s) agree with the alternation', flush=True)
+
+    # Period extents from anchored events, padded, so intermissions and warm-up score nothing.
+    sig = np.zeros(n)
+    for p in ('1', '2', '3'):
+        ts = [e['video_t'] for e in goals + pens if str(e['period']) == p]
+        if not ts:
+            continue
+        m = (t_video >= min(ts) - 300) & (t_video <= max(ts) + 300)
+        sig[m] = frac[attack[p]][m]
+
+    k = max(1, int(a.smooth * a.fps))
+    sm = np.convolve(sig, np.ones(k) / k, mode='same')
+    inplay = sm[sig > 0]
+    thr = float(np.percentile(inplay, a.pct))
+    print(f'in-play median {np.median(inplay):.3f}, p{a.pct:.0f} threshold {thr:.3f}', flush=True)
+
+    # Report where the known goals land, every run: if our own goals stop ranking high on a future
+    # game, the geometry or the offset is wrong and the candidates are not worth reviewing.
+    print('known goals on this signal:', flush=True)
+    for g in goals:
+        i = idx(g['video_t'])
+        pct = float((inplay < sm[i]).mean() * 100)
+        tag = 'ours' if g['team'] == a.us else 'theirs'
+        print(f"  P{g['period']} {g['time']:>6s} {tag:6s} sig={sm[i]:.3f} pct={pct:5.1f}", flush=True)
+
+    runs, cur = [], None
+    for i in range(n):
+        if sig[i] > 0 and sm[i] >= thr:
+            cur = [i, i] if cur is None else [cur[0], i]
+        elif cur is not None:
+            runs.append(cur); cur = None
+    if cur is not None:
+        runs.append(cur)
+
+    known = [e['video_t'] for e in goals + pens]
+    cands = []
+    for lo, hi in runs:
+        dur = (hi - lo) / a.fps
+        if dur < a.min_hold:
+            continue
+        peak = lo + int(np.argmax(sm[lo:hi + 1]))
+        t = float(t_video[peak])
+        if t < 5:
+            continue
+        if a.master_duration and t > a.master_duration - 5:
+            continue
+        if any(abs(t - x) < a.guard for x in known):
+            continue
+        per = next((p for p in ('1', '2', '3')
+                    if any(str(e['period']) == p and abs(e['video_t'] - t) < 900 for e in goals + pens)), '?')
+        cands.append({'video_t': round(t, 1), 'hold_s': round(dur, 1),
+                      'peak': round(float(sm[peak]), 3), 'period': per})
+
+    cands.sort(key=lambda c: c['peak'] * c['hold_s'], reverse=True)
+    cands = cands[:a.top]
+    cands.sort(key=lambda c: c['video_t'])
+    json.dump({'game': a.game, 'offset': a.offset, 'threshold': thr, 'candidates': cands},
+              open(a.out, 'w', encoding='utf-8'), indent=1)
+    print(f'\n{len(runs)} run(s) over threshold -> {len(cands)} candidate(s) -> {a.out}')
+    for c in cands:
+        m, s = divmod(int(c['video_t']), 60)
+        print(f"  {m}:{s:02d}  P{c['period']}  hold {c['hold_s']:4.1f}s  peak {c['peak']:.3f}")
+
+
+main()

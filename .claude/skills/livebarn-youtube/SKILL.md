@@ -683,3 +683,55 @@ Two limits to state plainly rather than paper over: output is **left end / right
 - **Keep derived files out of the game folder.** `probe`/`detect`/`build` take every video in the folder, and anything that is not a segment sorts after them, so the stitched total grows and the cut shifts with no error. A goal clip saved there on 2026-10-03 turned a 1:30:00 input into 1:31:35 mid-encode. They now ignore files that do not match the LiveBarn name pattern `_<YYYY-MM-DD>T<HHMMSS>.<ext>` and print what they skipped, but only when the folder also holds real segments; put clips in `~/Videos/LiveBarn/clips` regardless. Passing files explicitly still works for deliberately odd names.
 - **A killed encode leaves an unplayable file.** ffmpeg writes the `moov` atom at the end, so a crash mid-build yields `moov atom not found` and nothing is salvageable -- there is no resume. Delete the partial and re-run from the start. A laptop crash at 02:08 on 2026-10-03 lost 26:23 of a 1:07:50 encode.
 - Never delete the user's source segments.
+
+## Highlight reels, and the human approval step
+
+`node $LB highlights "<master.mp4>" --game <id>` cuts one clip per anchored goal and penalty
+(`--goals-only` to skip penalties), captions each for its first 5 s, and concats them through a
+single-input `filter_complex` with the same PTS rebuild and the same per-stream duration check that
+`build` uses. It **refuses to run without hand-keyed anchors**: `film`'s estimates are off by up to
+67 s, which is longer than a clip, so a reel built on them would contain no goals at all.
+
+**The user approves the clip list before anything is encoded.** `tools/highlight-review.html` is a
+published artifact that loads the master through a file picker — `URL.createObjectURL`, so a 10 GB
+file never leaves the laptop — and takes keep/drop plus in/out nudges per clip into the artifact's
+`db`. Read those back with the ArtifactData tool, write them to a JSON file, and pass
+`highlights --clips <file>`. That path uses each row's `start`/`end` verbatim and does **not**
+reapply `--pre`/`--post`; the whole point of reviewing is that the user's in/out points are final.
+On game 9132 the nudges cut the reel from 7:28 to 6:13, mostly by trimming dead pre-roll.
+
+Two traps in the review page, both already paid for:
+- The store keys decisions by position (`idx`). **Append new clips, never interleave them** — an
+  insert in time order silently reattaches already-made decisions to the wrong clips.
+- Em-dashes in captions get mangled passing through Windows argv into the filter graph. Normalise
+  them to hyphens before encoding. Colons inside `drawtext` must be escaped (`escDraw` does it).
+
+### Candidate "high danger chances" — what works and what does not
+
+`scripts/chance_scan.py` scans the **panoramic** feed (never the master: auto-follow pans and zooms,
+so there is no fixed background to subtract) and emits a ranked candidate list for the user to
+review as a second batch. Times are converted with `--offset`, where `video_t = pano_t - offset`.
+
+**The approach that failed, so nobody rebuilds it:** scoring the *centroid of all player mass*. With
+ten skaters on the ice four or five are always back at the other end, so the centroid sits near
+centre ice all game. Every candidate came back at x≈0.5 inside the first 12 minutes of a 65-minute
+game — a result that looks like tuning trouble and is actually the metric being wrong.
+
+**What works:** the *fraction of player mass inside a fixed net zone* (columns 45–135 and 375–465 of
+the 480-column ice band; bins 0–1 and 15 are behind the goal line and are empty all game). Validate
+it on every new game the way the script prints automatically — **the known goals must rank high**.
+On 9132: 7 of our 8 goals above the 73rd percentile, 4 above the 92nd, while the 2 goals *against*
+us landed at the 16th and 21st. That last part is the check worth trusting: the signal is
+directional, so a goal against *should* read low, and if it does not, the ice is oriented wrong.
+
+Orientation is measured, not assumed: each goal votes for the attacking net (our goal at our end,
+theirs at the other), and the result is anchored on the best-sampled period and **alternated** across
+periods, because a period holding one goal — a buzzer-beater, say — is not evidence enough alone.
+
+Decoding 90 min of 4080×1360 costs ~18 min, and the scoring needs several passes to get right, so
+always pass `--cache <file>.npy`; only the first run pays for the decode.
+
+It cannot see the puck — at pano resolution it is a couple of pixels and occluded most of the time.
+This finds sustained pressure at a net, which correlates with chances and is not the same thing.
+On 9132, 6 of 9 candidates looked like genuine net-front play on inspection. Ship it as candidates
+for a human, never straight into a reel.

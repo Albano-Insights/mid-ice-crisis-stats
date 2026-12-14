@@ -1501,7 +1501,7 @@ function help() {
   node livebarn.mjs sheet  <folder|files...> [--every 60]
   node livebarn.mjs detect <folder|files...> [--handshake-min 60] [--handshake-max 300] [--start-offset 0] [--no-refine]
   node livebarn.mjs build  <folder|files...> [--start T] [--end T] [--out file.mp4] [--encoder x264|nvenc] [--preset medium|slow] [--crf N] [--no-boost] [--dry-run]   encodes 2560x1440 by default (YouTube VP9 tier); --no-boost for native 1080p
-  node livebarn.mjs highlights <master.mp4> --game ID [--goals-only] [--chances] [--pre 20] [--post 12] [--out file.mp4] [--dry-run]   goal/penalty reel cut from the hand-keyed anchors
+  node livebarn.mjs highlights <master.mp4> --game ID [--goals-only] [--chances] [--pre 20] [--post 12] [--out file.mp4] [--dry-run]   goal/penalty reel cut from the hand-keyed anchors   [--clips reviewed.json]
   node livebarn.mjs describe [folder] --game ID | --date YYYY-MM-DD [--us "Team Name"] [--repo path] [--notes notes.txt] [--force-title] [--no-pull]   (--us: which side is ours for a game that isn't in the dashboard data)
   node livebarn.mjs update <videoId|url> [--dir folder] [--title "..."] [--title-file f] [--desc-file f] [--privacy p] [--dry-run] [--refresh]
   node livebarn.mjs playlist list | playlist create "<title>" [--desc "..."] [--privacy public|unlisted]   manage channel playlists (upload --playlist <id> files into one)
@@ -1606,7 +1606,26 @@ async function cmdHighlights(pos, opt) {
   // Probe the master so no clip can run past its end.
   const dur = Number(spawnSync(FFPROBE, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', master], { encoding: 'utf8' }).stdout.trim()) || 0;
 
-  let clips = events.map(e => ({ s: Math.max(0, e.t - pre), e: Math.min(dur || e.t + post, e.t + post), labels: [e.label] }));
+  // --clips takes the approved list from the review page (ArtifactData export): each row already
+  // carries the in/out the user settled on, so pre/post are NOT reapplied. Dropped rows are gone
+  // before this point. Without it, every anchored event is cut at the default pre/post.
+  let clips;
+  if (opt.clips) {
+    const rows = JSON.parse(fs.readFileSync(String(opt.clips), 'utf8'));
+    const kept = rows.filter(r => r.decision === 'keep');
+    if (!kept.length) throw new Error('The review file has no clips marked keep.');
+    kept.sort((a, b) => Number(a.start) - Number(b.start));
+    clips = kept.map(r => ({
+      s: Math.max(0, Number(r.start)),
+      e: Math.min(dur || Number(r.end), Number(r.end)),
+      labels: [`${r.kind}  ${r.text}  (${r.when})`]
+    }));
+    const bad = clips.filter(c => !(c.e > c.s));
+    if (bad.length) throw new Error(`${bad.length} reviewed clip(s) have end <= start.`);
+    console.log(`Using ${clips.length} approved clip(s) from ${opt.clips} (of ${rows.length} reviewed).`);
+  } else {
+    clips = events.map(e => ({ s: Math.max(0, e.t - pre), e: Math.min(dur || e.t + post, e.t + post), labels: [e.label] }));
+  }
   // Two goals 40 s apart would otherwise repeat the same footage and jump-cut mid-play.
   const merged = [];
   for (const c of clips) {
