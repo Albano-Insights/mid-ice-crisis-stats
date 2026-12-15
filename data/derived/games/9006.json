@@ -158,9 +158,18 @@
       "time": "2:08",
       "situation": null,
       "scorer_number": 35,
-      "assist1_number": null,
+      "assist1_number": 5,
       "assist2_number": null,
-      "team": "home"
+      "team": "home",
+      "_corrections": {
+        "assist1_number": {
+          "original": null,
+          "reason": null,
+          "corrected_by": "Albano-Insights",
+          "corrected_at": "2026-12-15T14:12:19Z",
+          "source_issue": 199
+        }
+      }
     },
     {
       "period": "2",
@@ -307,8 +316,8 @@
       }
     ],
     "game_winner": "Ryan Smith",
-    "corrections": 0,
-    "generated_at": "2026-12-15T14:11+00:00"
+    "corrections": 1,
+    "generated_at": "2026-12-15T14:12+00:00"
   },
   "on_ice_tags": [
     {
