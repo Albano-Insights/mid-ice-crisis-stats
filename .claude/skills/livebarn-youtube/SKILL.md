@@ -759,16 +759,44 @@ of output.
 
 | | north_rink | south_rink |
 |---|---|---|
-| ice band (x, y, w, h) | 414, 526, 2933, 303 | 824, 508, 2373, 299 |
-| net zones (of 480 cols) | (45, 135) (375, 465) | (24, 115) (370, 461) |
-| status | validated on 9132 | derived 2026-12-15 on 9693 |
+| ice band (x, y, w, h) | 414, 526, 2933, 303 | 640, 490, 2760, 250 |
+| net zones (of 480 cols) | (45, 135) (375, 465) | (3, 93) (381, 471) |
+| goals at full-frame x | — | 917 and 3087 |
+| status | validated on 9132 | **partly validated** — see below |
 
-**Derive a new rink from the pixels, not by eye.** Pull one mid-game pano frame and threshold
-brightness: the ice is the only large bright region, so rows with >=40% bright pixels give the band
-and columns with >=50% bright pixels inside that band give its extent. Then find the two goals and
-place the net zones from them — **do not rescale another rink's zone columns**, because the goals
-do not sit at the same fraction of the band at every rink (North's are well inboard; South's are at
-about 0.05 and 0.96 of the band width).
+**Derive a new rink from the pixels, THEN DRAW IT ON A FRAME AND LOOK.** Threshold brightness on a
+mid-game pano frame (the ice is the only large bright region: rows with >=40% bright pixels give the
+band, columns with >=50% bright pixels inside it give its extent), then find the two goals and place
+the net zones on them — **do not rescale another rink's zone columns**, because the goals do not sit
+at the same fraction of the band at every rink.
+
+**But the brightness statistics alone are not enough, and South Rink is the proof.** The band they
+produced on 9693 — `824, 508, 2373, 299` — was wrong in three ways at once and *still* emitted a
+ranked, plausible-looking candidate list:
+- it clipped the ice **behind both nets** (the band started at x=824; the left goal is at x=917,
+  with playable ice back to ~640);
+- its bottom edge ran ~70px **past the boards** into the near railing and spectator walkway;
+- its `low_net` zone started **26px past the left goal** instead of straddling it.
+
+One `drawbox` of the band and both zones onto a real frame showed all three in seconds. Spend the
+seconds. Then crop each end at 1.5× and read the goal's x off the zoom — eyeballing the goal
+position on the full 4080px pano is how the zone ended up beside the net instead of on it.
+
+**Validate by DIRECTION, and demand that goals AGAINST rank low.** The signal is the fraction of
+player mass inside our attacking net zone, so our goals should rank high *and* theirs should rank
+low; only the second half of that is a real test, because "mass near a net" ranks high near either
+net. North passed both on 9132 (7 of our 8 goals above the 73rd percentile, the 2 against at the
+16th and 21st). **South passes only the first half.** On 9693 with the corrected band our goals sit
+at 60% and 89% of mass in our attacking half, but Zambronies' two 2nd-period goals read 60% and 52%
+at the *wrong* end. So at South the scan may be used to hunt **our** chances and must never be read
+as evidence about chances against — and its candidate list stays a list for a human to confirm.
+
+**Check the end assignment against the goalies, not the mass.** The script votes on which net we
+attack from the goal anchors and then enforces alternation. When the mass profiles disagree with
+that vote, the profiles are the suspect, not the alternation: crop both nets at one mid-period frame
+per period and read the goalie sweaters. On 9693 that took three frames and showed white-left /
+blue-left / white-left across P1-P3 — a clean switch every period, confirming the script's
+`{'1': 'low', '2': 'high', '3': 'low'}` was right while the raw profiles appeared to contradict it.
 
 **A cache is only valid for the rink it was built with**, since `--cache` stores post-crop column
 samples. Put the rink in the cache filename.

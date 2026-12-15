@@ -24,13 +24,23 @@ import numpy as np
 # rink clips the goal areas and runs into the seating at the other. Derived from a mid-game frame by
 # thresholding brightness: the ice is the only large bright region, so rows with >=40% bright pixels
 # give the band and columns with >=50% bright pixels inside that band give its extent.
-#   north_rink: the original, validated on game 9132.
-#   south_rink: derived 2026-12-15 from game 9693. Band x 824-3196, y 508-806. The goals sit at
-#               about 0.05 and 0.96 of the band width here, much closer to the ends than at North,
-#               so the net zones are NOT a rescale of North's -- they are placed from the goals.
+#   north_rink: the original, validated on game 9132 (our goals high, their goals 16th/21st pct).
+#   south_rink: corrected 2026-12-15 on game 9693 after the FIRST derivation failed. Do not trust a
+#               band derived only from brightness statistics -- DRAW IT ON A FRAME AND LOOK. The
+#               derived band (824,508,2373,299) was wrong three ways at once and still produced a
+#               plausible-looking candidate list: it clipped the ice BEHIND both nets, its bottom
+#               edge ran ~70px past the boards into the near railing and walkway, and its low_net
+#               zone started 26px PAST the left goal instead of straddling it.
+#               The nets at South sit at full-frame x=917 and x=3087, found by cropping each end
+#               and looking; the ice runs x 640-3400, y 490-740. Net zones are centred on the goals,
+#               +-45 of 480 columns (~37ft, goal line to the top of the circles).
+#               DIRECTIONAL VALIDATION AT SOUTH IS INCOMPLETE -- see SKILL.md. Our own goals locate
+#               correctly (9693 P1 60% / P3 89% of mass in our attacking half) but goals AGAINST do
+#               not separate (P2 read 60% and 52% at the WRONG end). The signal is usable for finding
+#               our chances and must not be read as evidence about chances against.
 RINKS = {
     'north_rink': {'ice': (414, 526, 2933, 303), 'low_net': (45, 135), 'high_net': (375, 465)},
-    'south_rink': {'ice': (824, 508, 2373, 299), 'low_net': (24, 115), 'high_net': (370, 461)},
+    'south_rink': {'ice': (640, 490, 2760, 250), 'low_net': (3, 93), 'high_net': (381, 471)},
 }
 ICE = RINKS['north_rink']['ice']
 COLS = 480
