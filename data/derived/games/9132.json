@@ -162,8 +162,17 @@
       "situation": null,
       "scorer_number": 21,
       "assist1_number": 95,
-      "assist2_number": null,
-      "team": "away"
+      "assist2_number": 31,
+      "team": "away",
+      "_corrections": {
+        "assist2_number": {
+          "original": null,
+          "reason": null,
+          "corrected_by": "ZimmerNole",
+          "corrected_at": "2026-12-15T17:33:28Z",
+          "source_issue": 212
+        }
+      }
     },
     {
       "period": "2",
@@ -303,14 +312,14 @@
         "a": 1
       },
       {
-        "name": "Matthew Killeen",
+        "name": "Kevin Zimmerman",
         "g": 1,
         "a": 1
       }
     ],
     "game_winner": "Matthew Killeen",
-    "corrections": 0,
-    "generated_at": "2026-12-13T21:05+00:00"
+    "corrections": 1,
+    "generated_at": "2026-12-15T17:33+00:00"
   },
   "on_ice_tags": [],
   "tag_coverage": null
