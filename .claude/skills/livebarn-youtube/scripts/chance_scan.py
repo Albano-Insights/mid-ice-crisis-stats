@@ -20,19 +20,32 @@ thing. Output is a CANDIDATE LIST for a human to confirm, never a finished reel.
 import argparse, json, os, subprocess, sys
 import numpy as np
 
-ICE = (414, 526, 2933, 303)   # the ice band inside the 4080x1360 North Rink pano (x, y, w, h)
+# Pano ice geometry is PER RINK -- the cameras sit in different places, so a band derived for one
+# rink clips the goal areas and runs into the seating at the other. Derived from a mid-game frame by
+# thresholding brightness: the ice is the only large bright region, so rows with >=40% bright pixels
+# give the band and columns with >=50% bright pixels inside that band give its extent.
+#   north_rink: the original, validated on game 9132.
+#   south_rink: derived 2026-12-15 from game 9693. Band x 824-3196, y 508-806. The goals sit at
+#               about 0.05 and 0.96 of the band width here, much closer to the ends than at North,
+#               so the net zones are NOT a rescale of North's -- they are placed from the goals.
+RINKS = {
+    'north_rink': {'ice': (414, 526, 2933, 303), 'low_net': (45, 135), 'high_net': (375, 465)},
+    'south_rink': {'ice': (824, 508, 2373, 299), 'low_net': (24, 115), 'high_net': (370, 461)},
+}
+ICE = RINKS['north_rink']['ice']
 COLS = 480
 # Net zones, read off the per-goal mass profiles: bins 2-3 and 13-14 of 16. Columns 0-45 and
 # 465-480 are behind the goal line and carry almost no mass in any frame.
-LOW_NET, HIGH_NET = (45, 135), (375, 465)
+LOW_NET, HIGH_NET = RINKS['north_rink']['low_net'], RINKS['north_rink']['high_net']
 
 
-def sample_columns(ffmpeg, files, fps, rows=48):
+def sample_columns(ffmpeg, files, fps, rows=48, ice=None):
+    ice = ice or ICE
     w, h = COLS, rows
     nbytes = w * h
     for path in files:
         cmd = [ffmpeg, '-v', 'error', '-i', path,
-               '-vf', f'crop={ICE[2]}:{ICE[3]}:{ICE[0]}:{ICE[1]},scale={w}:{h},format=gray',
+               '-vf', f'crop={ice[2]}:{ice[3]}:{ice[0]}:{ice[1]},scale={w}:{h},format=gray',
                '-r', str(fps), '-f', 'rawvideo', '-']
         p = subprocess.Popen(cmd, stdout=subprocess.PIPE, bufsize=nbytes * 8)
         while True:
@@ -57,10 +70,28 @@ def main():
     ap.add_argument('--min-hold', type=float, default=4.0)
     ap.add_argument('--guard', type=float, default=30.0, help='seconds around a known goal/penalty to skip')
     ap.add_argument('--top', type=int, default=20)
+    ap.add_argument('--rink', default='north_rink', choices=sorted(RINKS),
+                    help='which pano geometry to use; the ice band and net zones differ per rink')
+    ap.add_argument('--ice', help='override the ice band as x,y,w,h')
+    ap.add_argument('--nets', help='override the net zones as lo0,lo1,hi0,hi1 (columns of %d)' % COLS)
     ap.add_argument('--cache', help='.npy of per-column samples; reused if present')
     ap.add_argument('--master-duration', type=float, default=0.0)
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
+
+    # Resolve the pano geometry before anything decodes. A cache built for one rink is meaningless
+    # for another, so the rink name is printed next to the cache line and belongs in the filename.
+    geom = RINKS[a.rink]
+    ice = tuple(int(v) for v in a.ice.split(',')) if a.ice else geom['ice']
+    if a.nets:
+        n4 = [int(v) for v in a.nets.split(',')]
+        low_net, high_net = (n4[0], n4[1]), (n4[2], n4[3])
+    else:
+        low_net, high_net = geom['low_net'], geom['high_net']
+    if len(ice) != 4:
+        sys.exit('--ice needs x,y,w,h')
+    print(f'rink {a.rink}: ice band x={ice[0]} y={ice[1]} w={ice[2]} h={ice[3]}, '
+          f'net zones {low_net} and {high_net} of {COLS} columns', flush=True)
 
     files = sorted(os.path.join(a.folder, f) for f in os.listdir(a.folder) if f.lower().endswith('.mp4'))
     if not files:
@@ -71,7 +102,7 @@ def main():
         print(f'loaded cached samples from {a.cache}', flush=True)
     else:
         print(f'{len(files)} pano segment(s); sampling {a.fps} fps (this decodes the whole feed)', flush=True)
-        cols = np.array(list(sample_columns(a.ffmpeg, files, a.fps)), dtype=np.float32)
+        cols = np.array(list(sample_columns(a.ffmpeg, files, a.fps, ice=ice)), dtype=np.float32)
         if a.cache:
             np.save(a.cache, cols)
             print(f'cached samples to {a.cache}', flush=True)
@@ -81,8 +112,8 @@ def main():
     bg = np.percentile(cols, 90, axis=0)      # a high percentile, not the max: one over-exposed
     mass = np.clip(bg[None, :] - cols, 0, None)  # frame would otherwise define the background
     tot = np.maximum(mass.sum(axis=1), 1e-9)
-    frac = {'low': mass[:, LOW_NET[0]:LOW_NET[1]].sum(axis=1) / tot,
-            'high': mass[:, HIGH_NET[0]:HIGH_NET[1]].sum(axis=1) / tot}
+    frac = {'low': mass[:, low_net[0]:low_net[1]].sum(axis=1) / tot,
+            'high': mass[:, high_net[0]:high_net[1]].sum(axis=1) / tot}
     t_video = np.arange(n) / a.fps - a.offset
 
     anc_path = os.path.join(a.repo, 'data', 'film_anchors', f'{a.game}.json')

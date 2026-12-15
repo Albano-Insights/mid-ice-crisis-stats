@@ -713,6 +713,29 @@ Two traps in the review page, both already paid for:
 so there is no fixed background to subtract) and emits a ranked candidate list for the user to
 review as a second batch. Times are converted with `--offset`, where `video_t = pano_t - offset`.
 
+**The ice geometry is PER RINK, and getting it wrong fails silently.** `ICE`, `LOW_NET` and
+`HIGH_NET` were originally hardcoded to the North Rink pano. The cameras sit in different places,
+so the North band drawn on a South Rink frame clips both goal areas and runs down into the seating
+— it still produces a ranked candidate list, just a meaningless one. Geometry now lives in a
+`RINKS` table selected with `--rink` (`--ice x,y,w,h` and `--nets lo0,lo1,hi0,hi1` override it),
+and the resolved values print before anything decodes, so a wrong rink is visible in the first line
+of output.
+
+| | north_rink | south_rink |
+|---|---|---|
+| ice band (x, y, w, h) | 414, 526, 2933, 303 | 824, 508, 2373, 299 |
+| net zones (of 480 cols) | (45, 135) (375, 465) | (24, 115) (370, 461) |
+| status | validated on 9132 | derived 2026-12-15 on 9693 |
+
+**Derive a new rink from the pixels, not by eye.** Pull one mid-game pano frame and threshold
+brightness: the ice is the only large bright region, so rows with >=40% bright pixels give the band
+and columns with >=50% bright pixels inside that band give its extent. Then find the two goals and
+place the net zones from them — **do not rescale another rink's zone columns**, because the goals
+do not sit at the same fraction of the band at every rink (North's are well inboard; South's are at
+about 0.05 and 0.96 of the band width).
+
+**A cache is only valid for the rink it was built with**, since `--cache` stores post-crop column
+samples. Put the rink in the cache filename.
 **The approach that failed, so nobody rebuilds it:** scoring the *centroid of all player mass*. With
 ten skaters on the ice four or five are always back at the other end, so the centroid sits near
 centre ice all game. Every candidate came back at x≈0.5 inside the first 12 minutes of a 65-minute
