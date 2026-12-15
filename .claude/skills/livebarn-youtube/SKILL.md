@@ -817,6 +817,18 @@ minutes of an 83-minute master, none in the first period. That may be real — S
 the game — but a candidate list that clusters in one stretch is the same shape a broken scan
 produces, so check it against what happened before presenting it as a finding.
 
+**The default `--pct 95` is too strict, and the clustering above is the symptom.** On 9693 the user
+pointed at a first-period sequence at master 8:20–8:30 that the scan had not proposed. Re-running
+the cache at `--pct 80` found it immediately: **8:31, a 14.0 s hold peaking at 0.412**, against a
+p95 cutoff of 0.567. It was never missed by the metric, only by the cutoff — and 0.412 ranks it
+*above our own first-period goal*, which scored 0.293 at the 79.8th percentile. A threshold that
+discards a sequence scoring higher than a goal is mis-set.
+
+So when a game's candidates bunch into one period, re-run the cached scan at `--pct 85` or `--pct 88`
+before concluding the quiet stretches were quiet. The re-run is seconds once `--cache` exists. Raising
+recall costs the user one keypress per dud, which is the trade the review page was built for; on 9693
+`--pct 80` took 10 candidates to 32, with 4 of them in the first period that the strict run had none of.
+
 **Check the end assignment against the goalies, not the mass.** The script votes on which net we
 attack from the goal anchors and then enforces alternation. When the mass profiles disagree with
 that vote, the profiles are the suspect, not the alternation: crop both nets at one mid-period frame
