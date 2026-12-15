@@ -238,10 +238,19 @@
       "period": "2",
       "time": "6:16",
       "situation": null,
-      "scorer_number": 11,
+      "scorer_number": 5,
       "assist1_number": 4,
       "assist2_number": null,
-      "team": "home"
+      "team": "home",
+      "_corrections": {
+        "scorer_number": {
+          "original": 11,
+          "reason": null,
+          "corrected_by": "Albano-Insights",
+          "corrected_at": "2026-12-15T14:37:28Z",
+          "source_issue": 207
+        }
+      }
     },
     {
       "period": "2",
@@ -340,15 +349,10 @@
     "headline": "Mid Ice Crisis blank Puckaneers 7-0",
     "paragraphs": [
       "Thu Nov 12, at home, Rink 1. Clean sheet.",
-      "John Shortreed (2), Christopher Mayor, Derek Dettman, Dylan Tadros, Jared Chase and Ryan Smith scored. Jared Chase and Perry Mayer set up two.",
+      "John Shortreed (2), Christopher Mayor, Derek Dettman, Dylan Tadros, Eric McAlpin and Ryan Smith scored. Jared Chase and Perry Mayer set up two.",
       "Season 7-0-1, that's 3 wins in a row. 8 PIM (Cross-Checking, Slashing, Tripping). All-time vs Puckaneers: 6-1."
     ],
     "stars": [
-      {
-        "name": "Jared Chase",
-        "g": 1,
-        "a": 2
-      },
       {
         "name": "John Shortreed",
         "g": 2,
@@ -358,11 +362,16 @@
         "name": "Christopher Mayor",
         "g": 1,
         "a": 1
+      },
+      {
+        "name": "Dylan Tadros",
+        "g": 1,
+        "a": 1
       }
     ],
     "game_winner": "Ryan Smith",
-    "corrections": 2,
-    "generated_at": "2026-12-15T14:36+00:00"
+    "corrections": 3,
+    "generated_at": "2026-12-15T14:37+00:00"
   },
   "on_ice_tags": [
     {
