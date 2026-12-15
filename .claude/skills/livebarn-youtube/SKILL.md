@@ -729,13 +729,25 @@ single-input `filter_complex` with the same PTS rebuild and the same per-stream 
 `build` uses. It **refuses to run without hand-keyed anchors**: `film`'s estimates are off by up to
 67 s, which is longer than a clip, so a reel built on them would contain no goals at all.
 
-**The user approves the clip list before anything is encoded.** `tools/highlight-review.html` is a
-published artifact that loads the master through a file picker — `URL.createObjectURL`, so a 10 GB
+**The user approves the clip list before anything is encoded.** `tools/highlight-review.html` is the
+source of a published artifact (https://claude.ai/artifact/8v7PrtvrdbuxGTpQVkBshw — update that URL
+rather than publishing a new one, or the saved decisions are orphaned). Keep the file and the
+artifact in step: edit the file, publish it, commit it. It loads the master through a file picker — `URL.createObjectURL`, so a 10 GB
 file never leaves the laptop — and takes keep/drop plus in/out nudges per clip into the artifact's
 `db`. Read those back with the ArtifactData tool, write them to a JSON file, and pass
 `highlights --clips <file>`. That path uses each row's `start`/`end` verbatim and does **not**
 reapply `--pre`/`--post`; the whole point of reviewing is that the user's in/out points are final.
 On game 9132 the nudges cut the reel from 7:28 to 6:13, mostly by trimming dead pre-roll.
+
+**The page also marks clips the detector cannot find.** Its second mode plays the whole master with
+a scrubber, `[` and `]` set the in and out points, a kind is chosen (Rush / Passing play / Near miss
+/ Save / Other) and `A` adds it. This exists because the user asked for passing plays and rushes,
+and the chance scan finds *pressure at a net* — it will catch a net-front scramble and miss a clean
+rush that ends in a save, so there has to be a way in for plays no detector proposes. User clips are
+written to the same `clips` collection with `custom: true` and a `cid` instead of an `idx`, are read
+back and appended after the fixed batch, and carry explicit `start`/`end` that `--clips` uses
+verbatim. Keying them by `cid` rather than by position is what keeps the by-position rule above
+intact when the user adds or deletes their own clips mid-review.
 
 Two traps in the review page, both already paid for:
 - The store keys decisions by position (`idx`). **Append new clips, never interleave them** — an
@@ -762,7 +774,7 @@ of output.
 | ice band (x, y, w, h) | 414, 526, 2933, 303 | 640, 490, 2760, 250 |
 | net zones (of 480 cols) | (45, 135) (375, 465) | (3, 93) (381, 471) |
 | goals at full-frame x | — | 917 and 3087 |
-| status | validated on 9132 | **partly validated** — see below |
+| status | validated on 9132 | validated on 9693 (2nd attempt) — see below |
 
 **Derive a new rink from the pixels, THEN DRAW IT ON A FRAME AND LOOK.** Threshold brightness on a
 mid-game pano frame (the ice is the only large bright region: rows with >=40% bright pixels give the
@@ -786,10 +798,24 @@ position on the full 4080px pano is how the zone ended up beside the net instead
 player mass inside our attacking net zone, so our goals should rank high *and* theirs should rank
 low; only the second half of that is a real test, because "mass near a net" ranks high near either
 net. North passed both on 9132 (7 of our 8 goals above the 73rd percentile, the 2 against at the
-16th and 21st). **South passes only the first half.** On 9693 with the corrected band our goals sit
-at 60% and 89% of mass in our attacking half, but Zambronies' two 2nd-period goals read 60% and 52%
-at the *wrong* end. So at South the scan may be used to hunt **our** chances and must never be read
-as evidence about chances against — and its candidate list stays a list for a human to confirm.
+16th and 21st). **South passes both, but only once the band was right** — and the failure in
+between is the lesson. With the original derived band, 9693's four goals against sat at the 50th
+to 66th percentile, which is the signature of a mis-drawn zone rather than of a bad metric. With
+the corrected band the same game reads:
+
+| | ours | theirs |
+|---|---|---|
+| percentile of the chance signal at each goal | 79.8, 97.8 | 33.6, 28.0, 46.7, 56.5 |
+
+Every goal against ranks below both of ours, and the period alternation agrees with all six goals
+(1/1, 2/2, 3/3). That is a pass. It is a looser pass than North's 16th/21st, so treat two of theirs
+landing mid-table as the honest ceiling of this signal at South, and keep the candidate list a list
+for a human to confirm.
+
+**Watch where the candidates fall before trusting the batch.** All 10 on 9693 landed in the last 26
+minutes of an 83-minute master, none in the first period. That may be real — Skateful Dead chased
+the game — but a candidate list that clusters in one stretch is the same shape a broken scan
+produces, so check it against what happened before presenting it as a finding.
 
 **Check the end assignment against the goalies, not the mass.** The script votes on which net we
 attack from the goal anchors and then enforces alternation. When the mass profiles disagree with
