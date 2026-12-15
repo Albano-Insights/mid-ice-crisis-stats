@@ -207,6 +207,9 @@ async function probeFile(f) {
     // video length is the trustworthy one: LiveBarn's audio timestamps overrun it by tens of ms
     duration: parseFloat(v.duration) || parseFloat(j.format.duration) || 0,
     width: v.width, height: v.height, fps: n / (d || 1), vcodec: v.codec_name,
+    // NOMINAL rate as a rational string ("30/1"). avg_frame_rate above is the MEASURED rate and
+    // drifts off nominal on some LiveBarn segments; the CFR conform in cmdBuild needs the nominal one.
+    rfps: (v.r_frame_rate && v.r_frame_rate !== '0/0') ? v.r_frame_rate : rate,
     hasAudio: !!a, acodec: a ? a.codec_name : null, channels: a ? (Number(a.channels) || 2) : 0, sizeMB: Math.round((Number(j.format.size) || 0) / 1048576),
   };
 }
@@ -580,7 +583,17 @@ async function cmdBuild(pos, opt) {
   // themselves are complete, and trusting those timestamps makes AAC drop and repeat frames (the
   // "choppy audio" this skill already fixes). Both streams are trimmed in the filter graph rather
   // than with -ss for the same reason.
-  const vGraph = `[0:v]trim=start=${s}:end=${e},setpts=N/FRAME_RATE/TB,${vf.join(',')}[v]`;
+  // A segment is not always recorded at exactly its nominal rate. On 2026-12-13 (game 9693)
+  // segment 1 measured avg_frame_rate 3963500/132489 = 29.9157 fps while segments 2 and 3 were 30.
+  // setpts=N/FRAME_RATE/TB stamps the Nth frame at N/30 regardless, so the 40,560 real frames of
+  // that segment were relabelled 3.9 s SHORTER than the wall-clock span they cover: video ran
+  // progressively ahead of audio through period 1 and stayed ~4 s out for the rest of the game.
+  // Nothing was truncated -- every frame was present and ffmpeg exited 0; only the per-stream
+  // duration check caught it. Conform to the nominal rate FIRST (fps= resamples against the real
+  // source timestamps, duplicating ~100 frames over 22 minutes, imperceptible), so the setpts
+  // relabel afterwards is exact. Rational string, so 30000/1001 stays exact too.
+  const cfr = pr.info[0].rfps || '30/1';
+  const vGraph = `[0:v]trim=start=${s}:end=${e},fps=${cfr},setpts=N/(${cfr})/TB,${vf.join(',')}[v]`;
   const aGraph = `[0:a]asetpts=N/SR/TB,atrim=start=${s}:end=${e},asetpts=PTS-STARTPTS,aresample=48000[a]`;
 
   let kind = opt.encoder || 'x264';
