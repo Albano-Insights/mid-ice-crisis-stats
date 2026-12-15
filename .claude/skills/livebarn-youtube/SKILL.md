@@ -29,6 +29,42 @@ Quote every path — game folders usually contain spaces.
    - **No usable audio** (about half of this user's games — the rink's north camera has an audio problem): the script says so. Then run `node $LB sheet "<folder>"` which writes `<segment>_sheet.png` next to each file (one thumbnail per minute, timestamp burned in, 6 per row) and ask the user for the start and end. Accept times as `H:MM:SS` on the stitched timeline or `N@MM:SS` (file number @ time within that file) — both are passed straight to `--start/--end`. Offer `--every 30` for finer sheets.
    - Even when audio works, `sheet` is a good way for the user to sanity-check a proposed cut.
 
+5b. **VERIFY THE PROPOSED START AGAINST THE SCOREBOARD, NOT THE ICE.** This is the step whose absence
+   cost a full rebuild on game 9693 (2026-12-13). `detect` proposed a start; the frame there showed a
+   referee at the centre dot with two players squared up; that was accepted as the opening faceoff —
+   and it was the faceoff **after the first goal**. The cut began 4:56 into the game and silently
+   discarded a goal. A post-goal faceoff and an opening faceoff are *visually identical*: same dot,
+   same referee, same two players. **No amount of looking at the ice can tell them apart.** The board
+   can: it shows period, clock and score at once, and a game that has not started reads the full
+   period length, frozen, at 0-0.
+
+   So before building, pull one panoramic board frame at the proposed start (geometry in *Exact goal +
+   penalty times* below) and confirm the clock is at or near the full period length with a 0-0 score.
+   On 9693 the board read `14:00` frozen until 20:32:20 and `13:53` at 20:32:30 — the real puck drop
+   was 20:32:23, five minutes before the proposed cut. One board sheet of the first block (`fps=1/60`)
+   answers this in a single decode, and brackets every goal for the anchor work you will do anyway.
+
+   `detect` cannot do this itself: it reads audio horns and ice motion, and at a rink whose PA fires 89
+   horn-like events in one game (9693) the "warm-up horn" it locks onto may be anything. **Treat its
+   proposed start as a hint and the scoreboard as the authority.** The same check guards the end, but
+   the end is far more forgiving — a late end keeps dead ice, a late start destroys game action.
+
+5c. **A LiveBarn download that aborted leaves a short stub and a real gap.** On 9693 the first
+   auto-follow file was 3:17 instead of 30:00 and the feed resumed 13.767 s later, 40 seconds into
+   period 1. Dropping the stub to avoid the seam also drops the opening faceoff, so that is no fix.
+   What works, when the user would rather not spend LiveBarn minutes re-downloading the block, is a
+   **black filler of exactly the gap length**, concatenated in order. Build it with `color=` and
+   `anullsrc=` lavfi inputs, a `drawtext` caption saying the feed dropped, and encode it to match the
+   sources *exactly* — resolution, fps, pix_fmt, h264 profile, and audio codec/rate/channels — or the
+   concat demuxer rejects it.
+
+   Name it so a **natural sort puts it between its neighbours** (`listInputs` always sorts by basename,
+   even for explicitly listed files): e.g. `..._2026-12-13T203311.mp4` between `T202954` and `T203325`.
+
+   The real payoff is not cosmetic. Because the filler is exactly the gap length, **wall-clock to
+   master-time stays linear across the whole game**, so every anchor is just `wall - cut_start` with no
+   piecewise correction. A jump cut would force a different offset either side of the seam.
+
 6. **Build**: `node $LB build "<folder>" --start <T> --end <T>`. Output defaults to `<folder>\<folder name>_youtube.mp4`. Run it in the background (it is a full re-encode: with the default `libx264 -preset medium` on this i7-6700HQ expect roughly real-time to 1.5× real-time, i.e. 60–100 min for a 75-min game) and report when done. Options:
    - `--preset slow` — a bit better quality per bit, ~2× slower.
    - `--encoder nvenc` — GPU (GTX 960M), 3–5× faster but softer image; falls back to x264 automatically if NVENC fails. As of Sep 2026 it fails on this laptop ("Cannot load cuMemAllocAsync": the NVIDIA driver is too old for ffmpeg 9). Updating the GeForce driver should enable it; only worth it if the user asks for speed.
