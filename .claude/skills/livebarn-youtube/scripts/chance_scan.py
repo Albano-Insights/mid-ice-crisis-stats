@@ -85,6 +85,8 @@ def main():
     ap.add_argument('--ice', help='override the ice band as x,y,w,h')
     ap.add_argument('--nets', help='override the net zones as lo0,lo1,hi0,hi1 (columns of %d)' % COLS)
     ap.add_argument('--cache', help='.npy of per-column samples; reused if present')
+    ap.add_argument('--periods', help='explicit period extents in MASTER seconds, '
+                    '"1:15-1276,2:1292-2595,3:2628-3752". Read these off the clock track (pano_clock.py probe); they are far better than the anchor-derived fallback, which pads by 300 s and therefore bleeds into the intermissions.')
     ap.add_argument('--master-duration', type=float, default=0.0)
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
@@ -160,14 +162,47 @@ def main():
         agree = (v[0] if attack[p] == 'low' else v[1]), sum(v)
         print(f'  period {p}: {agree[0]}/{agree[1]} goal(s) agree with the alternation', flush=True)
 
-    # Period extents from anchored events, padded, so intermissions and warm-up score nothing.
+    # Period extents. EVERY SAMPLE BELONGS TO AT MOST ONE PERIOD -- the masks must not overlap.
+    # They used to: each period was min(anchor)-300 .. max(anchor)+300, the loop ran 1,2,3 and a
+    # later period's assignment OVERWROTE an earlier one wherever the two windows met. On game 9147
+    # that put ~900 s of play (both period seams, 24% of the tape) on the WRONG attacking net, since
+    # the sides switch every period -- a silent inversion exactly like passing the wrong --us, and
+    # the goals-agree line still printed a confident 6/7, 2/3, 1/1. The padding also bled scoring
+    # into the intermissions, so candidates appeared between periods.
+    extents = {}
+    if a.periods:
+        for part in a.periods.split(','):
+            per, _, span = part.strip().partition(':')
+            lo, _, hi = span.partition('-')
+            extents[per.strip()] = (float(lo), float(hi))
+    else:
+        # Fallback: anchors, padded, then clipped at the midpoint of each gap so nothing overlaps.
+        raw = {}
+        for p in ('1', '2', '3'):
+            ts = [e['video_t'] for e in goals + pens if str(e['period']) == p]
+            if ts:
+                raw[p] = (min(ts) - 300, max(ts) + 300)
+        for p, (lo, hi) in raw.items():
+            prev, nxt = raw.get(str(int(p) - 1)), raw.get(str(int(p) + 1))
+            if prev and prev[1] > lo:
+                lo = (prev[1] + lo) / 2.0
+            if nxt and hi > nxt[0]:
+                hi = (hi + nxt[0]) / 2.0
+            extents[p] = (lo, hi)
+        print('period extents derived from anchors and de-overlapped; pass --periods with values '
+              'read off the clock track for a real answer', flush=True)
+
     sig = np.zeros(n)
     for p in ('1', '2', '3'):
-        ts = [e['video_t'] for e in goals + pens if str(e['period']) == p]
-        if not ts:
+        if p not in extents:
             continue
-        m = (t_video >= min(ts) - 300) & (t_video <= max(ts) + 300)
+        lo, hi = extents[p]
+        m = (t_video >= lo) & (t_video <= hi)
         sig[m] = frac[attack[p]][m]
+        print('  period %s scored over %.0f-%.0f s (%.1f min) attacking %s'
+              % (p, lo, hi, (hi - lo) / 60.0, attack[p]), flush=True)
+    covered = float((sig > 0).mean()) * 100
+    print('  %.0f%% of the sampled tape is scoreable' % covered, flush=True)
 
     k = max(1, int(a.smooth * a.fps))
     sm = np.convolve(sig, np.ones(k) / k, mode='same')
@@ -207,8 +242,13 @@ def main():
             continue
         if any(abs(t - x) < a.guard for x in known):
             continue
-        per = next((p for p in ('1', '2', '3')
-                    if any(str(e['period']) == p and abs(e['video_t'] - t) < 900 for e in goals + pens)), '?')
+        # Label from the extent that CONTAINS t. The old test took the first period with any event
+        # within 900 s -- a whole period's width -- so it always preferred the lowest period number
+        # and mislabelled 15 of 16 candidates on game 9147.
+        per = next((p for p, (lo, hi) in sorted(extents.items()) if lo <= t <= hi), None)
+        if per is None:
+            per = min(((str(e['period']), abs(e['video_t'] - t)) for e in goals + pens),
+                      key=lambda x: x[1], default=('?', 0))[0]
         cands.append({'video_t': round(t, 1), 'hold_s': round(dur, 1),
                       'peak': round(float(sm[peak]), 3), 'period': per})
 
