@@ -888,9 +888,24 @@ A long hold at the net is ~3x *worse* than random — it is usually a puck dead 
 players milling about after a whistle, not a chance. And `peak`, the quantity `--pct` thresholds on,
 carries no usable signal at all; the higher group scored worse. The practical consequence is that
 tuning `--pct` 95 → 88 → 85 only ever changed **how many** candidates came through, never **which**;
-the one real improvement on 9693 came from fixing coverage. Capping hold near 10 s drops ~30% of the
-review volume for the loss of about one keep. Confirm the effect on a second game before making it a
-default — n is 27, one game, one reviewer.
+the one real improvement on 9693 came from fixing coverage. Capping hold near 10 s looked like it would drop ~30% of the
+review volume for the loss of about one keep.
+
+**It did not replicate, so do not cap it.** Game 9147 was reviewed the next day and went the other
+way:
+
+| | 9693 | 9147 | pooled |
+|---|---|---|---|
+| `hold < 10 s` | 9/19 = 47% | 13/27 = 48% | 22/46 = **48%** |
+| `hold >= 10 s` | 1/8 = **12%** | 5/9 = **56%** | 6/17 = **35%** |
+
+Base rate over both games is 28/63 = 44%. Pooled, a long hold is mildly worse, not the 3x worse that
+one game suggested: 9693's 12% rests on eight candidates and one keep, which is noise, and I treated
+it as a mechanism. The honest state is that **no feature the scan computes predicts a keep well
+enough to filter on** — `peak` is flat and `hold` is weakly negative at best. Keep collecting labels
+and re-pool; do not promote a split to a default off one game, however clean the story sounds.
+(This is the whole reason the loop exists. It cost one re-pool to catch, and the only thing that
+made that possible was having 9693's decisions still on disk.)
 
 **Keep the signal cache and the candidate features, or the next game learns nothing.** The per-column
 `.npy` goes in `%LOCALAPPDATA%\livebarn-youtube\cache\cols-<game>-<rink>.npy`, beside `state/` and
