@@ -3,14 +3,14 @@
   "name": "Ryan Marks",
   "is_ours": false,
   "caliber": {
-    "score": 1.42,
+    "score": 1.45,
     "tier": "D",
     "descriptor": "Top-end",
     "label": "Top-end D",
-    "graded_gp": 49,
+    "graded_gp": 50,
     "graded_stints": 6,
     "confidence": "high",
-    "base_score": 1.51,
+    "base_score": 1.53,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.089,
@@ -22,18 +22,18 @@
       "swing": -0.71
     },
     "trajectory": {
-      "recent": 1.34,
-      "earlier": 2.05,
-      "delta": -0.72,
+      "recent": 1.4,
+      "earlier": 2.23,
+      "delta": -0.83,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.83,
+    "gap": -0.8,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Top-end D (high confidence): 0.45 P/GP in C3 (17th pct over 22 GP); 1.12 P/GP in D (78th pct over 24 GP); 2.00 P/GP in C4 (97th pct over 5 GP). Adjustments: -0.09 with-vs-without (-0.21 goal diff/game dressed vs +0.50 without). Trajectory: fading (2.05 \u2192 1.34). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end D (high confidence): 0.45 P/GP in C3 (17th pct over 22 GP); 1.12 P/GP in D (78th pct over 24 GP); 2.33 P/GP in C4 (99th pct over 6 GP). Adjustments: -0.09 with-vs-without (-0.21 goal diff/game dressed vs +0.50 without). Trajectory: fading (2.23 \u2192 1.40). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Fire Truck Club C3",
@@ -63,36 +63,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 4,
-      "assists": 2,
-      "points": 6,
-      "points_per_game": 1.2
+      "goals": 5,
+      "assists": 4,
+      "points": 9,
+      "points_per_game": 1.8
     },
     "L10": {
       "gp": 10,
       "goals": 9,
-      "assists": 3,
-      "points": 12,
-      "points_per_game": 1.2
+      "assists": 5,
+      "points": 14,
+      "points_per_game": 1.4
     },
     "L20": {
       "gp": 20,
-      "goals": 13,
-      "assists": 6,
-      "points": 19,
-      "points_per_game": 0.95
+      "goals": 15,
+      "assists": 7,
+      "points": 22,
+      "points_per_game": 1.1
     },
     "All": {
-      "gp": 51,
-      "goals": 28,
-      "assists": 19,
-      "points": 47,
-      "points_per_game": 0.92
+      "gp": 52,
+      "goals": 30,
+      "assists": 21,
+      "points": 51,
+      "points_per_game": 0.98
     }
   },
   "trend": {
     "sparkline": [
-      2,
       1,
       0,
       2,
@@ -101,25 +100,26 @@
       4,
       0,
       0,
-      1
+      1,
+      4
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,12.5 L 13.3,16.0 L 20.0,9.0 L 26.7,12.5 L 33.3,12.5 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,12.5\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,16.0 L 13.3,9.0 L 20.0,12.5 L 26.7,12.5 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,12.5 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.05,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.85,
+      "label": "+0.85/gm"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 5,
-      "goals": 8,
-      "assists": 2,
-      "points": 10,
-      "points_per_game": 2.0,
-      "division_avg_ppg": 0.73,
-      "pct": 96.7
+      "gp": 6,
+      "goals": 10,
+      "assists": 4,
+      "points": 14,
+      "points_per_game": 2.33,
+      "division_avg_ppg": 0.74,
+      "pct": 98.9
     },
     {
       "tier": "D",
@@ -184,15 +184,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-25",
-      "gp": 10,
-      "points": 12,
-      "goals": 9,
-      "assists": 3,
+      "gp": 11,
+      "points": 16,
+      "goals": 11,
+      "assists": 5,
       "teams": [
         "Fire Truck Club C3 (Adult C3 Upper)",
         "Bandits (Adult C4)"
       ],
-      "points_per_game": 1.2
+      "points_per_game": 1.45
     }
   ],
   "stints": [
@@ -225,7 +225,7 @@
       "last_date": "2026-12-06",
       "graded": true,
       "rung": 1.91,
-      "weight": 5.0
+      "weight": 4.96
     },
     {
       "team": "Bandits",
@@ -239,24 +239,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 5,
-      "goals": 8,
-      "assists": 2,
-      "points": 10,
+      "gp": 6,
+      "goals": 10,
+      "assists": 4,
+      "points": 14,
       "pims": 0,
-      "points_per_game": 2.0,
+      "points_per_game": 2.33,
       "rank": {
-        "pct": 96.7,
-        "rank": 3,
+        "pct": 98.9,
+        "rank": 2,
         "of": 91,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.74,
         "peers": "all skaters"
       },
       "first_date": "2026-10-25",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-15",
       "graded": true,
-      "rung": 2.2,
-      "weight": 5.0
+      "rung": 2.23,
+      "weight": 6.0
     },
     {
       "team": "Fire Truck Club C3",
@@ -310,7 +310,7 @@
       "last_date": "2026-06-28",
       "graded": true,
       "rung": 1.09,
-      "weight": 2.57
+      "weight": 2.55
     },
     {
       "team": "Florida Freeze",
@@ -341,7 +341,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.64,
-      "weight": 9.19
+      "weight": 9.11
     },
     {
       "team": "Fire Truck Club C3",
@@ -372,7 +372,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.23,
-      "weight": 10.03
+      "weight": 9.94
     },
     {
       "team": "Florida Freeze",
@@ -403,7 +403,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 1.24,
-      "weight": 9.68
+      "weight": 9.59
     }
   ],
   "log": [
@@ -1171,6 +1171,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "game_id": 9147,
+      "team": "Bandits",
+      "opponent": "Skateful Dead",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 2,
+      "assists": 2,
+      "pts": 4,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1184,16 +1199,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-12-06",
-    "days": 427,
+    "last_date": "2026-12-15",
+    "days": 436,
     "seasons": 4
   },
   "league_mix": {
-    "games": 51,
+    "games": 52,
     "our_league_pct": 100,
-    "d_pct": 47,
+    "d_pct": 46,
     "by_league": {
-      "BH Adult": 51
+      "BH Adult": 52
     }
   },
   "vs_us": {

@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 45,
+    "graded_gp": 46,
     "graded_stints": 4,
     "confidence": "high",
     "base_score": 0.66,
@@ -23,8 +23,8 @@
     },
     "trajectory": {
       "recent": 0.6,
-      "earlier": 0.77,
-      "delta": -0.17,
+      "earlier": 0.76,
+      "delta": -0.16,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.81,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.22 P/GP in C3 (0th pct over 9 GP); 0.22 P/GP in D (14th pct over 27 GP); 0.11 P/GP in C4 (1st pct over 9 GP). Adjustments: +0.04 with-vs-without (-0.04 goal diff/game dressed vs -0.33 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.22 P/GP in C3 (0th pct over 9 GP); 0.22 P/GP in D (14th pct over 27 GP); 0.10 P/GP in C4 (1st pct over 10 GP). Adjustments: +0.04 with-vs-without (-0.04 goal diff/game dressed vs -0.33 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Bandits",
@@ -67,12 +67,12 @@
     "L20": {
       "gp": 20,
       "goals": 1,
-      "assists": 3,
-      "points": 4,
-      "points_per_game": 0.2
+      "assists": 2,
+      "points": 3,
+      "points_per_game": 0.15
     },
     "All": {
-      "gp": 45,
+      "gp": 46,
       "goals": 3,
       "assists": 6,
       "points": 9,
@@ -83,8 +83,8 @@
     "sparkline": [
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0,
@@ -92,7 +92,7 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": -0.25,
@@ -102,13 +102,13 @@
   "levels": [
     {
       "tier": "C4",
-      "gp": 9,
+      "gp": 10,
       "goals": 1,
       "assists": 0,
       "points": 1,
-      "points_per_game": 0.11,
-      "division_avg_ppg": 0.73,
-      "pct": 1.1
+      "points_per_game": 0.1,
+      "division_avg_ppg": 0.74,
+      "pct": 0.6
     },
     {
       "tier": "D",
@@ -171,14 +171,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
-      "gp": 9,
+      "gp": 10,
       "points": 1,
       "goals": 1,
       "assists": 0,
       "teams": [
         "Bandits (Adult C4)"
       ],
-      "points_per_game": 0.11
+      "points_per_game": 0.1
     }
   ],
   "stints": [
@@ -194,24 +194,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 9,
+      "gp": 10,
       "goals": 1,
       "assists": 0,
       "points": 1,
       "pims": 4,
-      "points_per_game": 0.11,
+      "points_per_game": 0.1,
       "rank": {
-        "pct": 1.1,
+        "pct": 0.6,
         "rank": 90,
         "of": 91,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.74,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-12-12",
+      "last_date": "2026-12-15",
       "graded": true,
-      "rung": 0.77,
-      "weight": 9.0
+      "rung": 0.76,
+      "weight": 10.0
     },
     {
       "team": "Bandits",
@@ -242,7 +242,7 @@
       "last_date": "2026-09-01",
       "graded": true,
       "rung": 1.0,
-      "weight": 8.17
+      "weight": 8.15
     },
     {
       "team": "Florida Freeze",
@@ -273,7 +273,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 0.67,
-      "weight": 11.63
+      "weight": 11.6
     },
     {
       "team": "Florida Freeze",
@@ -304,7 +304,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 0.25,
-      "weight": 9.62
+      "weight": 9.59
     }
   ],
   "log": [
@@ -982,6 +982,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "game_id": 9147,
+      "team": "Bandits",
+      "opponent": "Skateful Dead",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -994,16 +1009,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-12-12",
-    "days": 433,
+    "last_date": "2026-12-15",
+    "days": 436,
     "seasons": 4
   },
   "league_mix": {
-    "games": 45,
+    "games": 46,
     "our_league_pct": 100,
-    "d_pct": 60,
+    "d_pct": 59,
     "by_league": {
-      "BH Adult": 45
+      "BH Adult": 46
     }
   },
   "vs_us": {

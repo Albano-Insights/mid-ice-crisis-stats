@@ -7,10 +7,10 @@
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 62,
+    "graded_gp": 63,
     "graded_stints": 8,
     "confidence": "high",
-    "base_score": 1.08,
+    "base_score": 1.07,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.074,
@@ -33,7 +33,7 @@
     "gap": -1.25,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid D (high confidence): 0.31 P/GP in C3 (13th pct over 16 GP); 0.54 P/GP in D (46th pct over 39 GP); 0.00 P/GP in C4 (0th pct over 7 GP). Adjustments: -0.07 with-vs-without (+0.41 goal diff/game dressed vs +1.00 without). Trajectory: rising (0.75 \u2192 1.10). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid D (high confidence): 0.31 P/GP in C3 (13th pct over 16 GP); 0.54 P/GP in D (46th pct over 39 GP); 0.00 P/GP in C4 (0th pct over 8 GP). Adjustments: -0.07 with-vs-without (+0.41 goal diff/game dressed vs +1.00 without). Trajectory: rising (0.75 \u2192 1.10). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Globo Gym King Cobras C3",
@@ -75,9 +75,9 @@
     "L5": {
       "gp": 5,
       "goals": 0,
-      "assists": 2,
-      "points": 2,
-      "points_per_game": 0.4
+      "assists": 1,
+      "points": 1,
+      "points_per_game": 0.2
     },
     "L10": {
       "gp": 10,
@@ -94,17 +94,16 @@
       "points_per_game": 0.4
     },
     "All": {
-      "gp": 62,
+      "gp": 63,
       "goals": 9,
       "assists": 17,
       "points": 26,
-      "points_per_game": 0.42
+      "points_per_game": 0.41
     }
   },
   "trend": {
     "sparkline": [
       0,
-      0,
       1,
       0,
       1,
@@ -112,24 +111,25 @@
       0,
       0,
       1,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,2.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,2.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.0,
+      "value": -0.4,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0,
-      "division_avg_ppg": 0.73,
+      "division_avg_ppg": 0.74,
       "pct": 0.0
     },
     {
@@ -195,7 +195,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 20,
+      "gp": 21,
       "points": 8,
       "goals": 1,
       "assists": 7,
@@ -204,7 +204,7 @@
         "Skateful Dead (Adult C4)",
         "Mid Ice Crisis (Adult D1)"
       ],
-      "points_per_game": 0.4
+      "points_per_game": 0.38
     }
   ],
   "stints": [
@@ -251,7 +251,7 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -261,14 +261,14 @@
         "pct": 0.0,
         "rank": 91,
         "of": 91,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.74,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-15",
       "graded": true,
       "rung": 0.75,
-      "weight": 7.0
+      "weight": 8.0
     },
     {
       "team": "Mid Ice Crisis",
@@ -299,7 +299,7 @@
       "last_date": "2026-12-12",
       "graded": true,
       "rung": 1.27,
-      "weight": 8.99
+      "weight": 8.97
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -330,7 +330,7 @@
       "last_date": "2026-08-23",
       "graded": true,
       "rung": 1.0,
-      "weight": 2.7
+      "weight": 2.69
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -361,7 +361,7 @@
       "last_date": "2026-09-03",
       "graded": true,
       "rung": 1.23,
-      "weight": 6.36
+      "weight": 6.35
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -392,7 +392,7 @@
       "last_date": "2026-05-27",
       "graded": true,
       "rung": 1.06,
-      "weight": 7.44
+      "weight": 7.43
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -423,7 +423,7 @@
       "last_date": "2026-04-25",
       "graded": true,
       "rung": 0.88,
-      "weight": 6.42
+      "weight": 6.41
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -454,7 +454,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 0.81,
-      "weight": 11.12
+      "weight": 11.1
     }
   ],
   "log": [
@@ -1387,6 +1387,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "game_id": 9147,
+      "team": "Skateful Dead",
+      "opponent": "Bandits",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": "D",
@@ -1402,16 +1417,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-12-13",
-    "days": 434,
+    "last_date": "2026-12-15",
+    "days": 436,
     "seasons": 4
   },
   "league_mix": {
-    "games": 62,
+    "games": 63,
     "our_league_pct": 100,
-    "d_pct": 63,
+    "d_pct": 62,
     "by_league": {
-      "BH Adult": 62
+      "BH Adult": 63
     }
   },
   "vs_us": null,

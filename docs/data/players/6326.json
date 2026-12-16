@@ -3,14 +3,14 @@
   "name": "Kevin Zimmerman",
   "is_ours": true,
   "caliber": {
-    "score": 0.74,
+    "score": 0.78,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 58,
+    "graded_gp": 59,
     "graded_stints": 6,
     "confidence": "high",
-    "base_score": 0.93,
+    "base_score": 0.97,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.193,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 0.88,
-      "earlier": 0.95,
-      "delta": -0.07,
-      "direction": "flat"
+      "earlier": 1.15,
+      "delta": -0.27,
+      "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.76,
+    "gap": -0.72,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.11 P/GP in C3 (0th pct over 9 GP); 0.47 P/GP in D (37th pct over 40 GP); 0.22 P/GP in C4 (13th pct over 9 GP). Adjustments: -0.19 with-vs-without (+0.17 goal diff/game dressed vs +1.71 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.11 P/GP in C3 (0th pct over 9 GP); 0.47 P/GP in D (37th pct over 40 GP); 0.30 P/GP in C4 (27th pct over 10 GP). Adjustments: -0.19 with-vs-without (+0.17 goal diff/game dressed vs +1.71 without). Trajectory: fading (1.15 \u2192 0.88). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Skateful Dead",
@@ -70,29 +70,28 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 3,
+      "goals": 4,
       "assists": 2,
-      "points": 5,
-      "points_per_game": 0.5
+      "points": 6,
+      "points_per_game": 0.6
     },
     "L20": {
       "gp": 20,
-      "goals": 4,
+      "goals": 5,
       "assists": 6,
-      "points": 10,
-      "points_per_game": 0.5
+      "points": 11,
+      "points_per_game": 0.55
     },
     "All": {
-      "gp": 58,
-      "goals": 8,
+      "gp": 59,
+      "goals": 9,
       "assists": 14,
-      "points": 22,
-      "points_per_game": 0.38
+      "points": 23,
+      "points_per_game": 0.39
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       1,
@@ -101,25 +100,26 @@
       0,
       0,
       1,
-      0
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,2.0 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,9.0 L 20.0,2.0 L 26.7,9.0 L 33.3,16.0 L 40.0,16.0 L 46.7,9.0 L 53.3,16.0 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.15,
+      "value": -0.4,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "C4",
-      "gp": 9,
-      "goals": 0,
+      "gp": 10,
+      "goals": 1,
       "assists": 2,
-      "points": 2,
-      "points_per_game": 0.22,
-      "division_avg_ppg": 0.73,
-      "pct": 13.3
+      "points": 3,
+      "points_per_game": 0.3,
+      "division_avg_ppg": 0.74,
+      "pct": 26.7
     },
     {
       "tier": "D",
@@ -183,15 +183,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 17,
-      "points": 10,
-      "goals": 4,
+      "gp": 18,
+      "points": 11,
+      "goals": 5,
       "assists": 6,
       "teams": [
         "Skateful Dead (Adult C4)",
         "Mid Ice Crisis (Adult D1)"
       ],
-      "points_per_game": 0.59
+      "points_per_game": 0.61
     }
   ],
   "stints": [
@@ -207,24 +207,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 9,
-      "goals": 0,
+      "gp": 10,
+      "goals": 1,
       "assists": 2,
-      "points": 2,
+      "points": 3,
       "pims": 10,
-      "points_per_game": 0.22,
+      "points_per_game": 0.3,
       "rank": {
-        "pct": 13.3,
-        "rank": 79,
+        "pct": 26.7,
+        "rank": 66,
         "of": 91,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.74,
         "peers": "all skaters"
       },
       "first_date": "2026-09-19",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-15",
       "graded": true,
-      "rung": 0.95,
-      "weight": 9.0
+      "rung": 1.15,
+      "weight": 10.0
     },
     {
       "team": "Mid Ice Crisis",
@@ -255,7 +255,7 @@
       "last_date": "2026-12-12",
       "graded": true,
       "rung": 1.62,
-      "weight": 7.99
+      "weight": 7.98
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -286,7 +286,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 1.38,
-      "weight": 8.12
+      "weight": 8.11
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -317,7 +317,7 @@
       "last_date": "2026-08-26",
       "graded": true,
       "rung": 1.0,
-      "weight": 8.12
+      "weight": 8.1
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -348,7 +348,7 @@
       "last_date": "2026-05-17",
       "graded": true,
       "rung": 0.47,
-      "weight": 10.65
+      "weight": 10.63
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -379,7 +379,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 0.25,
-      "weight": 7.41
+      "weight": 7.4
     }
   ],
   "log": [
@@ -1252,6 +1252,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "game_id": 9147,
+      "team": "Skateful Dead",
+      "opponent": "Bandits",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": "F",
@@ -1267,16 +1282,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-12-13",
-    "days": 434,
+    "last_date": "2026-12-15",
+    "days": 436,
     "seasons": 4
   },
   "league_mix": {
-    "games": 58,
+    "games": 59,
     "our_league_pct": 100,
-    "d_pct": 69,
+    "d_pct": 68,
     "by_league": {
-      "BH Adult": 58
+      "BH Adult": 59
     }
   },
   "vs_us": null,

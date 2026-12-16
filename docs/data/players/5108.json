@@ -3,14 +3,14 @@
   "name": "Peter Palmiotto",
   "is_ours": false,
   "caliber": {
-    "score": 1.9,
+    "score": 1.89,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 85,
+    "graded_gp": 86,
     "graded_stints": 9,
     "confidence": "high",
-    "base_score": 1.66,
+    "base_score": 1.65,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": 0.087,
@@ -22,18 +22,18 @@
       "swing": 0.7
     },
     "trajectory": {
-      "recent": 1.57,
-      "earlier": 2.1,
-      "delta": -0.54,
-      "direction": "fading"
+      "recent": 1.66,
+      "earlier": 1.62,
+      "delta": 0.04,
+      "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.35,
+    "gap": -0.36,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 0.25 P/GP in C2 (7th pct over 20 GP); 0.47 P/GP in C3 (26th pct over 47 GP); 0.27 P/GP in D (21st pct over 11 GP); 0.43 P/GP in C4 (39th pct over 7 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.09 with-vs-without (+0.45 goal diff/game dressed vs -0.25 without). Trajectory: fading (2.10 \u2192 1.57). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 0.25 P/GP in C2 (7th pct over 20 GP); 0.47 P/GP in C3 (26th pct over 47 GP); 0.27 P/GP in D (21st pct over 11 GP); 0.38 P/GP in C4 (37th pct over 8 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.09 with-vs-without (+0.45 goal diff/game dressed vs -0.25 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Crunch",
@@ -72,16 +72,15 @@
       "points_per_game": 0.55
     },
     "All": {
-      "gp": 85,
+      "gp": 86,
       "goals": 19,
       "assists": 14,
       "points": 33,
-      "points_per_game": 0.39
+      "points_per_game": 0.38
     }
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       0,
       0,
@@ -90,9 +89,10 @@
       0,
       2,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,16.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.1,
@@ -102,13 +102,13 @@
   "levels": [
     {
       "tier": "C4",
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 3,
       "points": 3,
-      "points_per_game": 0.43,
-      "division_avg_ppg": 0.73,
-      "pct": 38.9
+      "points_per_game": 0.38,
+      "division_avg_ppg": 0.74,
+      "pct": 36.7
     },
     {
       "tier": "D",
@@ -218,7 +218,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
-      "gp": 14,
+      "gp": 15,
       "points": 8,
       "goals": 5,
       "assists": 3,
@@ -226,7 +226,7 @@
         "Dynamo Miami (Adult C3 Upper)",
         "Bandits (Adult C4)"
       ],
-      "points_per_game": 0.57
+      "points_per_game": 0.53
     }
   ],
   "stints": [
@@ -259,7 +259,7 @@
       "last_date": "2026-12-13",
       "graded": true,
       "rung": 2.29,
-      "weight": 7.0
+      "weight": 6.99
     },
     {
       "team": "Bandits",
@@ -273,24 +273,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 3,
       "points": 3,
       "pims": 6,
-      "points_per_game": 0.43,
+      "points_per_game": 0.38,
       "rank": {
-        "pct": 38.9,
-        "rank": 56,
+        "pct": 36.7,
+        "rank": 58,
         "of": 91,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.74,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-12-12",
+      "last_date": "2026-12-15",
       "graded": true,
-      "rung": 1.33,
-      "weight": 6.99
+      "rung": 1.3,
+      "weight": 8.0
     },
     {
       "team": "Crunch",
@@ -321,7 +321,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 2.32,
-      "weight": 5.88
+      "weight": 5.87
     },
     {
       "team": "Bandits",
@@ -352,7 +352,7 @@
       "last_date": "2026-09-01",
       "graded": true,
       "rung": 1.0,
-      "weight": 9.98
+      "weight": 9.96
     },
     {
       "team": "Crunch",
@@ -383,7 +383,7 @@
       "last_date": "2026-07-12",
       "graded": true,
       "rung": 2.17,
-      "weight": 6.91
+      "weight": 6.9
     },
     {
       "team": "Florida Freeze",
@@ -414,7 +414,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 0.56,
-      "weight": 9.13
+      "weight": 9.11
     },
     {
       "team": "Dynamo Miami",
@@ -445,7 +445,7 @@
       "last_date": "2026-05-25",
       "graded": true,
       "rung": 2.06,
-      "weight": 9.91
+      "weight": 9.89
     },
     {
       "team": "Dynamo Miami",
@@ -476,7 +476,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 1.81,
-      "weight": 11.12
+      "weight": 11.1
     },
     {
       "team": "Dynamo Miami",
@@ -507,7 +507,7 @@
       "last_date": "2025-08-20",
       "graded": true,
       "rung": 1.94,
-      "weight": 5.07
+      "weight": 5.06
     }
   ],
   "log": [
@@ -1785,6 +1785,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "game_id": 9147,
+      "team": "Bandits",
+      "opponent": "Skateful Dead",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1799,16 +1814,16 @@
   ],
   "tenure": {
     "first_date": "2025-07-02",
-    "last_date": "2026-12-13",
-    "days": 529,
+    "last_date": "2026-12-15",
+    "days": 531,
     "seasons": 7
   },
   "league_mix": {
-    "games": 85,
+    "games": 86,
     "our_league_pct": 84,
     "d_pct": 13,
     "by_league": {
-      "BH Adult": 71,
+      "BH Adult": 72,
       "ID Adult": 14
     }
   },

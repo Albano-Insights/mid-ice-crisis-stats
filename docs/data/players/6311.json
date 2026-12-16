@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 71,
+    "graded_gp": 72,
     "graded_stints": 7,
     "confidence": "high",
     "base_score": 0.71,
@@ -23,8 +23,8 @@
     },
     "trajectory": {
       "recent": 0.68,
-      "earlier": 0.77,
-      "delta": -0.09,
+      "earlier": 0.78,
+      "delta": -0.1,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -1.04,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.09 P/GP in C3 (0th pct over 11 GP); 0.31 P/GP in D (22nd pct over 54 GP); 0.14 P/GP in C4 (3rd pct over 7 GP). Adjustments: -0.25 with-vs-without (+0.10 goal diff/game dressed vs +3.25 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.09 P/GP in C3 (0th pct over 11 GP); 0.31 P/GP in D (22nd pct over 54 GP); 0.12 P/GP in C4 (2nd pct over 8 GP). Adjustments: -0.25 with-vs-without (+0.10 goal diff/game dressed vs +3.25 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -105,7 +105,7 @@
       "points_per_game": 0.25
     },
     "All": {
-      "gp": 72,
+      "gp": 73,
       "goals": 10,
       "assists": 9,
       "points": 19,
@@ -135,13 +135,13 @@
   "levels": [
     {
       "tier": "C4",
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 1,
       "points": 1,
-      "points_per_game": 0.14,
-      "division_avg_ppg": 0.73,
-      "pct": 3.3
+      "points_per_game": 0.12,
+      "division_avg_ppg": 0.74,
+      "pct": 2.2
     },
     {
       "tier": "D",
@@ -205,7 +205,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-16",
-      "gp": 22,
+      "gp": 23,
       "points": 6,
       "goals": 3,
       "assists": 3,
@@ -215,7 +215,7 @@
         "Florida Freeze (Adult D2)",
         "PB Hooker$ D (Adult D1)"
       ],
-      "points_per_game": 0.27
+      "points_per_game": 0.26
     }
   ],
   "stints": [
@@ -254,24 +254,24 @@
         "label": "C4"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 1,
       "points": 1,
       "pims": 0,
-      "points_per_game": 0.14,
+      "points_per_game": 0.12,
       "rank": {
-        "pct": 3.3,
-        "rank": 88,
+        "pct": 2.2,
+        "rank": 89,
         "of": 91,
-        "division_avg_ppg": 0.73,
+        "division_avg_ppg": 0.74,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-12-12",
+      "last_date": "2026-12-15",
       "graded": true,
-      "rung": 0.8,
-      "weight": 6.99
+      "rung": 0.78,
+      "weight": 8.0
     },
     {
       "team": "Florida Freeze",
@@ -333,7 +333,7 @@
       "last_date": "2026-12-13",
       "graded": true,
       "rung": 0.77,
-      "weight": 10.0
+      "weight": 9.98
     },
     {
       "team": "PB Hooker$ D",
@@ -364,7 +364,7 @@
       "last_date": "2026-08-19",
       "graded": true,
       "rung": 1.01,
-      "weight": 8.96
+      "weight": 8.94
     },
     {
       "team": "Bandits",
@@ -395,7 +395,7 @@
       "last_date": "2026-09-01",
       "graded": true,
       "rung": 1.0,
-      "weight": 9.98
+      "weight": 9.96
     },
     {
       "team": "Florida Freeze",
@@ -426,7 +426,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 0.67,
-      "weight": 11.62
+      "weight": 11.6
     },
     {
       "team": "Florida Freeze",
@@ -457,7 +457,7 @@
       "last_date": "2026-01-29",
       "graded": true,
       "rung": 0.31,
-      "weight": 11.09
+      "weight": 11.07
     }
   ],
   "log": [
@@ -1540,6 +1540,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "game_id": 9147,
+      "team": "Bandits",
+      "opponent": "Skateful Dead",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1556,16 +1571,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-12-13",
-    "days": 434,
+    "last_date": "2026-12-15",
+    "days": 436,
     "seasons": 4
   },
   "league_mix": {
-    "games": 72,
+    "games": 73,
     "our_league_pct": 100,
-    "d_pct": 75,
+    "d_pct": 74,
     "by_league": {
-      "BH Adult": 72
+      "BH Adult": 73
     }
   },
   "vs_us": {
