@@ -859,6 +859,54 @@ set of candidates with a plausible-looking 1/1, 2/2, 3/3 alternation agreement. 
 Dead are **home**) the default swapped every goal's percentile — ours 79.8/97.8 became 33.3/23.0 —
 and the whole directional validation with it. Check `is_home` in `games_index.json` before the run.
 
+**Pass `--periods`, and never let the period masks overlap.** The extents decide which attacking
+net each sample is scored against, and the sides switch every period, so a wrong extent is a silent
+inversion exactly like a wrong `--us`. Until Dec 2026 each period was scored over
+`min(anchor)-300 .. max(anchor)+300`, the loop ran 1,2,3, and a later period **overwrote** an earlier
+one wherever two windows met. On 9147 the overlaps were 1102-1572 and 2402-2854 — about 900 s, ~24%
+of the tape — all measured at the far net, and the goals-agree line still printed 6/7, 2/3, 1/1.
+The proof it was real, and the diagnostic to reuse: our 2nd-period goal at 40.8 scored pct **6.5
+before the fix and 88.4 after**, because it sits inside the P2/P3 overlap. Read the extents off the
+clock track with `pano_clock.py probe` and pass them in master seconds —
+`--periods "1:15-1276,2:1292-2595,3:2628-3752"`. Without the flag the fallback now clips each window
+at the midpoint of the gap so the masks cannot overlap, but that is a guard, not an answer: the ±300
+padding still straddles the intermissions. A candidate proposed *between* two periods (9147 had one
+at 1367, in the gap between a first period ending at 1276 and a second starting at 1292) means you
+forgot the flag.
+
+**The detector ranks candidates close to backwards, so do not trust `peak` or a long hold.** Matching
+game 9693's 27 reviewed candidates back to the scan's own numbers (10 kept, 37% base rate):
+
+| feature | split | n | kept | precision |
+|---|---|---|---|---|
+| hold | `< 10 s` | 19 | 9 | **47%** |
+| hold | `>= 10 s` | 8 | 1 | **12%** |
+| peak | `< 0.60` | 15 | 7 | 47% |
+| peak | `>= 0.60` | 7 | 2 | 29% |
+
+A long hold at the net is ~3x *worse* than random — it is usually a puck dead in the corner or
+players milling about after a whistle, not a chance. And `peak`, the quantity `--pct` thresholds on,
+carries no usable signal at all; the higher group scored worse. The practical consequence is that
+tuning `--pct` 95 → 88 → 85 only ever changed **how many** candidates came through, never **which**;
+the one real improvement on 9693 came from fixing coverage. Capping hold near 10 s drops ~30% of the
+review volume for the loss of about one keep. Confirm the effect on a second game before making it a
+default — n is 27, one game, one reviewer.
+
+**Keep the signal cache and the candidate features, or the next game learns nothing.** The per-column
+`.npy` goes in `%LOCALAPPDATA%\livebarn-youtube\cache\cols-<game>-<rink>.npy`, beside `state/` and
+`secrets/`, **not** the scratchpad — it is what lets a parameter change be re-scored in seconds
+instead of re-decoding two hours of tape (the 9147 period fix was re-run three times for free this
+way). The candidates themselves go in the stats repo as
+`data/highlight_reviews/<game>.candidates.json`, with `t`, `hold`, `peak`, `period`, the pass that
+surfaced each one, and the run's parameters. The review page records only the label text, so without
+that file `peak` has to be re-derived by matching on time.
+
+**What the review labels cannot tell you.** Every label is conditioned on the detector having
+surfaced the clip, so precision is measurable and **recall is not** — candidates it never proposed
+are invisible to the loop permanently, which matters a lot given how often the coverage has been
+wrong. The cure is the review page's *Find your own* mode: clips the user marks themselves are the
+only evidence of what the detector misses. On 9693 they marked **none**, so ask for them explicitly.
+
 **Check the end assignment against the goalies, not the mass.** The script votes on which net we
 attack from the goal anchors and then enforces alternation. When the mass profiles disagree with
 that vote, the profiles are the suspect, not the alternation: crop both nets at one mid-period frame
