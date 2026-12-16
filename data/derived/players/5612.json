@@ -21,19 +21,14 @@
       "without_gp": 25,
       "swing": -0.82
     },
-    "trajectory": {
-      "recent": 1.36,
-      "earlier": 1.06,
-      "delta": 0.3,
-      "direction": "rising"
-    }
+    "trajectory": null
   },
   "fit": {
     "direction": "level",
     "gap": 0.23,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.40 P/GP in C2 (36th pct over 10 GP); 0.55 P/GP in D (54th pct over 40 GP); 0.25 P/GP in C4 (21st pct over 8 GP). Adjustments: -0.10 with-vs-without (-0.54 goal diff/game dressed vs +0.28 without). Trajectory: rising (1.06 \u2192 1.36). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.40 P/GP in C2 (36th pct over 10 GP); 0.59 P/GP in D (54th pct over 41 GP); 0.25 P/GP in C4 (21st pct over 8 GP). Adjustments: -0.10 with-vs-without (-0.54 goal diff/game dressed vs +0.28 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club",
@@ -47,41 +42,40 @@
       "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
+      "goals": 4,
       "assists": 0,
-      "points": 2,
-      "points_per_game": 0.4
+      "points": 4,
+      "points_per_game": 0.8
     },
     "L10": {
       "gp": 10,
-      "goals": 4,
+      "goals": 6,
       "assists": 2,
-      "points": 6,
-      "points_per_game": 0.6
+      "points": 8,
+      "points_per_game": 0.8
     },
     "L20": {
       "gp": 20,
-      "goals": 9,
-      "assists": 4,
-      "points": 13,
-      "points_per_game": 0.65
+      "goals": 11,
+      "assists": 3,
+      "points": 14,
+      "points_per_game": 0.7
     },
     "All": {
-      "gp": 59,
-      "goals": 16,
+      "gp": 60,
+      "goals": 18,
       "assists": 12,
-      "points": 28,
-      "points_per_game": 0.47
+      "points": 30,
+      "points_per_game": 0.5
     }
   },
   "trend": {
     "sparkline": [
-      0,
       2,
       1,
       0,
@@ -90,12 +84,13 @@
       0,
       1,
       1,
-      0
+      0,
+      2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,9.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,16.0 L 46.7,9.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,9.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,16.0 L 40.0,9.0 L 46.7,9.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.4,
+      "value": 0.1,
       "label": "steady"
     }
   },
@@ -112,11 +107,11 @@
     },
     {
       "tier": "D",
-      "gp": 40,
-      "goals": 15,
+      "gp": 41,
+      "goals": 17,
       "assists": 7,
-      "points": 22,
-      "points_per_game": 0.55,
+      "points": 24,
+      "points_per_game": 0.59,
       "division_avg_ppg": 0.55,
       "pct": 53.5
     },
@@ -216,9 +211,44 @@
         "Zambronies (Adult C4)"
       ],
       "points_per_game": 0.33
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-14",
+      "gp": 1,
+      "points": 2,
+      "goals": 2,
+      "assists": 0,
+      "teams": [
+        "Fire Truck Club (Adult D)"
+      ],
+      "points_per_game": 2.0
     }
   ],
   "stints": [
+    {
+      "team": "Fire Truck Club",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult D",
+      "tier": {
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "pims": 0,
+      "points_per_game": 2.0,
+      "rank": null,
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "graded": false
+    },
     {
       "team": "PB Hooker$ D",
       "season_label": "WFall 2026",
@@ -271,7 +301,7 @@
       "last_date": "2026-12-13",
       "graded": true,
       "rung": 1.06,
-      "weight": 8.0
+      "weight": 7.99
     },
     {
       "team": "Fire Truck Club",
@@ -302,7 +332,7 @@
       "last_date": "2026-12-06",
       "graded": true,
       "rung": 1.5,
-      "weight": 12.91
+      "weight": 12.9
     },
     {
       "team": "Fire Truck Club D",
@@ -364,7 +394,7 @@
       "last_date": "2026-06-28",
       "graded": true,
       "rung": 2.54,
-      "weight": 8.53
+      "weight": 8.52
     },
     {
       "team": "Fire Truck Club D",
@@ -395,7 +425,7 @@
       "last_date": "2026-06-04",
       "graded": true,
       "rung": 1.1,
-      "weight": 6.67
+      "weight": 6.66
     },
     {
       "team": "Fire Truck Club",
@@ -426,7 +456,7 @@
       "last_date": "2026-03-12",
       "graded": true,
       "rung": 0.51,
-      "weight": 10.77
+      "weight": 10.76
     },
     {
       "team": "VENEZUELA",
@@ -1333,6 +1363,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9928,
+      "team": "Fire Truck Club",
+      "opponent": "Ice Conies",
+      "season_label": "Winter 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 2,
+      "assists": 0,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1349,16 +1394,16 @@
   ],
   "tenure": {
     "first_date": "2025-08-20",
-    "last_date": "2026-12-13",
-    "days": 480,
-    "seasons": 7
+    "last_date": "2026-12-14",
+    "days": 481,
+    "seasons": 8
   },
   "league_mix": {
-    "games": 59,
-    "our_league_pct": 36,
+    "games": 60,
+    "our_league_pct": 35,
     "d_pct": 68,
     "by_league": {
-      "ID Adult": 37,
+      "ID Adult": 38,
       "BH Adult": 21,
       "Other / tournaments": 1
     }

@@ -3,32 +3,32 @@
   "name": "Robert Cassaras",
   "is_ours": false,
   "caliber": {
-    "score": 1.75,
+    "score": 1.52,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 6,
+    "graded_gp": 7,
     "graded_stints": 1,
     "confidence": "low",
-    "base_score": 1.5,
+    "base_score": 1.27,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.25,
     "wowy": {
-      "with_diff": 0.67,
+      "with_diff": -0.29,
       "without_diff": -3.33,
-      "with_gp": 6,
+      "with_gp": 7,
       "without_gp": 3,
-      "swing": 4.0
+      "swing": 3.04
     },
     "trajectory": null
   },
   "fit": {
-    "direction": "above",
-    "gap": 0.5,
-    "text": "Producing above this division -- a candidate to play up."
+    "direction": "level",
+    "gap": 0.27,
+    "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (low confidence): 0.83 P/GP in D (67th pct over 6 GP). Adjustments: +0.25 with-vs-without (+0.67 goal diff/game dressed vs -3.33 without). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (low confidence): 0.71 P/GP in D (51st pct over 7 GP). Adjustments: +0.25 with-vs-without (-0.29 goal diff/game dressed vs -3.33 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club D",
@@ -53,25 +53,25 @@
       "points_per_game": 0.6
     },
     "L10": {
-      "gp": 6,
+      "gp": 7,
       "goals": 4,
       "assists": 1,
       "points": 5,
-      "points_per_game": 0.83
+      "points_per_game": 0.71
     },
     "L20": {
-      "gp": 6,
+      "gp": 7,
       "goals": 4,
       "assists": 1,
       "points": 5,
-      "points_per_game": 0.83
+      "points_per_game": 0.71
     },
     "All": {
-      "gp": 6,
+      "gp": 7,
       "goals": 4,
       "assists": 1,
       "points": 5,
-      "points_per_game": 0.83
+      "points_per_game": 0.71
     }
   },
   "trend": {
@@ -81,39 +81,40 @@
       1,
       0,
       1,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 12.0,16.0 L 24.0,9.0 L 36.0,16.0 L 48.0,9.0 L 60.0,9.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 10.0,16.0 L 20.0,9.0 L 30.0,16.0 L 40.0,9.0 L 50.0,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.333,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.542,
+      "label": "-0.54/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 6,
+      "gp": 7,
       "goals": 4,
       "assists": 1,
       "points": 5,
-      "points_per_game": 0.83,
-      "division_avg_ppg": 0.81,
-      "pct": 66.7
+      "points_per_game": 0.71,
+      "division_avg_ppg": 0.8,
+      "pct": 51.1
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-26",
-      "gp": 6,
+      "gp": 7,
       "points": 5,
       "goals": 4,
       "assists": 1,
       "teams": [
         "Fire Truck Club D (Adult D1)"
       ],
-      "points_per_game": 0.83
+      "points_per_game": 0.71
     }
   ],
   "stints": [
@@ -129,24 +130,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 6,
+      "gp": 7,
       "goals": 4,
       "assists": 1,
       "points": 5,
       "pims": 4,
-      "points_per_game": 0.83,
+      "points_per_game": 0.71,
       "rank": {
-        "pct": 66.7,
-        "rank": 32,
-        "of": 94,
-        "division_avg_ppg": 0.81,
+        "pct": 51.1,
+        "rank": 47,
+        "of": 95,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-09-26",
-      "last_date": "2026-11-22",
+      "last_date": "2026-12-14",
       "graded": true,
-      "rung": 1.5,
-      "weight": 6.0
+      "rung": 1.27,
+      "weight": 7.0
     }
   ],
   "log": [
@@ -239,6 +240,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9143,
+      "team": "Fire Truck Club D",
+      "opponent": "Broward Barracudas",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -250,16 +266,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-26",
-    "last_date": "2026-11-22",
-    "days": 57,
+    "last_date": "2026-12-14",
+    "days": 79,
     "seasons": 1
   },
   "league_mix": {
-    "games": 6,
+    "games": 7,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 6
+      "BH Adult": 7
     }
   },
   "vs_us": {
@@ -306,11 +322,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": 0.67,
+    "with_diff": -0.29,
     "without_diff": -3.33,
-    "with_gp": 6,
+    "with_gp": 7,
     "without_gp": 3,
-    "swing": 4.0
+    "swing": 3.04
   },
   "plus_minus": {
     "plus": 2,

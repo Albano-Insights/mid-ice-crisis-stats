@@ -7,43 +7,43 @@
   "verdict": "Not enough graded games to place Ernest Renzetti on the ladder yet -- a stint needs 3+ games in a division we can rank.",
   "current_teams": [
     {
-      "team": "Fire Truck Club D",
-      "level_label": "Adult D1",
-      "league_label": "BH Adult",
+      "team": "Ice Dogs C3",
+      "level_label": "Adult C3 Lower",
+      "league_label": "ID Adult",
       "tier": {
-        "name": "D",
-        "rung": 1.25,
-        "label": "D1"
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
       },
       "is_us": false
     }
   ],
-  "latest_season_label": "WFall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "L10": {
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "L20": {
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "All": {
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -52,9 +52,10 @@
   },
   "trend": {
     "sparkline": [
+      0,
       0
     ],
-    "spark_svg": "",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.0,
@@ -64,6 +65,16 @@
   "levels": [
     {
       "tier": "D",
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "points_per_game": 0.0,
+      "division_avg_ppg": null,
+      "pct": null
+    },
+    {
+      "tier": "C3",
       "gp": 1,
       "goals": 0,
       "assists": 0,
@@ -85,9 +96,44 @@
         "Fire Truck Club D (Adult D1)"
       ],
       "points_per_game": 0.0
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-14",
+      "gp": 1,
+      "points": 0,
+      "goals": 0,
+      "assists": 0,
+      "teams": [
+        "Ice Dogs C3 (Adult C3 Lower)"
+      ],
+      "points_per_game": 0.0
     }
   ],
   "stints": [
+    {
+      "team": "Ice Dogs C3",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 0,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "graded": false
+    },
     {
       "team": "Fire Truck Club D",
       "season_label": "WFall 2026",
@@ -127,27 +173,44 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9926,
+      "team": "Ice Dogs C3",
+      "opponent": "Ice Dragons",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
   "teams": [
-    "Fire Truck Club D"
+    "Fire Truck Club D",
+    "Ice Dogs C3"
   ],
   "division_teams": [
     "Fire Truck Club D"
   ],
   "tenure": {
     "first_date": "2026-11-19",
-    "last_date": "2026-11-19",
-    "days": 0,
-    "seasons": 1
+    "last_date": "2026-12-14",
+    "days": 25,
+    "seasons": 2
   },
   "league_mix": {
-    "games": 1,
-    "our_league_pct": 100,
-    "d_pct": 100,
+    "games": 2,
+    "our_league_pct": 50,
+    "d_pct": 50,
     "by_league": {
-      "BH Adult": 1
+      "BH Adult": 1,
+      "ID Adult": 1
     }
   },
   "vs_us": {
@@ -176,9 +239,9 @@
   "situational": null,
   "wowy": {
     "with_diff": null,
-    "without_diff": -1.88,
+    "without_diff": -2.33,
     "with_gp": 1,
-    "without_gp": 8,
+    "without_gp": 9,
     "swing": null
   },
   "plus_minus": null,

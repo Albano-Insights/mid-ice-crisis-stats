@@ -3,14 +3,14 @@
   "name": "Solomon Sultan",
   "is_ours": false,
   "caliber": {
-    "score": 1.64,
+    "score": 1.69,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 32,
+    "graded_gp": 33,
     "graded_stints": 3,
     "confidence": "high",
-    "base_score": 1.64,
+    "base_score": 1.69,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.59,
-      "earlier": 1.8,
-      "delta": -0.21,
-      "direction": "flat"
+      "earlier": 1.96,
+      "delta": -0.37,
+      "direction": "fading"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.11,
+    "gap": -0.06,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (high confidence): 0.71 P/GP in C3 (54th pct over 7 GP); 1.12 P/GP in D (90th pct over 25 GP). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (high confidence): 0.88 P/GP in C3 (64th pct over 8 GP); 1.12 P/GP in D (90th pct over 25 GP). Trajectory: fading (1.96 \u2192 1.59). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -53,35 +53,34 @@
     "L5": {
       "gp": 5,
       "goals": 3,
-      "assists": 2,
-      "points": 5,
-      "points_per_game": 1.0
+      "assists": 4,
+      "points": 7,
+      "points_per_game": 1.4
     },
     "L10": {
       "gp": 10,
       "goals": 6,
-      "assists": 3,
-      "points": 9,
-      "points_per_game": 0.9
+      "assists": 5,
+      "points": 11,
+      "points_per_game": 1.1
     },
     "L20": {
       "gp": 20,
       "goals": 14,
-      "assists": 4,
-      "points": 18,
-      "points_per_game": 0.9
+      "assists": 6,
+      "points": 20,
+      "points_per_game": 1.0
     },
     "All": {
-      "gp": 32,
+      "gp": 33,
       "goals": 23,
-      "assists": 10,
-      "points": 33,
-      "points_per_game": 1.03
+      "assists": 12,
+      "points": 35,
+      "points_per_game": 1.06
     }
   },
   "trend": {
     "sparkline": [
-      0,
       3,
       1,
       0,
@@ -90,13 +89,14 @@
       0,
       0,
       1,
-      4
+      4,
+      2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,5.5 L 13.3,12.5 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,12.5 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,5.5 L 6.7,12.5 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,12.5 L 53.3,2.0 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.2,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.6,
+      "label": "+0.60/gm"
     }
   },
   "levels": [
@@ -112,13 +112,13 @@
     },
     {
       "tier": "C3",
-      "gp": 7,
+      "gp": 8,
       "goals": 3,
-      "assists": 2,
-      "points": 5,
-      "points_per_game": 0.71,
-      "division_avg_ppg": 0.75,
-      "pct": 53.6
+      "assists": 4,
+      "points": 7,
+      "points_per_game": 0.88,
+      "division_avg_ppg": 0.76,
+      "pct": 64.3
     }
   ],
   "seasons": [
@@ -149,14 +149,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-11",
-      "gp": 7,
-      "points": 5,
+      "gp": 8,
+      "points": 7,
       "goals": 3,
-      "assists": 2,
+      "assists": 4,
       "teams": [
         "Oathe HC C3 (Adult C3 Lower)"
       ],
-      "points_per_game": 0.71
+      "points_per_game": 0.88
     }
   ],
   "stints": [
@@ -172,24 +172,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 7,
+      "gp": 8,
       "goals": 3,
-      "assists": 2,
-      "points": 5,
+      "assists": 4,
+      "points": 7,
       "pims": 2,
-      "points_per_game": 0.71,
+      "points_per_game": 0.88,
       "rank": {
-        "pct": 53.6,
-        "rank": 40,
+        "pct": 64.3,
+        "rank": 31,
         "of": 85,
-        "division_avg_ppg": 0.75,
+        "division_avg_ppg": 0.76,
         "peers": "all skaters"
       },
       "first_date": "2026-10-11",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-14",
       "graded": true,
-      "rung": 1.8,
-      "weight": 7.0
+      "rung": 1.96,
+      "weight": 8.0
     },
     {
       "team": "Frozen Ratz",
@@ -220,7 +220,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 1.64,
-      "weight": 9.03
+      "weight": 9.02
     },
     {
       "team": "Frozen Ratz",
@@ -251,7 +251,7 @@
       "last_date": "2026-05-30",
       "graded": true,
       "rung": 1.56,
-      "weight": 12.44
+      "weight": 12.43
     }
   ],
   "log": [
@@ -734,6 +734,21 @@
       "assists": 1,
       "pts": 4,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9145,
+      "team": "Oathe HC C3",
+      "opponent": "Screaming Eagles",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 2,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": null,
@@ -746,16 +761,16 @@
   ],
   "tenure": {
     "first_date": "2026-02-19",
-    "last_date": "2026-12-13",
-    "days": 297,
+    "last_date": "2026-12-14",
+    "days": 298,
     "seasons": 3
   },
   "league_mix": {
-    "games": 32,
+    "games": 33,
     "our_league_pct": 100,
-    "d_pct": 78,
+    "d_pct": 76,
     "by_league": {
-      "BH Adult": 32
+      "BH Adult": 33
     }
   },
   "vs_us": {

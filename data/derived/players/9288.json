@@ -7,7 +7,7 @@
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 5,
+    "graded_gp": 9,
     "graded_stints": 1,
     "confidence": "low",
     "base_score": 0.52,
@@ -24,97 +24,90 @@
     "trajectory": null
   },
   "fit": {
-    "direction": "below",
-    "gap": -1.23,
-    "text": "Producing below this division's median so far -- a depth role at this level."
+    "direction": "level",
+    "gap": -0.48,
+    "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (low confidence): 0.20 P/GP in D (1st pct over 5 GP). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (low confidence): 0.60 P/GP in D (1st pct over 10 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
-      "team": "FLs Bar and Lounge",
-      "level_label": "Adult C3 Lower",
-      "league_label": "BH Adult",
-      "tier": {
-        "name": "C3",
-        "rung": 1.75,
-        "label": "C3 Lower"
-      },
-      "is_us": false
-    },
-    {
-      "team": "Night Raiders",
-      "level_label": "Adult D1",
-      "league_label": "BH Adult",
+      "team": "Fire Truck Club",
+      "level_label": "Adult D",
+      "league_label": "ID Adult",
       "tier": {
         "name": "D",
-        "rung": 1.25,
-        "label": "D1"
+        "rung": 1.0,
+        "label": "D"
       },
       "is_us": false
     }
   ],
-  "latest_season_label": "WFall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "points_per_game": 0.2
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
-      "gp": 6,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "points_per_game": 0.17
+      "gp": 10,
+      "goals": 2,
+      "assists": 4,
+      "points": 6,
+      "points_per_game": 0.6
     },
     "L20": {
-      "gp": 6,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "points_per_game": 0.17
+      "gp": 12,
+      "goals": 2,
+      "assists": 4,
+      "points": 6,
+      "points_per_game": 0.5
     },
     "All": {
-      "gp": 6,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "points_per_game": 0.17
+      "gp": 12,
+      "goals": 2,
+      "assists": 4,
+      "points": 6,
+      "points_per_game": 0.5
     }
   },
   "trend": {
     "sparkline": [
       0,
+      1,
+      0,
+      0,
+      0,
       0,
       0,
       1,
       0,
-      0
+      4
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 12.0,16.0 L 24.0,16.0 L 36.0,2.0 L 48.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,12.5 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,12.5 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.333,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.9,
+      "label": "+0.90/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 5,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "points_per_game": 0.2,
-      "division_avg_ppg": 0.81,
+      "gp": 10,
+      "goals": 2,
+      "assists": 4,
+      "points": 6,
+      "points_per_game": 0.6,
+      "division_avg_ppg": 0.8,
       "pct": 1.1
     },
     {
       "tier": "C3",
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -127,18 +120,53 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-20",
-      "gp": 6,
-      "points": 1,
+      "gp": 11,
+      "points": 2,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "teams": [
         "FLs Bar and Lounge (Adult C3 Lower)",
         "Night Raiders (Adult D1)"
       ],
-      "points_per_game": 0.17
+      "points_per_game": 0.18
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-14",
+      "gp": 1,
+      "points": 4,
+      "goals": 2,
+      "assists": 2,
+      "teams": [
+        "Fire Truck Club (Adult D)"
+      ],
+      "points_per_game": 4.0
     }
   ],
   "stints": [
+    {
+      "team": "Fire Truck Club",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult D",
+      "tier": {
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "pims": 0,
+      "points_per_game": 4.0,
+      "rank": null,
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "graded": false
+    },
     {
       "team": "FLs Bar and Lounge",
       "season_label": "WFall 2026",
@@ -151,7 +179,7 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -159,7 +187,7 @@
       "points_per_game": 0.0,
       "rank": null,
       "first_date": "2026-10-15",
-      "last_date": "2026-10-15",
+      "last_date": "2026-12-12",
       "graded": false
     },
     {
@@ -174,24 +202,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 5,
+      "gp": 9,
       "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "pims": 4,
-      "points_per_game": 0.2,
+      "assists": 2,
+      "points": 2,
+      "pims": 6,
+      "points_per_game": 0.22,
       "rank": {
         "pct": 1.1,
-        "rank": 93,
-        "of": 94,
-        "division_avg_ppg": 0.81,
+        "rank": 94,
+        "of": 95,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
-      "last_date": "2026-10-25",
+      "last_date": "2026-12-06",
       "graded": true,
       "rung": 0.52,
-      "weight": 5.0
+      "weight": 8.93
     }
   ],
   "log": [
@@ -284,11 +312,102 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-11-08",
+      "game_id": 8991,
+      "team": "Night Raiders",
+      "opponent": "Mid Ice Crisis",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-11-15",
+      "game_id": 9668,
+      "team": "Night Raiders",
+      "opponent": "Broward Barracudas",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-11-21",
+      "game_id": 9048,
+      "team": "Night Raiders",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": 9682,
+      "team": "Night Raiders",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 2
+    },
+    {
+      "date": "2026-12-12",
+      "game_id": 9130,
+      "team": "FLs Bar and Lounge",
+      "opponent": "Underdawgs C3",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9928,
+      "team": "Fire Truck Club",
+      "opponent": "Ice Conies",
+      "season_label": "Winter 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 2,
+      "assists": 2,
+      "pts": 4,
+      "pims": 0
     }
   ],
   "position": null,
   "teams": [
     "FLs Bar and Lounge",
+    "Fire Truck Club",
     "Night Raiders"
   ],
   "division_teams": [
@@ -296,16 +415,17 @@
   ],
   "tenure": {
     "first_date": "2026-09-20",
-    "last_date": "2026-10-25",
-    "days": 35,
-    "seasons": 1
+    "last_date": "2026-12-14",
+    "days": 85,
+    "seasons": 2
   },
   "league_mix": {
-    "games": 6,
-    "our_league_pct": 100,
+    "games": 12,
+    "our_league_pct": 92,
     "d_pct": 83,
     "by_league": {
-      "BH Adult": 6
+      "BH Adult": 11,
+      "ID Adult": 1
     }
   },
   "vs_us": {

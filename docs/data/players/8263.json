@@ -21,31 +21,15 @@
       "without_gp": 1,
       "swing": null
     },
-    "trajectory": {
-      "recent": 1.7,
-      "earlier": 1.58,
-      "delta": 0.12,
-      "direction": "flat"
-    }
+    "trajectory": null
   },
   "fit": {
     "direction": "level",
     "gap": -0.1,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (medium confidence): 0.38 P/GP in C3 (46th pct over 13 GP); 0.78 P/GP in D (72nd pct over 9 GP). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (medium confidence): 0.43 P/GP in C3 (46th pct over 14 GP); 0.78 P/GP in D (72nd pct over 9 GP). Right where the numbers say they belong.",
   "current_teams": [
-    {
-      "team": "Shift Faced Pigeons",
-      "level_label": "Adult D",
-      "league_label": "ID Adult",
-      "tier": {
-        "name": "D",
-        "rung": 1.0,
-        "label": "D"
-      },
-      "is_us": false
-    },
     {
       "team": "Ice Dragons",
       "level_label": "Adult C3 Lower",
@@ -58,41 +42,40 @@
       "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
       "goals": 2,
-      "assists": 2,
-      "points": 4,
-      "points_per_game": 0.8
+      "assists": 1,
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
-      "goals": 4,
-      "assists": 6,
+      "goals": 5,
+      "assists": 5,
       "points": 10,
       "points_per_game": 1.0
     },
     "L20": {
       "gp": 20,
-      "goals": 4,
+      "goals": 5,
       "assists": 6,
-      "points": 10,
-      "points_per_game": 0.5
+      "points": 11,
+      "points_per_game": 0.55
     },
     "All": {
-      "gp": 22,
-      "goals": 4,
+      "gp": 23,
+      "goals": 5,
       "assists": 8,
-      "points": 12,
-      "points_per_game": 0.55
+      "points": 13,
+      "points_per_game": 0.57
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       0,
       4,
@@ -101,13 +84,14 @@
       0,
       0,
       2,
-      0
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,12.5 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,12.5 L 26.7,9.0 L 33.3,16.0 L 40.0,16.0 L 46.7,9.0 L 53.3,16.0 L 60.0,12.5\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.4,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.85,
+      "label": "-0.85/gm"
     }
   },
   "levels": [
@@ -118,16 +102,16 @@
       "assists": 4,
       "points": 7,
       "points_per_game": 0.78,
-      "division_avg_ppg": 0.81,
-      "pct": 72.0
+      "division_avg_ppg": 0.8,
+      "pct": 72.3
     },
     {
       "tier": "C3",
-      "gp": 13,
-      "goals": 1,
+      "gp": 14,
+      "goals": 2,
       "assists": 4,
-      "points": 5,
-      "points_per_game": 0.38,
+      "points": 6,
+      "points_per_game": 0.43,
       "division_avg_ppg": 0.62,
       "pct": 46.4
     }
@@ -158,9 +142,44 @@
         "Night Raiders (Adult D1)"
       ],
       "points_per_game": 0.78
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-14",
+      "gp": 1,
+      "points": 1,
+      "goals": 1,
+      "assists": 0,
+      "teams": [
+        "Ice Dragons (Adult C3 Lower)"
+      ],
+      "points_per_game": 1.0
     }
   ],
   "stints": [
+    {
+      "team": "Ice Dragons",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "pims": 0,
+      "points_per_game": 1.0,
+      "rank": null,
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "graded": false
+    },
     {
       "team": "Shift Faced Pigeons",
       "season_label": "ID Fall 2026",
@@ -226,17 +245,17 @@
       "pims": 4,
       "points_per_game": 0.88,
       "rank": {
-        "pct": 72.0,
+        "pct": 72.3,
         "rank": 27,
-        "of": 94,
-        "division_avg_ppg": 0.81,
+        "of": 95,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
       "last_date": "2026-12-06",
       "graded": true,
       "rung": 1.58,
-      "weight": 8.0
+      "weight": 7.94
     },
     {
       "team": "Ice Dragons",
@@ -267,7 +286,7 @@
       "last_date": "2026-11-08",
       "graded": true,
       "rung": 1.7,
-      "weight": 11.69
+      "weight": 11.6
     }
   ],
   "log": [
@@ -600,6 +619,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9926,
+      "team": "Ice Dragons",
+      "opponent": "Ice Dogs C3",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -614,16 +648,16 @@
   ],
   "tenure": {
     "first_date": "2026-07-26",
-    "last_date": "2026-12-06",
-    "days": 133,
-    "seasons": 2
+    "last_date": "2026-12-14",
+    "days": 141,
+    "seasons": 3
   },
   "league_mix": {
-    "games": 22,
-    "our_league_pct": 41,
-    "d_pct": 41,
+    "games": 23,
+    "our_league_pct": 39,
+    "d_pct": 39,
     "by_league": {
-      "ID Adult": 13,
+      "ID Adult": 14,
       "BH Adult": 9
     }
   },

@@ -3,37 +3,32 @@
   "name": "Joe Richman",
   "is_ours": false,
   "caliber": {
-    "score": 1.88,
+    "score": 1.8,
     "tier": "C3",
-    "descriptor": "Solid",
-    "label": "Solid C3",
-    "graded_gp": 18,
+    "descriptor": "Entry-level",
+    "label": "Entry-level C3",
+    "graded_gp": 19,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 1.66,
+    "base_score": 1.55,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": 0.214,
+    "wowy_adjustment": 0.25,
     "wowy": {
-      "with_diff": 0.33,
+      "with_diff": 1.75,
       "without_diff": -1.38,
-      "with_gp": 3,
+      "with_gp": 4,
       "without_gp": 8,
-      "swing": 1.71
+      "swing": 3.13
     },
-    "trajectory": {
-      "recent": 0.61,
-      "earlier": 2.05,
-      "delta": -1.44,
-      "direction": "fading"
-    }
+    "trajectory": null
   },
   "fit": {
     "direction": "above",
-    "gap": 0.88,
+    "gap": 0.8,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Solid C3 (medium confidence): 0.20 P/GP in C2 (3rd pct over 15 GP); 0.40 P/GP in D (8th pct over 5 GP). Adjustments: +0.21 with-vs-without (+0.33 goal diff/game dressed vs -1.38 without). Trajectory: fading (2.05 \u2192 0.61). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (medium confidence): 0.20 P/GP in C2 (3rd pct over 15 GP); 0.33 P/GP in D (2nd pct over 6 GP). Adjustments: +0.25 with-vs-without (+1.75 goal diff/game dressed vs -1.38 without). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Panthers Warriors D",
@@ -52,10 +47,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
+      "goals": 1,
       "assists": 0,
-      "points": 2,
-      "points_per_game": 0.4
+      "points": 1,
+      "points_per_game": 0.2
     },
     "L10": {
       "gp": 10,
@@ -72,43 +67,43 @@
       "points_per_game": 0.25
     },
     "All": {
-      "gp": 20,
+      "gp": 21,
       "goals": 4,
       "assists": 1,
       "points": 5,
-      "points_per_game": 0.25
+      "points_per_game": 0.24
     }
   },
   "trend": {
     "sparkline": [
       0,
-      0,
       1,
       0,
       0,
       1,
       1,
+      0,
       0,
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.3,
+      "value": -0.2,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 5,
+      "gp": 6,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.4,
-      "division_avg_ppg": 0.81,
-      "pct": 7.5
+      "points_per_game": 0.33,
+      "division_avg_ppg": 0.8,
+      "pct": 2.1
     },
     {
       "tier": "C2",
@@ -138,14 +133,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-20",
-      "gp": 3,
+      "gp": 4,
       "points": 1,
       "goals": 1,
       "assists": 0,
       "teams": [
         "Broward Barracudas (Adult D1)"
       ],
-      "points_per_game": 0.33
+      "points_per_game": 0.25
     },
     {
       "season_label": "Winter 2026",
@@ -196,24 +191,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 1,
       "assists": 0,
       "points": 1,
       "pims": 0,
-      "points_per_game": 0.33,
+      "points_per_game": 0.25,
       "rank": {
-        "pct": 7.5,
-        "rank": 87,
-        "of": 94,
-        "division_avg_ppg": 0.81,
+        "pct": 2.1,
+        "rank": 93,
+        "of": 95,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-14",
       "graded": true,
-      "rung": 0.61,
-      "weight": 2.98
+      "rung": 0.53,
+      "weight": 4.0
     },
     {
       "team": "Panthers Warriors D",
@@ -267,7 +262,7 @@
       "last_date": "2025-03-09",
       "graded": true,
       "rung": 2.05,
-      "weight": 8.14
+      "weight": 8.13
     }
   ],
   "log": [
@@ -570,6 +565,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9143,
+      "team": "Broward Barracudas",
+      "opponent": "Fire Truck Club D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -583,17 +593,17 @@
   ],
   "tenure": {
     "first_date": "2024-09-15",
-    "last_date": "2026-12-13",
-    "days": 819,
+    "last_date": "2026-12-14",
+    "days": 820,
     "seasons": 3
   },
   "league_mix": {
-    "games": 20,
-    "our_league_pct": 15,
-    "d_pct": 25,
+    "games": 21,
+    "our_league_pct": 19,
+    "d_pct": 29,
     "by_league": {
       "ID Adult": 17,
-      "BH Adult": 3
+      "BH Adult": 4
     }
   },
   "vs_us": null,
@@ -609,11 +619,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": 0.33,
+    "with_diff": 1.75,
     "without_diff": -1.38,
-    "with_gp": 3,
+    "with_gp": 4,
     "without_gp": 8,
-    "swing": 1.71
+    "swing": 3.13
   },
   "plus_minus": null,
   "division_teams_now": [

@@ -33,7 +33,7 @@
     "gap": 0.94,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Entry-level C2 (high confidence): 0.92 P/GP in C2 (61st pct over 38 GP); 0.71 P/GP in C3 (57th pct over 21 GP). Adjustments: +0.08 with-vs-without (+1.33 goal diff/game dressed vs +0.72 without). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C2 (high confidence): 0.92 P/GP in C2 (61st pct over 38 GP); 0.73 P/GP in C3 (57th pct over 22 GP). Adjustments: +0.08 with-vs-without (+1.33 goal diff/game dressed vs +0.72 without). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Ice Dragons",
@@ -47,41 +47,40 @@
       "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
+      "goals": 3,
       "assists": 2,
-      "points": 4,
-      "points_per_game": 0.8
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
       "gp": 10,
-      "goals": 6,
+      "goals": 7,
       "assists": 3,
-      "points": 9,
-      "points_per_game": 0.9
+      "points": 10,
+      "points_per_game": 1.0
     },
     "L20": {
       "gp": 20,
-      "goals": 8,
+      "goals": 9,
       "assists": 6,
-      "points": 14,
-      "points_per_game": 0.7
+      "points": 15,
+      "points_per_game": 0.75
     },
     "All": {
-      "gp": 63,
-      "goals": 31,
+      "gp": 64,
+      "goals": 32,
       "assists": 23,
-      "points": 54,
+      "points": 55,
       "points_per_game": 0.86
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       2,
@@ -90,12 +89,13 @@
       2,
       1,
       0,
+      1,
       1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,6.7 L 26.7,2.0 L 33.3,16.0 L 40.0,6.7 L 46.7,11.3 L 53.3,16.0 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,6.7 L 20.0,2.0 L 26.7,16.0 L 33.3,6.7 L 40.0,11.3 L 46.7,16.0 L 53.3,11.3 L 60.0,11.3\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.3,
+      "value": -0.05,
       "label": "steady"
     }
   },
@@ -112,11 +112,11 @@
     },
     {
       "tier": "C3",
-      "gp": 21,
-      "goals": 8,
+      "gp": 22,
+      "goals": 9,
       "assists": 7,
-      "points": 15,
-      "points_per_game": 0.71,
+      "points": 16,
+      "points_per_game": 0.73,
       "division_avg_ppg": 0.68,
       "pct": 57.0
     },
@@ -230,9 +230,44 @@
         "Fire Truck Club C2 (Adult C2)"
       ],
       "points_per_game": 0.5
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-14",
+      "gp": 1,
+      "points": 1,
+      "goals": 1,
+      "assists": 0,
+      "teams": [
+        "Ice Dragons (Adult C3 Lower)"
+      ],
+      "points_per_game": 1.0
     }
   ],
   "stints": [
+    {
+      "team": "Ice Dragons",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "pims": 0,
+      "points_per_game": 1.0,
+      "rank": null,
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "graded": false
+    },
     {
       "team": "Fire Truck Club C2",
       "season_label": "WFall 2026",
@@ -285,7 +320,7 @@
       "last_date": "2026-11-08",
       "graded": true,
       "rung": 2.07,
-      "weight": 11.76
+      "weight": 11.6
     },
     {
       "team": "Puckaneers",
@@ -339,7 +374,7 @@
       "last_date": "2026-08-10",
       "graded": true,
       "rung": 2.93,
-      "weight": 3.6
+      "weight": 3.55
     },
     {
       "team": "Fire Truck Club C2",
@@ -370,7 +405,7 @@
       "last_date": "2026-06-08",
       "graded": true,
       "rung": 2.0,
-      "weight": 5.09
+      "weight": 5.01
     },
     {
       "team": "Puckaneers",
@@ -424,7 +459,7 @@
       "last_date": "2026-03-01",
       "graded": true,
       "rung": 3.39,
-      "weight": 6.94
+      "weight": 6.85
     },
     {
       "team": "VENEZUELA",
@@ -474,7 +509,7 @@
       "last_date": "2025-08-31",
       "graded": true,
       "rung": 3.45,
-      "weight": 5.84
+      "weight": 5.76
     },
     {
       "team": "Sin Bin Samurai",
@@ -505,7 +540,7 @@
       "last_date": "2025-03-16",
       "graded": true,
       "rung": 3.26,
-      "weight": 4.43
+      "weight": 4.37
     },
     {
       "team": "Puckaneers",
@@ -536,7 +571,7 @@
       "last_date": "2025-01-14",
       "graded": true,
       "rung": 1.57,
-      "weight": 4.7
+      "weight": 4.63
     }
   ],
   "log": [
@@ -1484,6 +1519,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9926,
+      "team": "Ice Dragons",
+      "opponent": "Ice Dogs C3",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1499,16 +1549,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-09",
-    "last_date": "2026-11-29",
-    "days": 811,
-    "seasons": 8
+    "last_date": "2026-12-14",
+    "days": 826,
+    "seasons": 9
   },
   "league_mix": {
-    "games": 63,
+    "games": 64,
     "our_league_pct": 38,
     "d_pct": 5,
     "by_league": {
-      "ID Adult": 38,
+      "ID Adult": 39,
       "BH Adult": 24,
       "Other / tournaments": 1
     }

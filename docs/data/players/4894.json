@@ -3,14 +3,14 @@
   "name": "Yossi Weiss",
   "is_ours": false,
   "caliber": {
-    "score": 1.99,
+    "score": 2.02,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 43,
+    "graded_gp": 44,
     "graded_stints": 5,
     "confidence": "high",
-    "base_score": 1.6,
+    "base_score": 1.63,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": 0.246,
@@ -23,17 +23,17 @@
     },
     "trajectory": {
       "recent": 1.48,
-      "earlier": 1.81,
-      "delta": -0.34,
+      "earlier": 1.88,
+      "delta": -0.41,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.24,
+    "gap": 0.27,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 0.85 P/GP in C3 (52nd pct over 13 GP); 1.06 P/GP in D (82nd pct over 31 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.25 with-vs-without (+2.50 goal diff/game dressed vs +0.53 without). Trajectory: fading (1.81 \u2192 1.48). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 1.00 P/GP in C3 (57th pct over 14 GP); 1.06 P/GP in D (82nd pct over 31 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.25 with-vs-without (+2.50 goal diff/game dressed vs +0.53 without). Trajectory: fading (1.88 \u2192 1.48). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -63,36 +63,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
-      "assists": 4,
-      "points": 6,
-      "points_per_game": 1.2
+      "goals": 3,
+      "assists": 5,
+      "points": 8,
+      "points_per_game": 1.6
     },
     "L10": {
       "gp": 10,
       "goals": 6,
-      "assists": 4,
-      "points": 10,
-      "points_per_game": 1.0
+      "assists": 6,
+      "points": 12,
+      "points_per_game": 1.2
     },
     "L20": {
       "gp": 20,
-      "goals": 11,
-      "assists": 4,
-      "points": 15,
-      "points_per_game": 0.75
+      "goals": 12,
+      "assists": 6,
+      "points": 18,
+      "points_per_game": 0.9
     },
     "All": {
-      "gp": 44,
-      "goals": 28,
-      "assists": 16,
-      "points": 44,
-      "points_per_game": 1.0
+      "gp": 45,
+      "goals": 29,
+      "assists": 18,
+      "points": 47,
+      "points_per_game": 1.04
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       2,
       1,
@@ -101,13 +100,14 @@
       2,
       0,
       0,
+      3,
       3
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,16.0 L 13.3,6.7 L 20.0,11.3 L 26.7,16.0 L 33.3,11.3 L 40.0,6.7 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,6.7 L 13.3,11.3 L 20.0,16.0 L 26.7,11.3 L 33.3,6.7 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.3,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.8,
+      "label": "+0.80/gm"
     }
   },
   "levels": [
@@ -123,13 +123,13 @@
     },
     {
       "tier": "C3",
-      "gp": 13,
-      "goals": 8,
-      "assists": 3,
-      "points": 11,
-      "points_per_game": 0.85,
-      "division_avg_ppg": 0.91,
-      "pct": 52.3
+      "gp": 14,
+      "goals": 9,
+      "assists": 5,
+      "points": 14,
+      "points_per_game": 1.0,
+      "division_avg_ppg": 0.9,
+      "pct": 57.3
     }
   ],
   "seasons": [
@@ -184,15 +184,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-24",
-      "gp": 5,
-      "points": 6,
-      "goals": 2,
-      "assists": 4,
+      "gp": 6,
+      "points": 9,
+      "goals": 3,
+      "assists": 6,
       "teams": [
         "Oathe HC C3 (Adult C3 Lower)",
         "Oathe HC D (Adult D1)"
       ],
-      "points_per_game": 1.2
+      "points_per_game": 1.5
     }
   ],
   "stints": [
@@ -208,24 +208,24 @@
         "label": "C3 Lower"
       },
       "is_us": false,
-      "gp": 4,
-      "goals": 2,
-      "assists": 3,
-      "points": 5,
-      "pims": 0,
-      "points_per_game": 1.25,
+      "gp": 5,
+      "goals": 3,
+      "assists": 5,
+      "points": 8,
+      "pims": 2,
+      "points_per_game": 1.6,
       "rank": {
-        "pct": 85.7,
-        "rank": 13,
+        "pct": 92.9,
+        "rank": 7,
         "of": 85,
-        "division_avg_ppg": 0.75,
+        "division_avg_ppg": 0.76,
         "peers": "all skaters"
       },
       "first_date": "2026-10-28",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-14",
       "graded": true,
-      "rung": 2.29,
-      "weight": 4.0
+      "rung": 2.39,
+      "weight": 5.0
     },
     {
       "team": "Oathe HC D",
@@ -279,7 +279,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 1.56,
-      "weight": 8.17
+      "weight": 8.16
     },
     {
       "team": "Oathe HC C3",
@@ -310,7 +310,7 @@
       "last_date": "2026-06-04",
       "graded": true,
       "rung": 1.52,
-      "weight": 11.67
+      "weight": 11.66
     },
     {
       "team": "Oathe HC C3",
@@ -1035,6 +1035,21 @@
       "assists": 3,
       "pts": 3,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9145,
+      "team": "Oathe HC C3",
+      "opponent": "Screaming Eagles",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 2,
+      "pts": 3,
+      "pims": 2
     }
   ],
   "position": null,
@@ -1048,16 +1063,16 @@
   ],
   "tenure": {
     "first_date": "2025-06-15",
-    "last_date": "2026-12-13",
-    "days": 546,
+    "last_date": "2026-12-14",
+    "days": 547,
     "seasons": 5
   },
   "league_mix": {
-    "games": 44,
+    "games": 45,
     "our_league_pct": 100,
-    "d_pct": 70,
+    "d_pct": 69,
     "by_league": {
-      "BH Adult": 44
+      "BH Adult": 45
     }
   },
   "vs_us": {

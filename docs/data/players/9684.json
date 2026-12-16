@@ -3,32 +3,32 @@
   "name": "Albert Delaney",
   "is_ours": false,
   "caliber": {
-    "score": 0.99,
+    "score": 0.81,
     "tier": "D",
-    "descriptor": "Solid",
-    "label": "Solid D",
-    "graded_gp": 3,
+    "descriptor": "Entry-level",
+    "label": "Entry-level D",
+    "graded_gp": 4,
     "graded_stints": 1,
     "confidence": "low",
-    "base_score": 1.24,
+    "base_score": 0.93,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": -0.25,
+    "wowy_adjustment": -0.125,
     "wowy": {
-      "with_diff": -3.33,
+      "with_diff": -1.0,
       "without_diff": 0.0,
-      "with_gp": 3,
+      "with_gp": 4,
       "without_gp": 8,
-      "swing": -3.33
+      "swing": -1.0
     },
     "trajectory": null
   },
   "fit": {
     "direction": "level",
-    "gap": -0.26,
+    "gap": -0.44,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (low confidence): 0.67 P/GP in D (50th pct over 3 GP). Adjustments: -0.25 with-vs-without (-3.33 goal diff/game dressed vs +0.00 without). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (low confidence): 0.50 P/GP in D (29th pct over 4 GP). Adjustments: -0.12 with-vs-without (-1.00 goal diff/game dressed vs +0.00 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Broward Barracudas",
@@ -46,71 +46,72 @@
   "on_our_roster_now": false,
   "windows": {
     "L5": {
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.67
+      "points_per_game": 0.5
     },
     "L10": {
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.67
+      "points_per_game": 0.5
     },
     "L20": {
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.67
+      "points_per_game": 0.5
     },
     "All": {
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.67
+      "points_per_game": 0.5
     }
   },
   "trend": {
     "sparkline": [
       0,
       2,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 30.0,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 20.0,2.0 L 40.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 1.25,
-      "label": "+1.25/gm"
+      "direction": "cold",
+      "value": -1.25,
+      "label": "-1.25/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
-      "points_per_game": 0.67,
-      "division_avg_ppg": 0.81,
-      "pct": 49.5
+      "points_per_game": 0.5,
+      "division_avg_ppg": 0.8,
+      "pct": 28.7
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-11-22",
-      "gp": 3,
+      "gp": 4,
       "points": 2,
       "goals": 2,
       "assists": 0,
       "teams": [
         "Broward Barracudas (Adult D1)"
       ],
-      "points_per_game": 0.67
+      "points_per_game": 0.5
     }
   ],
   "stints": [
@@ -126,24 +127,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 3,
+      "gp": 4,
       "goals": 2,
       "assists": 0,
       "points": 2,
       "pims": 0,
-      "points_per_game": 0.67,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 49.5,
-        "rank": 48,
-        "of": 94,
-        "division_avg_ppg": 0.81,
+        "pct": 28.7,
+        "rank": 66,
+        "of": 95,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-11-22",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-14",
       "graded": true,
-      "rung": 1.24,
-      "weight": 3.0
+      "rung": 0.93,
+      "weight": 4.0
     }
   ],
   "log": [
@@ -191,6 +192,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9143,
+      "team": "Broward Barracudas",
+      "opponent": "Fire Truck Club D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -202,16 +218,16 @@
   ],
   "tenure": {
     "first_date": "2026-11-22",
-    "last_date": "2026-12-13",
-    "days": 21,
+    "last_date": "2026-12-14",
+    "days": 22,
     "seasons": 1
   },
   "league_mix": {
-    "games": 3,
+    "games": 4,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 3
+      "BH Adult": 4
     }
   },
   "vs_us": null,
@@ -227,11 +243,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": -3.33,
+    "with_diff": -1.0,
     "without_diff": 0.0,
-    "with_gp": 3,
+    "with_gp": 4,
     "without_gp": 8,
-    "swing": -3.33
+    "swing": -1.0
   },
   "plus_minus": null,
   "division_teams_now": [

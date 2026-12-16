@@ -22,9 +22,9 @@
       "swing": 0.36
     },
     "trajectory": {
-      "recent": 1.57,
-      "earlier": 1.6,
-      "delta": -0.03,
+      "recent": 1.56,
+      "earlier": 1.62,
+      "delta": -0.06,
       "direction": "flat"
     }
   },
@@ -33,10 +33,10 @@
     "gap": 0.04,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (high confidence): 0.35 P/GP in C2 (7th pct over 26 GP); 0.33 P/GP in C3 (29th pct over 30 GP); 0.85 P/GP in D (75th pct over 40 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.04 with-vs-without (+0.94 goal diff/game dressed vs +0.58 without). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (high confidence): 0.35 P/GP in C2 (7th pct over 26 GP); 0.39 P/GP in C3 (29th pct over 31 GP); 0.85 P/GP in D (75th pct over 40 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.04 with-vs-without (+0.94 goal diff/game dressed vs +0.58 without). Right where the numbers say they belong.",
   "current_teams": [
     {
-      "team": "Hooligans",
+      "team": "Ice Dragons",
       "level_label": "Adult C3 Lower",
       "league_label": "ID Adult",
       "tier": {
@@ -47,41 +47,40 @@
       "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
       "goals": 2,
-      "assists": 0,
-      "points": 2,
-      "points_per_game": 0.4
+      "assists": 1,
+      "points": 3,
+      "points_per_game": 0.6
     },
     "L10": {
       "gp": 10,
-      "goals": 2,
+      "goals": 3,
       "assists": 2,
-      "points": 4,
-      "points_per_game": 0.4
+      "points": 5,
+      "points_per_game": 0.5
     },
     "L20": {
       "gp": 20,
-      "goals": 4,
-      "assists": 2,
-      "points": 6,
-      "points_per_game": 0.3
+      "goals": 5,
+      "assists": 3,
+      "points": 8,
+      "points_per_game": 0.4
     },
     "All": {
-      "gp": 96,
-      "goals": 33,
-      "assists": 20,
-      "points": 53,
-      "points_per_game": 0.55
+      "gp": 97,
+      "goals": 34,
+      "assists": 21,
+      "points": 55,
+      "points_per_game": 0.57
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       0,
       1,
@@ -90,12 +89,13 @@
       0,
       0,
       1,
-      0
+      0,
+      2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,9.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,16.0 L 46.7,9.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.1,
+      "value": 0.25,
       "label": "steady"
     }
   },
@@ -112,11 +112,11 @@
     },
     {
       "tier": "C3",
-      "gp": 30,
-      "goals": 7,
-      "assists": 3,
-      "points": 10,
-      "points_per_game": 0.33,
+      "gp": 31,
+      "goals": 8,
+      "assists": 4,
+      "points": 12,
+      "points_per_game": 0.39,
       "division_avg_ppg": 0.7,
       "pct": 28.6
     },
@@ -228,9 +228,44 @@
         "Hooligans (Adult C3 Lower)"
       ],
       "points_per_game": 0.33
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-14",
+      "gp": 1,
+      "points": 2,
+      "goals": 1,
+      "assists": 1,
+      "teams": [
+        "Ice Dragons (Adult C3 Lower)"
+      ],
+      "points_per_game": 2.0
     }
   ],
   "stints": [
+    {
+      "team": "Ice Dragons",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "pims": 0,
+      "points_per_game": 2.0,
+      "rank": null,
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "graded": false
+    },
     {
       "team": "Hooligans",
       "season_label": "ID Fall 2026",
@@ -260,7 +295,7 @@
       "last_date": "2026-11-15",
       "graded": true,
       "rung": 1.5,
-      "weight": 9.0
+      "weight": 8.76
     },
     {
       "team": "Puckaneers",
@@ -291,7 +326,7 @@
       "last_date": "2026-08-20",
       "graded": true,
       "rung": 1.26,
-      "weight": 4.6
+      "weight": 4.48
     },
     {
       "team": "Puckaneers",
@@ -322,7 +357,7 @@
       "last_date": "2026-02-05",
       "graded": true,
       "rung": 1.12,
-      "weight": 8.41
+      "weight": 8.18
     },
     {
       "team": "Hooligans",
@@ -353,7 +388,7 @@
       "last_date": "2026-03-01",
       "graded": true,
       "rung": 2.08,
-      "weight": 10.17
+      "weight": 9.89
     },
     {
       "team": "Puckaneers",
@@ -384,7 +419,7 @@
       "last_date": "2025-09-18",
       "graded": true,
       "rung": 1.48,
-      "weight": 8.03
+      "weight": 7.81
     },
     {
       "team": "Hooligans",
@@ -415,7 +450,7 @@
       "last_date": "2025-08-10",
       "graded": true,
       "rung": 2.14,
-      "weight": 8.38
+      "weight": 8.16
     },
     {
       "team": "Sharknado",
@@ -446,7 +481,7 @@
       "last_date": "2025-03-09",
       "graded": true,
       "rung": 1.56,
-      "weight": 6.69
+      "weight": 6.5
     },
     {
       "team": "Puckaneers",
@@ -477,7 +512,7 @@
       "last_date": "2025-01-14",
       "graded": true,
       "rung": 1.16,
-      "weight": 5.82
+      "weight": 5.66
     },
     {
       "team": "Puckaneers",
@@ -508,7 +543,7 @@
       "last_date": "2024-08-29",
       "graded": true,
       "rung": 1.67,
-      "weight": 4.64
+      "weight": 4.52
     }
   ],
   "log": [
@@ -1951,11 +1986,27 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9926,
+      "team": "Ice Dragons",
+      "opponent": "Ice Dogs C3",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 1,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": null,
   "teams": [
     "Hooligans",
+    "Ice Dragons",
     "Puckaneers",
     "Sharknado"
   ],
@@ -1964,17 +2015,17 @@
   ],
   "tenure": {
     "first_date": "2024-05-14",
-    "last_date": "2026-11-15",
-    "days": 915,
-    "seasons": 8
+    "last_date": "2026-12-14",
+    "days": 944,
+    "seasons": 9
   },
   "league_mix": {
-    "games": 96,
+    "games": 97,
     "our_league_pct": 51,
-    "d_pct": 42,
+    "d_pct": 41,
     "by_league": {
       "BH Adult": 49,
-      "ID Adult": 47
+      "ID Adult": 48
     }
   },
   "vs_us": {

@@ -24,54 +24,54 @@
     "trajectory": null
   },
   "fit": {
-    "direction": "below",
-    "gap": -0.72,
-    "text": "Producing below this division's median so far -- a depth role at this level."
+    "direction": "level",
+    "gap": 0.03,
+    "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (low confidence): 0.00 P/GP in C3 (2nd pct over 4 GP). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid D (low confidence): 0.00 P/GP in C3 (2nd pct over 4 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
-      "team": "Hooligans",
-      "level_label": "Adult C3 Lower",
+      "team": "Fire Truck Club",
+      "level_label": "Adult D",
       "league_label": "ID Adult",
       "tier": {
-        "name": "C3",
-        "rung": 1.75,
-        "label": "C3 Lower"
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
       },
       "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "points_per_game": 0.0
+      "goals": 4,
+      "assists": 1,
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
-      "gp": 6,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "points_per_game": 0.0
+      "gp": 7,
+      "goals": 4,
+      "assists": 1,
+      "points": 5,
+      "points_per_game": 0.71
     },
     "L20": {
-      "gp": 6,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "points_per_game": 0.0
+      "gp": 7,
+      "goals": 4,
+      "assists": 1,
+      "points": 5,
+      "points_per_game": 0.71
     },
     "All": {
-      "gp": 6,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "points_per_game": 0.0
+      "gp": 7,
+      "goals": 4,
+      "assists": 1,
+      "points": 5,
+      "points_per_game": 0.71
     }
   },
   "trend": {
@@ -81,23 +81,24 @@
       0,
       0,
       0,
-      0
+      0,
+      5
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 12.0,16.0 L 24.0,16.0 L 36.0,16.0 L 48.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 10.0,16.0 L 20.0,16.0 L 30.0,16.0 L 40.0,16.0 L 50.0,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.0,
-      "label": "steady"
+      "direction": "hot",
+      "value": 1.5,
+      "label": "+1.50/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 2,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "points_per_game": 0.0,
+      "gp": 3,
+      "goals": 4,
+      "assists": 1,
+      "points": 5,
+      "points_per_game": 1.67,
       "division_avg_ppg": null,
       "pct": null
     },
@@ -136,9 +137,44 @@
         "PB Hooker$ D (Adult D1)"
       ],
       "points_per_game": 0.0
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-14",
+      "gp": 1,
+      "points": 5,
+      "goals": 4,
+      "assists": 1,
+      "teams": [
+        "Fire Truck Club (Adult D)"
+      ],
+      "points_per_game": 5.0
     }
   ],
   "stints": [
+    {
+      "team": "Fire Truck Club",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult D",
+      "tier": {
+        "name": "D",
+        "rung": 1.0,
+        "label": "D"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 4,
+      "assists": 1,
+      "points": 5,
+      "pims": 0,
+      "points_per_game": 5.0,
+      "rank": null,
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "graded": false
+    },
     {
       "team": "PB Hooker$ D",
       "season_label": "WFall 2026",
@@ -191,7 +227,7 @@
       "last_date": "2026-11-01",
       "graded": true,
       "rung": 1.03,
-      "weight": 3.9
+      "weight": 3.84
     }
   ],
   "log": [
@@ -284,10 +320,26 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "game_id": 9928,
+      "team": "Fire Truck Club",
+      "opponent": "Ice Conies",
+      "season_label": "Winter 2026",
+      "level_label": "Adult D",
+      "tier": "D",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 4,
+      "assists": 1,
+      "pts": 5,
+      "pims": 0
     }
   ],
   "position": null,
   "teams": [
+    "Fire Truck Club",
     "Hooligans",
     "PB Hooker$ D"
   ],
@@ -296,16 +348,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-13",
-    "last_date": "2026-11-29",
-    "days": 77,
-    "seasons": 2
+    "last_date": "2026-12-14",
+    "days": 92,
+    "seasons": 3
   },
   "league_mix": {
-    "games": 6,
-    "our_league_pct": 33,
-    "d_pct": 33,
+    "games": 7,
+    "our_league_pct": 29,
+    "d_pct": 43,
     "by_league": {
-      "ID Adult": 4,
+      "ID Adult": 5,
       "BH Adult": 2
     }
   },
