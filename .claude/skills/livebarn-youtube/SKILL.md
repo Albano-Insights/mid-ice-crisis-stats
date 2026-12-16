@@ -829,6 +829,36 @@ before concluding the quiet stretches were quiet. The re-run is seconds once `--
 recall costs the user one keypress per dud, which is the trade the review page was built for; on 9693
 `--pct 80` took 10 candidates to 32, with 4 of them in the first period that the strict run had none of.
 
+**The bigger cause of clustering is coverage, not the threshold: ~24% of the game cannot score
+at all.** `chance_scan.py` only evaluates a window around the *anchored events* in each period
+(`min(ts) - 300` to `max(ts) + 300`). Everything outside those windows is left at `sig = 0` and can
+never become a candidate at any `--pct`. On 9693 that leaves:
+
+| period | anchored events | scored window |
+|---|---|---|
+| 1 | 1 | -0.1 to 9.9 min |
+| 2 | 4 | 26.8 to 52.6 min |
+| 3 | 4 | 56.9 to 84.7 min |
+
+63.6 of 83.2 minutes, 76%. Minutes **9.9 to 26.8 score zero** — nearly 17 straight minutes, most of
+the first period — because P1 holds exactly one anchor. Proof rather than inference: at `--pct 80`
+the four P1 candidates land at 340.6, 511.1, 534.1 and 592.1 s, every one of them under the 595 s
+window edge, and nothing past 9:55 of the period appears however low the cutoff goes. The user's
+8:31 example survived only because it sits ~80 s inside that edge.
+
+So **read the coverage table before reading the candidate list.** A period with one anchor is a
+period you have barely scanned. The threshold note above is still true and still worth acting on,
+but raising recall inside a window cannot recover a stretch that was never examined. The real fix is
+to take period extents from the clock track (`pano_clock.py` already caches per-frame clock reads)
+instead of from the anchor spread; until that exists, add anchors — even a couple of penalties in a
+thin period widens its window by 10 minutes at each end.
+
+**Pass `--us` explicitly, every time.** It defaults to `away`. Getting it wrong does not error: it
+inverts the our-goal/their-goal test, flips the attacking-net vote, and silently reports a different
+set of candidates with a plausible-looking 1/1, 2/2, 3/3 alternation agreement. On 9693 (Skateful
+Dead are **home**) the default swapped every goal's percentile — ours 79.8/97.8 became 33.3/23.0 —
+and the whole directional validation with it. Check `is_home` in `games_index.json` before the run.
+
 **Check the end assignment against the goalies, not the mass.** The script votes on which net we
 attack from the goal anchors and then enforces alternation. When the mass profiles disagree with
 that vote, the profiles are the suspect, not the alternation: crop both nets at one mid-period frame

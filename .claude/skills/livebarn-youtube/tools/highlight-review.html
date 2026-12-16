@@ -184,9 +184,13 @@ kbd { font-family:var(--mono); font-size:11px; background:var(--sunk); border:1p
     <div class="score" id="scoreline">GAME 9693 &middot; SKATEFUL DEAD 2 &ndash; ZAMBRONIES 4 &middot; DEC 13 2026</div>
   </header>
   <p class="sub">Two ways to work. <strong>Review clips</strong> steps through clips 1&ndash;9, the goals and
-    penalties cut from the hand-keyed anchors, then clips 10&ndash;19 (<strong>&#9670; candidates</strong>),
+    penalties cut from the hand-keyed anchors, then clips 10&ndash;37 (<strong>&#9670; candidates</strong>),
     moments the detector flagged as sustained pressure at our attacking net. It cannot see the puck, so on the
-    last game you kept 1 of 9 &mdash; dropping the duds is the point. <strong>Find your own</strong> plays the
+    last game you kept 1 of 9 &mdash; dropping the duds is the point. Expect most of these to be duds.
+    <strong>The detector is blind to about a fifth of the game</strong>: it only scores a window around the
+    hand-keyed anchors, and the first period has just one anchor, so minutes 10&ndash;27 are never examined at
+    any threshold. Candidate 11 is the 8:31 sequence, which only cleared the bar once the cutoff dropped to the
+    85th percentile. <strong>Find your own</strong> plays the
     full 83 minutes so you can scrub to a passing play, a rush or a near miss the detector was never going to
     catch, set the in and out points yourself, and add it. Your clips are listed separately and the reel uses
     your in and out points exactly. The video stays on your machine; nothing is uploaded.</p>
@@ -342,7 +346,27 @@ var EVENTS = [
   { t: 4129, kind: "CHANCE", text: "Candidate 7 - 5.5s hold at the net",  when: "3rd period, 68:49", pre: 14, post: 8 },
   { t: 4680, kind: "CHANCE", text: "Candidate 8 - 6.0s hold at the net",  when: "3rd period, 78:00", pre: 14, post: 8 },
   { t: 4703, kind: "CHANCE", text: "Candidate 9 - 4.5s hold at the net",  when: "3rd period, 78:23", pre: 14, post: 8 },
-  { t: 4867, kind: "CHANCE", text: "Candidate 10 - 7.0s hold at the net", when: "3rd period, 81:06", pre: 14, post: 8 }
+  { t: 4867, kind: "CHANCE", text: "Candidate 10 - 7.0s hold at the net", when: "3rd period, 81:06", pre: 14, post: 8 },
+  // Batch 3: --pct 85 re-scan of the same cache, deduped at 20s and bounded to the master.
+  // Appended, never interleaved - the db keys fixed clips by position.
+  { t: 511.1, kind: "CHANCE", text: "Candidate 11 - 5.5s hold at the net", when: "1st period, 8:31", pre: 14, post: 8 },
+  { t: 2502.1, kind: "CHANCE", text: "Candidate 12 - 6.0s hold at the net", when: "2nd period, 41:42", pre: 14, post: 8 },
+  { t: 2523.1, kind: "CHANCE", text: "Candidate 13 - 19.5s hold at the net", when: "2nd period, 42:03", pre: 14, post: 8 },
+  { t: 2688.6, kind: "CHANCE", text: "Candidate 14 - 5.0s hold at the net", when: "2nd period, 44:48", pre: 14, post: 8 },
+  { t: 2935.6, kind: "CHANCE", text: "Candidate 15 - 14.5s hold at the net", when: "2nd period, 48:55", pre: 14, post: 8 },
+  { t: 3153.1, kind: "CHANCE", text: "Candidate 16 - 4.0s hold at the net", when: "2nd period, 52:33", pre: 14, post: 8 },
+  { t: 3511.6, kind: "CHANCE", text: "Candidate 17 - 4.5s hold at the net", when: "2nd period, 58:31", pre: 14, post: 8 },
+  { t: 4007.6, kind: "CHANCE", text: "Candidate 18 - 13.5s hold at the net", when: "3rd period, 66:47", pre: 14, post: 8 },
+  { t: 4035.1, kind: "CHANCE", text: "Candidate 19 - 4.5s hold at the net", when: "3rd period, 67:15", pre: 14, post: 8 },
+  { t: 4064.6, kind: "CHANCE", text: "Candidate 20 - 12.0s hold at the net", when: "3rd period, 67:44", pre: 14, post: 8 },
+  { t: 4107.6, kind: "CHANCE", text: "Candidate 21 - 31.5s hold at the net", when: "3rd period, 68:27", pre: 14, post: 8 },
+  { t: 4156.6, kind: "CHANCE", text: "Candidate 22 - 7.5s hold at the net", when: "3rd period, 69:16", pre: 14, post: 8 },
+  { t: 4187.1, kind: "CHANCE", text: "Candidate 23 - 5.5s hold at the net", when: "3rd period, 69:47", pre: 14, post: 8 },
+  { t: 4221.6, kind: "CHANCE", text: "Candidate 24 - 6.5s hold at the net", when: "3rd period, 70:21", pre: 14, post: 8 },
+  { t: 4596.1, kind: "CHANCE", text: "Candidate 25 - 9.5s hold at the net", when: "3rd period, 76:36", pre: 14, post: 8 },
+  { t: 4617.1, kind: "CHANCE", text: "Candidate 26 - 7.0s hold at the net", when: "3rd period, 76:57", pre: 14, post: 8 },
+  { t: 4656.6, kind: "CHANCE", text: "Candidate 27 - 13.0s hold at the net", when: "3rd period, 77:36", pre: 14, post: 8 },
+  { t: 4725.1, kind: "CHANCE", text: "Candidate 28 - 5.5s hold at the net", when: "3rd period, 78:45", pre: 14, post: 8 }
 ];
 
 function mkFixed(e, i) {
