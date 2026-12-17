@@ -3,14 +3,14 @@
   "name": "Tommi Yiljoki",
   "is_ours": false,
   "caliber": {
-    "score": 1.15,
+    "score": 1.24,
     "tier": "D",
-    "descriptor": "Solid",
-    "label": "Solid D",
-    "graded_gp": 22,
+    "descriptor": "Top-end",
+    "label": "Top-end D",
+    "graded_gp": 23,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 0.92,
+    "base_score": 1.01,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.23,
@@ -22,18 +22,18 @@
       "swing": 1.84
     },
     "trajectory": {
-      "recent": 1.17,
-      "earlier": 0.5,
-      "delta": 0.67,
-      "direction": "rising"
+      "recent": 0.8,
+      "earlier": 1.24,
+      "delta": -0.44,
+      "direction": "fading"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.1,
+    "gap": -0.01,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (medium confidence): 0.55 P/GP in D (47th pct over 22 GP). Adjustments: +0.23 with-vs-without (+1.17 goal diff/game dressed vs -0.67 without). Trajectory: rising (0.50 \u2192 1.17). Right where the numbers say they belong.",
+  "verdict": "Top-end D (medium confidence): 0.78 P/GP in D (53rd pct over 23 GP). Adjustments: +0.23 with-vs-without (+1.17 goal diff/game dressed vs -0.67 without). Trajectory: fading (1.24 \u2192 0.80). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -63,36 +63,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
-      "points_per_game": 0.2
+      "goals": 4,
+      "assists": 3,
+      "points": 7,
+      "points_per_game": 1.4
     },
     "L10": {
       "gp": 10,
-      "goals": 1,
-      "assists": 1,
-      "points": 2,
-      "points_per_game": 0.2
+      "goals": 4,
+      "assists": 3,
+      "points": 7,
+      "points_per_game": 0.7
     },
     "L20": {
       "gp": 20,
-      "goals": 5,
-      "assists": 6,
-      "points": 11,
-      "points_per_game": 0.55
+      "goals": 8,
+      "assists": 8,
+      "points": 16,
+      "points_per_game": 0.8
     },
     "All": {
-      "gp": 22,
-      "goals": 6,
-      "assists": 6,
-      "points": 12,
-      "points_per_game": 0.55
+      "gp": 23,
+      "goals": 9,
+      "assists": 9,
+      "points": 18,
+      "points_per_game": 0.78
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       0,
       0,
@@ -101,25 +100,26 @@
       1,
       0,
       0,
-      0
+      0,
+      6
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,13.7 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.05,
-      "label": "steady"
+      "direction": "hot",
+      "value": 1.6,
+      "label": "+1.60/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 22,
-      "goals": 6,
-      "assists": 6,
-      "points": 12,
-      "points_per_game": 0.55,
-      "division_avg_ppg": 0.67,
-      "pct": 46.8
+      "gp": 23,
+      "goals": 9,
+      "assists": 9,
+      "points": 18,
+      "points_per_game": 0.78,
+      "division_avg_ppg": 0.69,
+      "pct": 53.1
     }
   ],
   "seasons": [
@@ -138,15 +138,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 18,
-      "points": 9,
-      "goals": 4,
-      "assists": 5,
+      "gp": 19,
+      "points": 15,
+      "goals": 7,
+      "assists": 8,
       "teams": [
         "Rink Ratz D1 (Adult D1)",
         "Rink Ratz D2 (Adult D2)"
       ],
-      "points_per_game": 0.5
+      "points_per_game": 0.79
     }
   ],
   "stints": [
@@ -170,16 +170,16 @@
       "points_per_game": 0.12,
       "rank": {
         "pct": 0.0,
-        "rank": 95,
-        "of": 95,
-        "division_avg_ppg": 0.8,
+        "rank": 97,
+        "of": 97,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-10-18",
       "last_date": "2026-12-13",
       "graded": true,
       "rung": 0.5,
-      "weight": 8.0
+      "weight": 7.98
     },
     {
       "team": "Rink Ratz D2",
@@ -193,24 +193,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 10,
-      "goals": 4,
-      "assists": 4,
-      "points": 8,
+      "gp": 11,
+      "goals": 7,
+      "assists": 7,
+      "points": 14,
       "pims": 2,
-      "points_per_game": 0.8,
+      "points_per_game": 1.27,
       "rank": {
-        "pct": 72.0,
-        "rank": 22,
-        "of": 76,
-        "division_avg_ppg": 0.62,
+        "pct": 82.9,
+        "rank": 14,
+        "of": 77,
+        "division_avg_ppg": 0.67,
         "peers": "all skaters"
       },
       "first_date": "2026-09-17",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-16",
       "graded": true,
-      "rung": 1.08,
-      "weight": 9.93
+      "rung": 1.24,
+      "weight": 11.0
     },
     {
       "team": "Frozen Ratz",
@@ -241,7 +241,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 1.41,
-      "weight": 3.61
+      "weight": 3.6
     }
   ],
   "log": [
@@ -574,6 +574,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-16",
+      "game_id": 9153,
+      "team": "Rink Ratz D2",
+      "opponent": "AlliBladers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 3,
+      "assists": 3,
+      "pts": 6,
+      "pims": 0
     }
   ],
   "position": null,
@@ -589,16 +604,16 @@
   ],
   "tenure": {
     "first_date": "2026-07-20",
-    "last_date": "2026-12-13",
-    "days": 146,
+    "last_date": "2026-12-16",
+    "days": 149,
     "seasons": 2
   },
   "league_mix": {
-    "games": 22,
+    "games": 23,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 22
+      "BH Adult": 23
     }
   },
   "vs_us": {

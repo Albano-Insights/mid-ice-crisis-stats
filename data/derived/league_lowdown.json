@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:18+00:00",
+  "generated_at": "2026-12-17T11:55+00:00",
   "week": {
     "13": {
       "season_label": "WM Fall 2025",
@@ -716,9 +716,9 @@
     "19": {
       "season_label": "WFall 2026",
       "level_label": "Adult D1",
-      "from": "2026-12-09",
-      "to": "2026-12-16",
-      "label": "Dec 9 \u2013 Dec 16",
+      "from": "2026-12-10",
+      "to": "2026-12-17",
+      "label": "Dec 10 \u2013 Dec 17",
       "is_final_week": false,
       "widened": false,
       "games": [
@@ -773,22 +773,43 @@
           "af": 6,
           "video": null,
           "is_ours": false
+        },
+        {
+          "game_id": 9151,
+          "iso_date": "2026-12-16",
+          "date": "Wed Dec 16",
+          "decided_in": null,
+          "headline": "Oathe HC D rout Puckaneers 10-1",
+          "home": "Oathe HC D",
+          "away": "Puckaneers",
+          "hf": 10,
+          "af": 1,
+          "video": null,
+          "is_ours": false
         }
       ],
       "movers": [
-        {
-          "name": "Rink Ratz D1",
-          "is_us": false,
-          "from_rank": 3,
-          "to_rank": 2,
-          "pts_gained": 2,
-          "played": 1
-        },
         {
           "name": "Mid Ice Crisis",
           "is_us": true,
           "from_rank": 1,
           "to_rank": 1,
+          "pts_gained": 2,
+          "played": 1
+        },
+        {
+          "name": "Oathe HC D",
+          "is_us": false,
+          "from_rank": 2,
+          "to_rank": 2,
+          "pts_gained": 2,
+          "played": 2
+        },
+        {
+          "name": "Rink Ratz D1",
+          "is_us": false,
+          "from_rank": 3,
+          "to_rank": 3,
           "pts_gained": 2,
           "played": 1
         },
@@ -807,14 +828,6 @@
           "to_rank": 5,
           "pts_gained": 2,
           "played": 2
-        },
-        {
-          "name": "Oathe HC D",
-          "is_us": false,
-          "from_rank": 2,
-          "to_rank": 3,
-          "pts_gained": 0,
-          "played": 1
         }
       ],
       "leaders": [
@@ -823,6 +836,16 @@
           "name": "David Rosenberg",
           "team": "Rink Ratz D1",
           "gp": 1,
+          "g": 3,
+          "a": 2,
+          "p": 5,
+          "is_us": false
+        },
+        {
+          "player_id": 461,
+          "name": "Jackie Ginsparg",
+          "team": "Oathe HC D",
+          "gp": 2,
           "g": 3,
           "a": 2,
           "p": 5,
@@ -857,16 +880,6 @@
           "a": 3,
           "p": 4,
           "is_us": false
-        },
-        {
-          "player_id": 7038,
-          "name": "Gage Dumas",
-          "team": "Broward Barracudas",
-          "gp": 2,
-          "g": 1,
-          "a": 3,
-          "p": 4,
-          "is_us": false
         }
       ],
       "notes": [
@@ -892,6 +905,11 @@
         },
         {
           "kind": "hat_trick",
+          "headline": "Jackie Ginsparg scored 3",
+          "detail": "A hat trick for Oathe HC D this week."
+        },
+        {
+          "kind": "hat_trick",
           "headline": "Soloman Sultan scored 3",
           "detail": "A hat trick for Rink Ratz D1 this week."
         },
@@ -905,16 +923,6 @@
           "headline": "David Rosenberg led the week with 5 points",
           "detail": "3G 2A in 1 game for Rink Ratz D1.",
           "player_id": 1131
-        },
-        {
-          "kind": "mover",
-          "headline": "Rink Ratz D1 climbed to 2nd",
-          "detail": "Up from 3rd on 2 points this week."
-        },
-        {
-          "kind": "faller",
-          "headline": "Oathe HC D slipped to 3rd",
-          "detail": "Down from 2nd after 1 game."
         }
       ]
     }
@@ -922,8 +930,8 @@
   "league": {
     "league_label": "BH Adult",
     "season_label": "WFall 2026",
-    "as_of": "2026-12-16",
-    "compared_to": "2026-12-11",
+    "as_of": "2026-12-17",
+    "compared_to": "2026-12-12",
     "our_level_id": 79,
     "divisions": [
       {
@@ -943,7 +951,7 @@
           "gp": 11,
           "diff": 25
         },
-        "tightness_rank": 11
+        "tightness_rank": 10
       },
       {
         "level_id": 4,
@@ -952,15 +960,15 @@
         "team_count": 7,
         "ranked": {
           "teams": 7,
-          "ppg_spread": 0.47,
-          "goals_per_game": 6.48,
-          "mean_abs_diff": 1.85
+          "ppg_spread": 0.48,
+          "goals_per_game": 6.58,
+          "mean_abs_diff": 2.23
         },
         "leader": {
-          "name": "Broward Blueberry Bulldogs",
-          "pts": 13,
-          "gp": 8,
-          "diff": 24
+          "name": "Matterhorn Fit",
+          "pts": 14,
+          "gp": 11,
+          "diff": 36
         },
         "tightness_rank": 7
       },
@@ -1010,7 +1018,7 @@
         "ranked": {
           "teams": 6,
           "ppg_spread": 0.28,
-          "goals_per_game": 5.32,
+          "goals_per_game": 5.34,
           "mean_abs_diff": 1.0
         },
         "leader": {
@@ -1057,7 +1065,7 @@
           "gp": 10,
           "diff": 33
         },
-        "tightness_rank": 4
+        "tightness_rank": 3
       },
       {
         "level_id": 25,
@@ -1067,8 +1075,8 @@
         "ranked": {
           "teams": 6,
           "ppg_spread": 0.39,
-          "goals_per_game": 4.16,
-          "mean_abs_diff": 1.19
+          "goals_per_game": 4.13,
+          "mean_abs_diff": 1.27
         },
         "leader": {
           "name": "Lobos",
@@ -1076,7 +1084,7 @@
           "gp": 10,
           "diff": 18
         },
-        "tightness_rank": 5
+        "tightness_rank": 4
       },
       {
         "level_id": 80,
@@ -1104,9 +1112,9 @@
         "team_count": 8,
         "ranked": {
           "teams": 8,
-          "ppg_spread": 0.38,
-          "goals_per_game": 4.18,
-          "mean_abs_diff": 1.65
+          "ppg_spread": 0.4,
+          "goals_per_game": 4.21,
+          "mean_abs_diff": 1.81
         },
         "leader": {
           "name": "Mid Ice Crisis",
@@ -1114,7 +1122,7 @@
           "gp": 11,
           "diff": 27
         },
-        "tightness_rank": 3
+        "tightness_rank": 5
       },
       {
         "level_id": 78,
@@ -1123,9 +1131,9 @@
         "team_count": 4,
         "ranked": {
           "teams": 4,
-          "ppg_spread": 0.51,
-          "goals_per_game": 5.0,
-          "mean_abs_diff": 2.5
+          "ppg_spread": 0.53,
+          "goals_per_game": 5.31,
+          "mean_abs_diff": 2.88
         },
         "leader": {
           "name": "Florida Freeze",
@@ -1133,7 +1141,7 @@
           "gp": 10,
           "diff": 31
         },
-        "tightness_rank": 10
+        "tightness_rank": 11
       }
     ],
     "notes": [
@@ -1151,23 +1159,23 @@
       },
       {
         "kind": "hat_rarity",
-        "headline": "242 hat tricks league-wide, 15 of them in Adult D1",
+        "headline": "250 hat tricks league-wide, 16 of them in Adult D1",
         "detail": "Goals are harder to come by in bunches down here than anywhere above us."
       },
       {
         "kind": "tightest",
         "headline": "Adult C1 Upper is the tightest race in the league",
-        "detail": "0.28 points-per-game spread across 6 teams. Adult A is the most lopsided at 0.53."
+        "detail": "0.28 points-per-game spread across 6 teams. Adult D2 is the most lopsided at 0.53."
       },
       {
         "kind": "goals_per_game",
         "headline": "Adult B1 is the highest-scoring division",
-        "detail": "6.48 goals per team per game, against 4.0 in Adult C4."
+        "detail": "6.58 goals per team per game, against 4.0 in Adult C4."
       },
       {
         "kind": "our_rank",
-        "headline": "Adult D1 is the 3rd tightest of 11 ranked divisions",
-        "detail": "0.38 points-per-game spread, 4.18 goals per team per game, average margin 1.65 a game."
+        "headline": "Adult D1 is the 5th tightest of 11 ranked divisions",
+        "detail": "0.4 points-per-game spread, 4.21 goals per team per game, average margin 1.81 a game."
       },
       {
         "kind": "best_record",
@@ -1176,14 +1184,14 @@
       },
       {
         "kind": "week_gainer",
-        "headline": "Matthew Stanchek gained 18 points since Dec 11",
-        "detail": "12G 6A in 1 games for AlliBladers (Adult D2).",
-        "player_id": 4965
+        "headline": "Tommi Yiljoki gained 6 points since Dec 12",
+        "detail": "3G 3A in 1 games for Rink Ratz D2 (Adult D2).",
+        "player_id": 8210
       },
       {
         "kind": "week_climber",
         "headline": "Oathe HC C3 took 4 points out of the week",
-        "detail": "2 games since Dec 11 (Adult C3 Lower)."
+        "detail": "2 games since Dec 12 (Adult C3 Lower)."
       }
     ]
   }

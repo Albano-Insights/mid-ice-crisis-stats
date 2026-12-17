@@ -2,9 +2,33 @@
   "player_id": 9662,
   "name": "Jason Keese",
   "is_ours": false,
-  "caliber": null,
-  "fit": null,
-  "verdict": "Not enough graded games to place Jason Keese on the ladder yet -- a stint needs 3+ games in a division we can rank.",
+  "caliber": {
+    "score": 0.25,
+    "tier": "D",
+    "descriptor": "Entry-level",
+    "label": "Entry-level D",
+    "graded_gp": 3,
+    "graded_stints": 1,
+    "confidence": "low",
+    "base_score": 0.5,
+    "persistence_bonus": 0.0,
+    "seasons_at_top_tier": 1,
+    "wowy_adjustment": -0.25,
+    "wowy": {
+      "with_diff": -7.0,
+      "without_diff": -1.89,
+      "with_gp": 3,
+      "without_gp": 9,
+      "swing": -5.11
+    },
+    "trajectory": null
+  },
+  "fit": {
+    "direction": "below",
+    "gap": -0.75,
+    "text": "Producing below this division's median so far -- a depth role at this level."
+  },
+  "verdict": "Entry-level D (low confidence): 0.00 P/GP in D (0th pct over 4 GP). Adjustments: -0.25 with-vs-without (-7.00 goal diff/game dressed vs -1.89 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Panthers Warriors D",
@@ -22,28 +46,28 @@
   "on_our_roster_now": false,
   "windows": {
     "L5": {
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "L10": {
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "L20": {
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0
     },
     "All": {
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -54,9 +78,10 @@
     "sparkline": [
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 30.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 20.0,16.0 L 40.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.0,
@@ -66,20 +91,20 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 3,
+      "gp": 4,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "points_per_game": 0.0,
-      "division_avg_ppg": null,
-      "pct": null
+      "division_avg_ppg": 0.81,
+      "pct": 0.0
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-11-05",
-      "gp": 2,
+      "gp": 3,
       "points": 0,
       "goals": 0,
       "assists": 0,
@@ -137,16 +162,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 2,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "pims": 0,
       "points_per_game": 0.0,
-      "rank": null,
+      "rank": {
+        "pct": 0.0,
+        "rank": 97,
+        "of": 97,
+        "division_avg_ppg": 0.81,
+        "peers": "all skaters"
+      },
       "first_date": "2026-11-05",
-      "last_date": "2026-11-12",
-      "graded": false
+      "last_date": "2026-12-16",
+      "graded": true,
+      "rung": 0.5,
+      "weight": 3.0
     }
   ],
   "log": [
@@ -194,6 +227,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-16",
+      "game_id": 9151,
+      "team": "Puckaneers",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -206,16 +254,16 @@
   ],
   "tenure": {
     "first_date": "2026-11-05",
-    "last_date": "2026-12-13",
-    "days": 38,
+    "last_date": "2026-12-16",
+    "days": 41,
     "seasons": 2
   },
   "league_mix": {
-    "games": 3,
-    "our_league_pct": 67,
+    "games": 4,
+    "our_league_pct": 75,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 2,
+      "BH Adult": 3,
       "ID Adult": 1
     }
   },
@@ -244,11 +292,11 @@
   },
   "situational": null,
   "wowy": {
-    "with_diff": null,
+    "with_diff": -7.0,
     "without_diff": -1.89,
-    "with_gp": 2,
+    "with_gp": 3,
     "without_gp": 9,
-    "swing": null
+    "swing": -5.11
   },
   "plus_minus": null,
   "division_teams_now": [

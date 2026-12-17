@@ -3,32 +3,32 @@
   "name": "William Hernandez",
   "is_ours": false,
   "caliber": {
-    "score": 1.11,
+    "score": 0.88,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 4,
+    "graded_gp": 5,
     "graded_stints": 1,
     "confidence": "low",
-    "base_score": 1.36,
+    "base_score": 1.13,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.25,
     "wowy": {
-      "with_diff": -4.75,
+      "with_diff": -5.6,
       "without_diff": -1.43,
-      "with_gp": 4,
+      "with_gp": 5,
       "without_gp": 7,
-      "swing": -3.32
+      "swing": -4.17
     },
     "trajectory": null
   },
   "fit": {
     "direction": "level",
-    "gap": -0.14,
+    "gap": -0.37,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (low confidence): 0.75 P/GP in D (57th pct over 4 GP). Adjustments: -0.25 with-vs-without (-4.75 goal diff/game dressed vs -1.43 without). Right where the numbers say they belong.",
+  "verdict": "Solid D (low confidence): 0.60 P/GP in D (42nd pct over 5 GP). Adjustments: -0.25 with-vs-without (-5.60 goal diff/game dressed vs -1.43 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Puckaneers",
@@ -46,32 +46,32 @@
   "on_our_roster_now": false,
   "windows": {
     "L5": {
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
-      "points_per_game": 0.75
+      "points_per_game": 0.6
     },
     "L10": {
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
-      "points_per_game": 0.75
+      "points_per_game": 0.6
     },
     "L20": {
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
-      "points_per_game": 0.75
+      "points_per_game": 0.6
     },
     "All": {
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
-      "points_per_game": 0.75
+      "points_per_game": 0.6
     }
   },
   "trend": {
@@ -79,39 +79,40 @@
       0,
       0,
       2,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 20.0,16.0 L 40.0,2.0 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 15.0,16.0 L 30.0,2.0 L 45.0,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
-      "value": 1.75,
-      "label": "+1.75/gm"
+      "value": 1.167,
+      "label": "+1.17/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
-      "points_per_game": 0.75,
-      "division_avg_ppg": 0.8,
-      "pct": 57.4
+      "points_per_game": 0.6,
+      "division_avg_ppg": 0.81,
+      "pct": 42.2
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
-      "gp": 4,
+      "gp": 5,
       "points": 3,
       "goals": 2,
       "assists": 1,
       "teams": [
         "Puckaneers (Adult D1)"
       ],
-      "points_per_game": 0.75
+      "points_per_game": 0.6
     }
   ],
   "stints": [
@@ -127,24 +128,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 0,
-      "points_per_game": 0.75,
+      "points_per_game": 0.6,
       "rank": {
-        "pct": 57.4,
-        "rank": 39,
-        "of": 95,
-        "division_avg_ppg": 0.8,
+        "pct": 42.2,
+        "rank": 54,
+        "of": 97,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-16",
       "graded": true,
-      "rung": 1.36,
-      "weight": 4.0
+      "rung": 1.13,
+      "weight": 5.0
     }
   ],
   "log": [
@@ -207,6 +208,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-16",
+      "game_id": 9151,
+      "team": "Puckaneers",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -218,16 +234,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-27",
-    "last_date": "2026-12-13",
-    "days": 77,
+    "last_date": "2026-12-16",
+    "days": 80,
     "seasons": 1
   },
   "league_mix": {
-    "games": 4,
+    "games": 5,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 4
+      "BH Adult": 5
     }
   },
   "vs_us": {
@@ -265,11 +281,11 @@
     "game_winners": 1
   },
   "wowy": {
-    "with_diff": -4.75,
+    "with_diff": -5.6,
     "without_diff": -1.43,
-    "with_gp": 4,
+    "with_gp": 5,
     "without_gp": 7,
-    "swing": -3.32
+    "swing": -4.17
   },
   "plus_minus": null,
   "division_teams_now": [

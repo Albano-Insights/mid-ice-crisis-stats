@@ -3,14 +3,14 @@
   "name": "Aubrey Zambeli",
   "is_ours": false,
   "caliber": {
-    "score": 1.7,
+    "score": 1.5,
     "tier": "C3",
     "descriptor": "Entry-level",
     "label": "Entry-level C3",
-    "graded_gp": 3,
-    "graded_stints": 1,
+    "graded_gp": 6,
+    "graded_stints": 2,
     "confidence": "low",
-    "base_score": 1.7,
+    "base_score": 1.5,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
@@ -25,10 +25,10 @@
   },
   "fit": {
     "direction": "above",
-    "gap": 0.95,
+    "gap": 0.75,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Entry-level C3 (low confidence): 0.67 P/GP in C3 (47th pct over 3 GP). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (low confidence): 0.67 P/GP in C3 (47th pct over 3 GP); 1.50 P/GP in D (93rd pct over 6 GP). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -47,31 +47,31 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
-      "assists": 3,
-      "points": 5,
-      "points_per_game": 1.0
+      "goals": 5,
+      "assists": 2,
+      "points": 7,
+      "points_per_game": 1.4
     },
     "L10": {
-      "gp": 8,
-      "goals": 2,
+      "gp": 9,
+      "goals": 6,
       "assists": 5,
-      "points": 7,
-      "points_per_game": 0.88
+      "points": 11,
+      "points_per_game": 1.22
     },
     "L20": {
-      "gp": 8,
-      "goals": 2,
+      "gp": 9,
+      "goals": 6,
       "assists": 5,
-      "points": 7,
-      "points_per_game": 0.88
+      "points": 11,
+      "points_per_game": 1.22
     },
     "All": {
-      "gp": 8,
-      "goals": 2,
+      "gp": 9,
+      "goals": 6,
       "assists": 5,
-      "points": 7,
-      "points_per_game": 0.88
+      "points": 11,
+      "points_per_game": 1.22
     }
   },
   "trend": {
@@ -83,25 +83,26 @@
       1,
       0,
       2,
-      0
+      0,
+      4
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 8.6,9.0 L 17.1,9.0 L 25.7,2.0 L 34.3,9.0 L 42.9,16.0 L 51.4,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,12.5 L 15.0,12.5 L 22.5,9.0 L 30.0,12.5 L 37.5,16.0 L 45.0,9.0 L 52.5,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.25,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.587,
+      "label": "+0.59/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 5,
-      "goals": 2,
+      "gp": 6,
+      "goals": 6,
       "assists": 3,
-      "points": 5,
-      "points_per_game": 1.0,
-      "division_avg_ppg": null,
-      "pct": null
+      "points": 9,
+      "points_per_game": 1.5,
+      "division_avg_ppg": 0.67,
+      "pct": 93.4
     },
     {
       "tier": "C3",
@@ -154,14 +155,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-24",
-      "gp": 2,
-      "points": 2,
-      "goals": 1,
+      "gp": 3,
+      "points": 6,
+      "goals": 5,
       "assists": 1,
       "teams": [
         "AlliBladers (Adult D2)"
       ],
-      "points_per_game": 1.0
+      "points_per_game": 2.0
     }
   ],
   "stints": [
@@ -177,16 +178,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 2,
-      "goals": 1,
+      "gp": 3,
+      "goals": 5,
       "assists": 1,
-      "points": 2,
+      "points": 6,
       "pims": 0,
-      "points_per_game": 1.0,
-      "rank": null,
+      "points_per_game": 2.0,
+      "rank": {
+        "pct": 93.4,
+        "rank": 6,
+        "of": 77,
+        "division_avg_ppg": 0.67,
+        "peers": "all skaters"
+      },
       "first_date": "2026-09-24",
-      "last_date": "2026-10-21",
-      "graded": false
+      "last_date": "2026-12-16",
+      "graded": true,
+      "rung": 1.4,
+      "weight": 3.0
     },
     {
       "team": "Puckaneers",
@@ -263,7 +272,7 @@
       "last_date": "2025-01-14",
       "graded": true,
       "rung": 1.7,
-      "weight": 1.63
+      "weight": 1.54
     }
   ],
   "log": [
@@ -386,6 +395,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-16",
+      "game_id": 9153,
+      "team": "AlliBladers",
+      "opponent": "Rink Ratz D2",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 4,
+      "assists": 0,
+      "pts": 4,
+      "pims": 0
     }
   ],
   "position": null,
@@ -399,16 +423,16 @@
   ],
   "tenure": {
     "first_date": "2024-10-07",
-    "last_date": "2026-10-21",
-    "days": 744,
+    "last_date": "2026-12-16",
+    "days": 800,
     "seasons": 4
   },
   "league_mix": {
-    "games": 8,
+    "games": 9,
     "our_league_pct": 100,
-    "d_pct": 62,
+    "d_pct": 67,
     "by_league": {
-      "BH Adult": 8
+      "BH Adult": 9
     }
   },
   "vs_us": null,

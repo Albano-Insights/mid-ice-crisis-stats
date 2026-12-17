@@ -3,37 +3,37 @@
   "name": "James Roig",
   "is_ours": false,
   "caliber": {
-    "score": 0.53,
+    "score": 0.47,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 28,
+    "graded_gp": 29,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 0.72,
+    "base_score": 0.7,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": -0.19,
+    "wowy_adjustment": -0.226,
     "wowy": {
-      "with_diff": -0.61,
+      "with_diff": -0.9,
       "without_diff": 0.91,
-      "with_gp": 28,
+      "with_gp": 29,
       "without_gp": 11,
-      "swing": -1.52
+      "swing": -1.81
     },
     "trajectory": {
       "recent": 0.77,
-      "earlier": 0.59,
-      "delta": 0.18,
+      "earlier": 0.55,
+      "delta": 0.22,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.72,
+    "gap": -0.78,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (medium confidence): 0.36 P/GP in D (24th pct over 28 GP). Adjustments: -0.19 with-vs-without (-0.61 goal diff/game dressed vs +0.91 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (medium confidence): 0.34 P/GP in D (23rd pct over 29 GP). Adjustments: -0.23 with-vs-without (-0.90 goal diff/game dressed vs +0.91 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Puckaneers",
@@ -52,10 +52,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 1,
+      "goals": 0,
       "assists": 1,
-      "points": 2,
-      "points_per_game": 0.4
+      "points": 1,
+      "points_per_game": 0.2
     },
     "L10": {
       "gp": 10,
@@ -72,17 +72,16 @@
       "points_per_game": 0.4
     },
     "All": {
-      "gp": 28,
+      "gp": 29,
       "goals": 9,
       "assists": 1,
       "points": 10,
-      "points_per_game": 0.36
+      "points_per_game": 0.34
     }
   },
   "trend": {
     "sparkline": [
       0,
-      0,
       1,
       0,
       0,
@@ -90,25 +89,26 @@
       0,
       0,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.2,
+      "value": -0.3,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 28,
+      "gp": 29,
       "goals": 9,
       "assists": 1,
       "points": 10,
-      "points_per_game": 0.36,
-      "division_avg_ppg": 0.7,
-      "pct": 24.4
+      "points_per_game": 0.34,
+      "division_avg_ppg": 0.71,
+      "pct": 22.7
     }
   ],
   "seasons": [
@@ -139,14 +139,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 10,
+      "gp": 11,
       "points": 3,
       "goals": 2,
       "assists": 1,
       "teams": [
         "Puckaneers (Adult D1)"
       ],
-      "points_per_game": 0.3
+      "points_per_game": 0.27
     }
   ],
   "stints": [
@@ -162,24 +162,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 10,
+      "gp": 11,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 6,
-      "points_per_game": 0.3,
+      "points_per_game": 0.27,
       "rank": {
-        "pct": 5.9,
-        "rank": 88,
-        "of": 95,
-        "division_avg_ppg": 0.8,
+        "pct": 3.1,
+        "rank": 94,
+        "of": 97,
+        "division_avg_ppg": 0.81,
         "peers": "all skaters"
       },
       "first_date": "2026-09-17",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-16",
       "graded": true,
-      "rung": 0.59,
-      "weight": 10.0
+      "rung": 0.55,
+      "weight": 11.0
     },
     {
       "team": "Puckaneers",
@@ -210,7 +210,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 1.15,
-      "weight": 9.03
+      "weight": 9.0
     },
     {
       "team": "Puckaneers",
@@ -241,7 +241,7 @@
       "last_date": "2026-02-05",
       "graded": true,
       "rung": 0.3,
-      "weight": 5.95
+      "weight": 5.94
     }
   ],
   "log": [
@@ -664,6 +664,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-16",
+      "game_id": 9151,
+      "team": "Puckaneers",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -675,16 +690,16 @@
   ],
   "tenure": {
     "first_date": "2025-10-19",
-    "last_date": "2026-12-13",
-    "days": 420,
+    "last_date": "2026-12-16",
+    "days": 423,
     "seasons": 3
   },
   "league_mix": {
-    "games": 28,
+    "games": 29,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 28
+      "BH Adult": 29
     }
   },
   "vs_us": {
@@ -776,11 +791,11 @@
     "game_winners": 2
   },
   "wowy": {
-    "with_diff": -0.61,
+    "with_diff": -0.9,
     "without_diff": 0.91,
-    "with_gp": 28,
+    "with_gp": 29,
     "without_gp": 11,
-    "swing": -1.52
+    "swing": -1.81
   },
   "plus_minus": {
     "plus": 1,
