@@ -749,11 +749,21 @@ back and appended after the fixed batch, and carry explicit `start`/`end` that `
 verbatim. Keying them by `cid` rather than by position is what keeps the by-position rule above
 intact when the user adds or deletes their own clips mid-review.
 
-Two traps in the review page, both already paid for:
+Three traps in the review page, all already paid for:
 - The store keys decisions by position (`idx`). **Append new clips, never interleave them** — an
   insert in time order silently reattaches already-made decisions to the wrong clips.
 - Em-dashes in captions get mangled passing through Windows argv into the filter graph. Normalise
   them to hyphens before encoding. Colons inside `drawtext` must be escaped (`escDraw` does it).
+- **A clip window can drift off its own anchor, and nothing in the page says so.** On load the page
+  restores `start`/`end` from the stored doc onto whatever row now sits at that `idx`, and the
+  trim nudges move `c.s`/`c.e` with no bound tying them to `c.anchor`. On game 9147 the doc at
+  `clips/9147-29` came back with `anchor 3731.7` but `start 3109.7 / end 3126.7` — a 622 s gap,
+  `pre 622 / post -605` — so the row's label read `3rd period, 62:11` while the player cut 51:50.
+  Five more rows on that game sat a few seconds off their anchors from ordinary trimming, which is
+  legitimate; the 622 s one is not reproducible from any nudge. **So validate on export**: a chance
+  row whose window does not contain its anchor is a flag, not a fact. Print
+  `start <= anchor <= end` per row and resolve every violation with the user before cutting —
+  which window they actually watched is the thing their Keep refers to, and only they know it.
 
 ### Candidate "high danger chances" — what works and what does not
 
