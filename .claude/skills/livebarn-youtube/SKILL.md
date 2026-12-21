@@ -87,6 +87,33 @@ Quote every path — game folders usually contain spaces.
    - First run needs `%LOCALAPPDATA%\livebarn-youtube\secrets\client_secret.json` (see setup below) and opens a browser for Google sign-in once; the token is cached next to it as `token.json`. Credentials deliberately live outside the skill/repo folder.
    - Print the `https://youtu.be/<id>` link back. YouTube's own processing of a 1080p/1440p upload takes a while — HD renditions appear some minutes after the upload finishes.
 
+8. **Highlights — this is part of the job, not an extra.** A game is not finished at `update`.
+   The user wants the reel every time, so do not wait to be asked and do not ask whether they
+   want one; the only things worth asking are the clip list and the title. Full detail in
+   *Highlight reels, and the human approval step* below — this is the running order:
+
+   a. **Measure the pano→master offset. Never infer it.** `pano_clock.py offset` cross-correlates
+      the audio envelopes; trust only `STRONG` (peak/median > 20). Filename timestamps get both
+      the size and the sign wrong. When the rink's audio is dead there is nothing to correlate:
+      fall back to reading one clock value in both feeds and differencing them (±1 s, which the
+      20 s lead-in absorbs). Write the arithmetic down — on game 9703 it was
+      `master_t = pano_t - 336`, from `tape_t = pano_t + 7` and a cut starting at 5:43.
+   b. **`chance_scan.py` on the panoramic feed**, with `--periods` given explicitly (the masks
+      must not overlap) and `--us home|away` set correctly — `--us` defaults to `away` and
+      silently inverts the whole analysis while still printing a plausible agreement line.
+   c. **Build the review artifact and hand it over.** Anchored goals and penalties first, then
+      the candidates in their own batch, labelled as candidates with the hit rate stated.
+   d. **Wait for the user's decisions, then export and validate them.** Every kept row must
+      satisfy `start <= anchor <= end`; resolve each violation with the user before cutting.
+   e. **Cut with `highlights --clips`, verify per-stream, then upload with
+      `--playlist none --no-link`** and a description carrying no `Game #` marker. Pick the
+      reel's playlist explicitly — with no `Game #` token `upload` cannot route by franchise
+      and will quietly drop the reel in the default playlist. `playlist-move.mjs` fixes one
+      that landed wrong.
+
+   The reel is a separate deliverable from the master: different video, different playlist, and
+   it must never enter the game-film playlist (see *Keep the reel OUT of the game-film playlist*).
+
 ## Title + description from the stats repo (and re-syncing after corrections)
 
 The team's stats live in `C:\Users\alban\code\mid-ice-crisis-stats` (see its README). Two commands turn that data into the video's text and keep it current:
@@ -111,7 +138,7 @@ The team's stats live in `C:\Users\alban\code\mid-ice-crisis-stats` (see its REA
 
 **After a stat correction or new +/- tags** (the repo's GitHub workflows commit those): run `describe` (pulls) then `update`. That is the whole loop. Use `--no-pull` only when offline.
 
-Typical new-game flow: build → `describe --game <id>` → upload (`--title-file youtube-title.txt --desc-file youtube-description.txt`) → **`link <videoId>`** → **`film <videoId> <master.mp4>`** → `refresh --wait` → **key the anchors** (goals: the box score's on-ice tag form, with the video time in `mm:ss`; penalties: hand-edit `by_penalty` in `data/film_anchors/<id>.json`) — see *Exact goal + penalty times* for how the times are actually derived → `describe` again → `update` → `refresh`. The last four steps are what put the `▶` stamps and the YouTube chapter list into the description; skip them and the video is published without chapters, since `film`'s own timings are estimates and are never published (see *Goal and penalty deep links* above). The game id is in `data/derived/games_index.json` (`game_id`, `iso_date`); the video id comes back from `upload`. If you uploaded with a hand-written description instead, follow with `describe` → `update`, then `link`.
+Typical new-game flow: build → `describe --game <id>` → upload (`--title-file youtube-title.txt --desc-file youtube-description.txt`) → **`link <videoId>`** → **`film <videoId> <master.mp4>`** → `refresh --wait` → **key the anchors** (goals: the box score's on-ice tag form, with the video time in `mm:ss`; penalties: hand-edit `by_penalty` in `data/film_anchors/<id>.json`) — see *Exact goal + penalty times* for how the times are actually derived → `describe` again → `update` → `refresh`. The last four steps are what put the `▶` stamps and the YouTube chapter list into the description; skip them and the video is published without chapters, since `film`'s own timings are estimates and are never published (see *Goal and penalty deep links* above). Then the **highlights pass** (step 8): offset → `chance_scan` → review artifact → user's decisions → `highlights --clips` → upload off-playlist. A game is not done until the reel is out. The game id is in `data/derived/games_index.json` (`game_id`, `iso_date`); the video id comes back from `upload`. If you uploaded with a hand-written description instead, follow with `describe` → `update`, then `link`.
 
 ## Linking the video to the dashboard and timestamping the goals (laptop-side, since Sep 2026)
 
