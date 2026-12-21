@@ -880,6 +880,25 @@ before concluding the quiet stretches were quiet. The re-run is seconds once `--
 recall costs the user one keypress per dud, which is the trade the review page was built for; on 9693
 `--pct 80` took 10 candidates to 32, with 4 of them in the first period that the strict run had none of.
 
+**`--pct` is the wrong knob for short events; `--smooth` is the one that gates them.** The signal is
+smoothed with a moving average of `--smooth` seconds (default 4.0) *before* it is compared to the
+threshold, and only then must a run last `--min-hold` seconds (default 4.0). So a 2-3 second burst at
+the net is averaged down toward the baseline and discarded **at any `--pct` whatsoever** -- dropping
+the percentile cannot recover it, because the peak it would need to clear the bar no longer exists.
+This is exactly the shape of a rush that ends in one save: bodies arrive at the net and are gone.
+**The detector has no rush criterion at all** -- it measures sustained crowding in the attacking net
+zone and nothing else. "Rush" is only a manual kind in *Find your own*, a label the user applies to
+clips they mark themselves; nothing proposes one. When the user asks why rushes are missing, say
+that, rather than offering a lower threshold.
+To reach them, shorten the window and the hold together: `--pct 85 --smooth 2.0 --min-hold 2.0`.
+On 9703 that moved the threshold 0.482 -> 0.352 and produced 20 candidates that were not already
+reviewed, **6 of them under a 4 s hold and therefore unreachable by the first pass at any
+percentile**, plus the first candidate anywhere in a scoreless opening period. Re-runs are seconds
+once `--cache` exists, since the cache holds the per-column samples and both knobs are applied after
+it. Dedupe a re-scan against every window the user has already seen (20 s) and around the known goals
+(30 s), and **append the survivors as a new batch** -- the review store keys fixed clips by position,
+so appending is what keeps earlier decisions attached to the right clips.
+
 **The bigger cause of clustering is coverage, not the threshold: ~24% of the game cannot score
 at all.** `chance_scan.py` only evaluates a window around the *anchored events* in each period
 (`min(ts) - 300` to `max(ts) + 300`). Everything outside those windows is left at `sig = 0` and can
