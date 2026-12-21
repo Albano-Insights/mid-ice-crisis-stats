@@ -1,0 +1,11 @@
+{
+  "goals": {},
+  "by_goal": [
+    { "team": "home", "period": "2", "time": "12:35", "video_t": 1510 },
+    { "team": "home", "period": "2", "time": "8:07",  "video_t": 1927 },
+    { "team": "home", "period": "3", "time": "10:22", "video_t": 3078 },
+    { "team": "home", "period": "3", "time": "19.1",  "video_t": 3887 }
+  ],
+  "by_penalty": [],
+  "_note": "Goal anchors read from the pano scoreboard clock freezes, not from film_sync. pano_t -> master_t = pano_t - 336 (tape_t = pano_t + 7, cut started at 5:43 = 343 s). Freezes observed: 12:35 held pano 1850-1880, 8:07 held ~2263-2285, 10:22 held pano 3420-3450, 19.1 held pano 4230-4260. film_sync's own estimates for this game were wrong by up to 29 minutes (it placed the 19.1 goal at 2145 against a measured 3887) while reporting order_matches_scoresheet: true and 4/4 matched -- board seen in only 178/807 samples."
+}
