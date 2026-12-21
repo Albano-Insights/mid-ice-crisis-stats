@@ -120,6 +120,20 @@ YouTube bot-blocks GitHub's runner: the nightly scrape gets an empty description
 - **Both of these commit data and push it, and both refuse to run on anything but the default branch.** The refresh workflow only ever runs against `main`, so data pushed from a feature branch never reaches the dashboard — while the commit *and* the push both report success and nothing warns. On 2026-10-23 the film sync for game 8908 went to `lowdown-headline` purely because that branch was checked out, and it only surfaced by reading the refresh logs and noticing the mapping was still empty. `film` checks before it analyses, since that takes minutes. Override with `--any-branch`, or keep it local with `--no-push`.
 - `node $LB link <videoId>` — reads the description (must contain `Game #<id>`, which `describe` writes) and duration via the Data API, writes `data/raw/youtube/<id>.json` + `data/raw/film/durations.json`, pushes. This is what makes the box score's ▶ button point at the video.
 - `node $LB film <videoId> "<game folder>\<name>_youtube.mp4"` — runs the repo's `scripts/film_sync.py` on the local master (`--local-file`), i.e. the scoreboard analysis that estimates a video time for every goal (`method: "estimate"`, each backed off by `EST_LEAD_IN_S = 75`). Prints each goal's video time; commits `data/raw/film/<id>.json` + `data/derived/film_sync.json`; pushes. **Sanity-check the output**: goal times must be in game order and minutes apart — if the board was "seen" in fewer than ~20% of samples or the times are bunched together, the rink's scoreboard probably has no template yet: crop one into `data/film/templates/<rink>.png` with a `<rink>.json` giving `score_boxes` (fractions of the crop where the two red score digits sit) and `min_match`, then re-run. Existing: `seatgeek_rink`, `south_rink` (Baptist Health IcePlex). These estimates drive the dashboard's ▶ button only; they are **not** published as description links or chapters (see *Goal and penalty deep links* above) — that needs hand-keyed anchors from the clock-freeze procedure below.
+
+  **`matched`, `total` and `order_matches_scoresheet` cannot see the failure that actually
+  happens.** On game 9703 `film` reported `4/4 goals linked` and `order_matches_scoresheet: true`
+  and was wrong on every goal — it put the 3rd-period `19.1` goal at 2145 s in a 4037 s master,
+  29 minutes early, with 31 minutes of hockey still to come after it. The sequence was internally
+  consistent (ascending, correctly spaced relative to each other) and absolutely misplaced, so
+  every ordering check passed. The board was seen in 178/807 samples — 22%, just over the ~20%
+  bar above, which is therefore not a safe floor.
+  **So check the estimates against the clock, not against each other.** The cheapest test is the
+  last goal: take its scoresheet time, which is a countdown, and confirm it sits that far from the
+  end of the master. A goal at `19.1` belongs within a minute of the final horn; anywhere else and
+  the whole set is shifted. Two frame grabs settle it — the ice at the claimed time versus the ice
+  near the end. When the estimates are wrong the fix is not to re-run `film`: hand-key the anchors
+  from the clock freezes, which is the only method that has ever placed a goal accurately here.
 - Then `refresh --wait` publishes both. Needs Python 3.12 with `pip install -r requirements-film.txt` (python.org installer; `winget` is not on this laptop) — `film` finds it under `%LOCALAPPDATA%\Programs\Python`.
 
 ### Three silent failures, fixed 2026-12-13 — and the check that catches the next one
