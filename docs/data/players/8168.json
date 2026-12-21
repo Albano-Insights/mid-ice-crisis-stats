@@ -3,37 +3,37 @@
   "name": "Gonzalo De La Cuba",
   "is_ours": true,
   "caliber": {
-    "score": 0.73,
+    "score": 0.71,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 20,
+    "graded_gp": 21,
     "graded_stints": 2,
     "confidence": "medium",
-    "base_score": 0.8,
+    "base_score": 0.76,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": -0.062,
+    "wowy_adjustment": -0.047,
     "wowy": {
-      "with_diff": 1.5,
+      "with_diff": 1.62,
       "without_diff": 2.0,
-      "with_gp": 20,
+      "with_gp": 21,
       "without_gp": 3,
-      "swing": -0.5
+      "swing": -0.38
     },
     "trajectory": {
       "recent": 1.01,
-      "earlier": 0.6,
-      "delta": 0.41,
+      "earlier": 0.55,
+      "delta": 0.46,
       "direction": "rising"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.52,
+    "gap": -0.54,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (medium confidence): 0.35 P/GP in D (29th pct over 20 GP). Adjustments: -0.06 with-vs-without (+1.50 goal diff/game dressed vs +2.00 without). Trajectory: rising (0.60 \u2192 1.01). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (medium confidence): 0.33 P/GP in D (26th pct over 21 GP). Adjustments: -0.05 with-vs-without (+1.62 goal diff/game dressed vs +2.00 without). Trajectory: rising (0.55 \u2192 1.01). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Mid Ice Crisis",
@@ -52,10 +52,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 1,
+      "goals": 0,
       "assists": 0,
-      "points": 1,
-      "points_per_game": 0.2
+      "points": 0,
+      "points_per_game": 0.0
     },
     "L10": {
       "gp": 10,
@@ -72,16 +72,15 @@
       "points_per_game": 0.35
     },
     "All": {
-      "gp": 20,
+      "gp": 21,
       "goals": 3,
       "assists": 4,
       "points": 7,
-      "points_per_game": 0.35
+      "points_per_game": 0.33
     }
   },
   "trend": {
     "sparkline": [
-      0,
       0,
       0,
       2,
@@ -90,25 +89,26 @@
       0,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,9.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.2,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.7,
+      "label": "-0.70/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 20,
+      "gp": 21,
       "goals": 3,
       "assists": 4,
       "points": 7,
-      "points_per_game": 0.35,
-      "division_avg_ppg": 0.67,
-      "pct": 28.6
+      "points_per_game": 0.33,
+      "division_avg_ppg": 0.66,
+      "pct": 25.7
     }
   ],
   "seasons": [
@@ -127,14 +127,14 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 10,
+      "gp": 11,
       "points": 3,
       "goals": 2,
       "assists": 1,
       "teams": [
         "Mid Ice Crisis (Adult D1)"
       ],
-      "points_per_game": 0.3
+      "points_per_game": 0.27
     }
   ],
   "stints": [
@@ -150,24 +150,24 @@
         "label": "D1"
       },
       "is_us": true,
-      "gp": 10,
+      "gp": 11,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 2,
-      "points_per_game": 0.3,
+      "points_per_game": 0.27,
       "rank": {
-        "pct": 6.8,
-        "rank": 90,
+        "pct": 3.1,
+        "rank": 94,
         "of": 97,
-        "division_avg_ppg": 0.81,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-17",
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 0.6,
-      "weight": 10.0
+      "rung": 0.55,
+      "weight": 11.0
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -198,7 +198,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 1.01,
-      "weight": 9.13
+      "weight": 8.97
     }
   ],
   "log": [
@@ -501,6 +501,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9703,
+      "team": "Mid Ice Crisis",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": true,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": "F",
@@ -514,16 +529,16 @@
   ],
   "tenure": {
     "first_date": "2026-06-21",
-    "last_date": "2026-12-01",
-    "days": 163,
+    "last_date": "2026-12-20",
+    "days": 182,
     "seasons": 2
   },
   "league_mix": {
-    "games": 20,
+    "games": 21,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 20
+      "BH Adult": 21
     }
   },
   "vs_us": null,
@@ -539,11 +554,11 @@
     "game_winners": 2
   },
   "wowy": {
-    "with_diff": 1.5,
+    "with_diff": 1.62,
     "without_diff": 2.0,
-    "with_gp": 20,
+    "with_gp": 21,
     "without_gp": 3,
-    "swing": -0.5
+    "swing": -0.38
   },
   "plus_minus": {
     "plus": 13,

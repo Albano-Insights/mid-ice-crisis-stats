@@ -3,32 +3,37 @@
   "name": "Doniyor Sattarov",
   "is_ours": false,
   "caliber": {
-    "score": 0.92,
+    "score": 0.99,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 8,
+    "graded_gp": 9,
     "graded_stints": 2,
     "confidence": "low",
-    "base_score": 1.07,
+    "base_score": 1.01,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": -0.156,
+    "wowy_adjustment": -0.025,
     "wowy": {
-      "with_diff": -3.25,
+      "with_diff": -2.2,
       "without_diff": -2.0,
-      "with_gp": 4,
+      "with_gp": 5,
       "without_gp": 5,
-      "swing": -1.25
+      "swing": -0.2
     },
-    "trajectory": null
+    "trajectory": {
+      "recent": 0.84,
+      "earlier": 1.15,
+      "delta": -0.31,
+      "direction": "fading"
+    }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.33,
+    "gap": -0.26,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (low confidence): 0.62 P/GP in D (55th pct over 8 GP). Adjustments: -0.16 with-vs-without (-3.25 goal diff/game dressed vs -2.00 without). Right where the numbers say they belong.",
+  "verdict": "Solid D (low confidence): 0.56 P/GP in D (49th pct over 9 GP). Adjustments: -0.03 with-vs-without (-2.20 goal diff/game dressed vs -2.00 without). Trajectory: fading (1.15 \u2192 0.84). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Florida Freeze",
@@ -64,25 +69,25 @@
       "points_per_game": 0.2
     },
     "L10": {
-      "gp": 8,
+      "gp": 9,
       "goals": 3,
       "assists": 2,
       "points": 5,
-      "points_per_game": 0.62
+      "points_per_game": 0.56
     },
     "L20": {
-      "gp": 8,
+      "gp": 9,
       "goals": 3,
       "assists": 2,
       "points": 5,
-      "points_per_game": 0.62
+      "points_per_game": 0.56
     },
     "All": {
-      "gp": 8,
+      "gp": 9,
       "goals": 3,
       "assists": 2,
       "points": 5,
-      "points_per_game": 0.62
+      "points_per_game": 0.56
     }
   },
   "trend": {
@@ -94,32 +99,33 @@
       1,
       0,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 8.6,11.3 L 17.1,2.0 L 25.7,16.0 L 34.3,11.3 L 42.9,16.0 L 51.4,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,11.3 L 15.0,2.0 L 22.5,16.0 L 30.0,11.3 L 37.5,16.0 L 45.0,16.0 L 52.5,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
-      "value": -0.938,
-      "label": "-0.94/gm"
+      "value": -0.988,
+      "label": "-0.99/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 8,
+      "gp": 9,
       "goals": 3,
       "assists": 2,
       "points": 5,
-      "points_per_game": 0.62,
+      "points_per_game": 0.56,
       "division_avg_ppg": 0.74,
-      "pct": 54.9
+      "pct": 48.8
     }
   ],
   "seasons": [
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-20",
-      "gp": 8,
+      "gp": 9,
       "points": 5,
       "goals": 3,
       "assists": 2,
@@ -127,7 +133,7 @@
         "Florida Freeze (Adult D2)",
         "Night Raiders (Adult D1)"
       ],
-      "points_per_game": 0.62
+      "points_per_game": 0.56
     }
   ],
   "stints": [
@@ -150,8 +156,8 @@
       "pims": 0,
       "points_per_game": 0.5,
       "rank": {
-        "pct": 54.6,
-        "rank": 34,
+        "pct": 55.9,
+        "rank": 32,
         "of": 77,
         "division_avg_ppg": 0.67,
         "peers": "all skaters"
@@ -159,8 +165,8 @@
       "first_date": "2026-09-24",
       "last_date": "2026-12-06",
       "graded": true,
-      "rung": 0.82,
-      "weight": 4.0
+      "rung": 0.84,
+      "weight": 3.95
     },
     {
       "team": "Night Raiders",
@@ -174,24 +180,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 4,
+      "gp": 5,
       "goals": 2,
       "assists": 1,
       "points": 3,
       "pims": 0,
-      "points_per_game": 0.75,
+      "points_per_game": 0.6,
       "rank": {
-        "pct": 55.2,
-        "rank": 43,
+        "pct": 43.2,
+        "rank": 52,
         "of": 97,
-        "division_avg_ppg": 0.81,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 1.33,
-      "weight": 4.0
+      "rung": 1.15,
+      "weight": 5.0
     }
   ],
   "log": [
@@ -314,6 +320,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9706,
+      "team": "Night Raiders",
+      "opponent": "PB Hooker$ D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -327,16 +348,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-20",
-    "last_date": "2026-12-06",
-    "days": 77,
+    "last_date": "2026-12-20",
+    "days": 91,
     "seasons": 1
   },
   "league_mix": {
-    "games": 8,
+    "games": 9,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 8
+      "BH Adult": 9
     }
   },
   "vs_us": null,
@@ -352,11 +373,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": -3.25,
+    "with_diff": -2.2,
     "without_diff": -2.0,
-    "with_gp": 4,
+    "with_gp": 5,
     "without_gp": 5,
-    "swing": -1.25
+    "swing": -0.2
   },
   "plus_minus": null,
   "division_teams_now": [

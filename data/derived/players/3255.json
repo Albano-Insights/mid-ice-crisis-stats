@@ -3,23 +3,23 @@
   "name": "Ari Rosenberg",
   "is_ours": false,
   "caliber": {
-    "score": 2.13,
+    "score": 2.38,
     "tier": "C3",
-    "descriptor": "Solid",
-    "label": "Solid C3",
+    "descriptor": "Top-end",
+    "label": "Top-end C3",
     "graded_gp": 42,
     "graded_stints": 5,
     "confidence": "high",
     "base_score": 1.83,
     "persistence_bonus": 0.3,
     "seasons_at_top_tier": 4,
-    "wowy_adjustment": null,
+    "wowy_adjustment": 0.25,
     "wowy": {
       "with_diff": 2.62,
-      "without_diff": null,
+      "without_diff": -1.0,
       "with_gp": 8,
-      "without_gp": 2,
-      "swing": null
+      "without_gp": 3,
+      "swing": 3.62
     },
     "trajectory": {
       "recent": 1.77,
@@ -30,10 +30,10 @@
   },
   "fit": {
     "direction": "above",
-    "gap": 0.88,
+    "gap": 1.13,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Solid C3 (high confidence): 0.76 P/GP in C3 (63rd pct over 34 GP); 0.88 P/GP in D (71st pct over 8 GP). Adjustments: +0.30 for 4 seasons kept at their top level. Producing above this division -- a candidate to play up.",
+  "verdict": "Top-end C3 (high confidence): 0.76 P/GP in C3 (63rd pct over 34 GP); 0.88 P/GP in D (71st pct over 8 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.25 with-vs-without (+2.62 goal diff/game dressed vs -1.00 without). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -107,7 +107,7 @@
       "assists": 3,
       "points": 7,
       "points_per_game": 0.88,
-      "division_avg_ppg": 0.81,
+      "division_avg_ppg": 0.79,
       "pct": 70.8
     },
     {
@@ -206,7 +206,7 @@
         "pct": 70.8,
         "rank": 29,
         "of": 97,
-        "division_avg_ppg": 0.81,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-10-10",
@@ -1030,10 +1030,10 @@
   },
   "wowy": {
     "with_diff": 2.62,
-    "without_diff": null,
+    "without_diff": -1.0,
     "with_gp": 8,
-    "without_gp": 2,
-    "swing": null
+    "without_gp": 3,
+    "swing": 3.62
   },
   "plus_minus": null,
   "division_teams_now": [

@@ -3,14 +3,14 @@
   "name": "Jack Horton",
   "is_ours": true,
   "caliber": {
-    "score": 2.54,
+    "score": 2.56,
     "tier": "C2",
     "descriptor": "Entry-level",
     "label": "Entry-level C2",
-    "graded_gp": 48,
+    "graded_gp": 49,
     "graded_stints": 10,
     "confidence": "high",
-    "base_score": 2.54,
+    "base_score": 2.56,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
@@ -22,18 +22,18 @@
       "swing": null
     },
     "trajectory": {
-      "recent": 2.35,
-      "earlier": 2.64,
-      "delta": -0.29,
-      "direction": "fading"
+      "recent": 2.51,
+      "earlier": 2.52,
+      "delta": -0.02,
+      "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.46,
+    "gap": -0.44,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C2 (high confidence): 0.67 P/GP in C2 (39th pct over 21 GP); 1.20 P/GP in C3 (78th pct over 30 GP). Trajectory: fading (2.64 \u2192 2.35). Right where the numbers say they belong.",
+  "verdict": "Entry-level C2 (high confidence): 0.67 P/GP in C2 (39th pct over 21 GP); 1.26 P/GP in C3 (80th pct over 31 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Globo Gym King Cobras C3",
@@ -63,36 +63,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 4,
-      "assists": 0,
-      "points": 4,
-      "points_per_game": 0.8
+      "goals": 3,
+      "assists": 2,
+      "points": 5,
+      "points_per_game": 1.0
     },
     "L10": {
       "gp": 10,
-      "goals": 8,
-      "assists": 7,
-      "points": 15,
-      "points_per_game": 1.5
+      "goals": 7,
+      "assists": 9,
+      "points": 16,
+      "points_per_game": 1.6
     },
     "L20": {
       "gp": 20,
-      "goals": 13,
-      "assists": 8,
-      "points": 21,
-      "points_per_game": 1.05
+      "goals": 14,
+      "assists": 10,
+      "points": 24,
+      "points_per_game": 1.2
     },
     "All": {
-      "gp": 65,
-      "goals": 38,
-      "assists": 17,
-      "points": 55,
-      "points_per_game": 0.85
+      "gp": 66,
+      "goals": 39,
+      "assists": 19,
+      "points": 58,
+      "points_per_game": 0.88
     }
   },
   "trend": {
     "sparkline": [
-      2,
       1,
       2,
       3,
@@ -101,13 +100,14 @@
       0,
       0,
       2,
-      0
+      0,
+      3
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,6.7 L 6.7,11.3 L 13.3,6.7 L 20.0,2.0 L 26.7,2.0 L 33.3,6.7 L 40.0,16.0 L 46.7,16.0 L 53.3,6.7 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,6.7 L 13.3,2.0 L 20.0,2.0 L 26.7,6.7 L 33.3,16.0 L 40.0,16.0 L 46.7,6.7 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
-      "value": -1.4,
-      "label": "-1.40/gm"
+      "value": -1.25,
+      "label": "-1.25/gm"
     }
   },
   "levels": [
@@ -123,13 +123,13 @@
     },
     {
       "tier": "C3",
-      "gp": 30,
-      "goals": 27,
-      "assists": 9,
-      "points": 36,
-      "points_per_game": 1.2,
+      "gp": 31,
+      "goals": 28,
+      "assists": 11,
+      "points": 39,
+      "points_per_game": 1.26,
       "division_avg_ppg": 0.8,
-      "pct": 78.5
+      "pct": 80.0
     },
     {
       "tier": "C2",
@@ -248,15 +248,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-28",
-      "gp": 12,
-      "points": 18,
-      "goals": 10,
-      "assists": 8,
+      "gp": 13,
+      "points": 21,
+      "goals": 11,
+      "assists": 10,
       "teams": [
         "Globo Gym King Cobras C3 (Adult C3 Upper)",
         "Globo Gym King Cobras C2 (Adult C2)"
       ],
-      "points_per_game": 1.5
+      "points_per_game": 1.62
     }
   ],
   "stints": [
@@ -272,24 +272,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 5,
-      "goals": 6,
-      "assists": 3,
-      "points": 9,
+      "gp": 6,
+      "goals": 7,
+      "assists": 5,
+      "points": 12,
       "pims": 0,
-      "points_per_game": 1.8,
+      "points_per_game": 2.0,
       "rank": {
-        "pct": 89.3,
-        "rank": 10,
-        "of": 90,
-        "division_avg_ppg": 0.81,
+        "pct": 94.4,
+        "rank": 5,
+        "of": 91,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-10-04",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 2.84,
-      "weight": 5.0
+      "rung": 2.92,
+      "weight": 6.0
     },
     {
       "team": "Globo Gym King Cobras C2",
@@ -320,7 +320,7 @@
       "last_date": "2026-12-14",
       "graded": true,
       "rung": 3.27,
-      "weight": 7.0
+      "weight": 6.96
     },
     {
       "team": "Globo Gym King Cobras C2",
@@ -351,7 +351,7 @@
       "last_date": "2026-08-03",
       "graded": true,
       "rung": 2.49,
-      "weight": 2.64
+      "weight": 2.63
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -382,7 +382,7 @@
       "last_date": "2026-07-30",
       "graded": true,
       "rung": 1.56,
-      "weight": 2.63
+      "weight": 2.62
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -482,7 +482,7 @@
       "last_date": "2026-04-13",
       "graded": true,
       "rung": 2.0,
-      "weight": 3.17
+      "weight": 3.15
     },
     {
       "team": "Globo Gym King Cobras C2",
@@ -513,7 +513,7 @@
       "last_date": "2026-01-05",
       "graded": true,
       "rung": 2.83,
-      "weight": 2.17
+      "weight": 2.15
     },
     {
       "team": "Ice Dogs C2",
@@ -563,7 +563,7 @@
       "last_date": "2026-02-04",
       "graded": true,
       "rung": 2.27,
-      "weight": 4.46
+      "weight": 4.43
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -594,7 +594,7 @@
       "last_date": "2025-09-03",
       "graded": true,
       "rung": 2.71,
-      "weight": 3.21
+      "weight": 3.19
     },
     {
       "team": "Globo Gym King Cobras C2",
@@ -625,7 +625,7 @@
       "last_date": "2025-08-11",
       "graded": true,
       "rung": 2.3,
-      "weight": 2.51
+      "weight": 2.5
     },
     {
       "team": "Ice Dogs C2",
@@ -675,7 +675,7 @@
       "last_date": "2025-05-22",
       "graded": true,
       "rung": 2.22,
-      "weight": 4.65
+      "weight": 4.63
     },
     {
       "team": "Ice Dogs C2",
@@ -1672,6 +1672,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9705,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Hockers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 2,
+      "pts": 3,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1687,16 +1702,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-29",
-    "last_date": "2026-12-14",
-    "days": 806,
+    "last_date": "2026-12-20",
+    "days": 812,
     "seasons": 9
   },
   "league_mix": {
-    "games": 65,
+    "games": 66,
     "our_league_pct": 82,
     "d_pct": 3,
     "by_league": {
-      "BH Adult": 53,
+      "BH Adult": 54,
       "Other / tournaments": 12
     }
   },

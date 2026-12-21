@@ -3,37 +3,37 @@
   "name": "Todd Steinberg",
   "is_ours": false,
   "caliber": {
-    "score": 0.72,
+    "score": 0.73,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 46,
+    "graded_gp": 48,
     "graded_stints": 4,
     "confidence": "high",
-    "base_score": 0.81,
+    "base_score": 0.82,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
-    "wowy_adjustment": -0.084,
+    "wowy_adjustment": -0.094,
     "wowy": {
-      "with_diff": -1.0,
+      "with_diff": -1.08,
       "without_diff": -0.33,
-      "with_gp": 35,
+      "with_gp": 36,
       "without_gp": 6,
-      "swing": -0.67
+      "swing": -0.75
     },
     "trajectory": {
-      "recent": 0.61,
-      "earlier": 1.3,
-      "delta": -0.69,
+      "recent": 0.63,
+      "earlier": 0.99,
+      "delta": -0.35,
       "direction": "fading"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.53,
+    "gap": -0.52,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.54 P/GP in D (36th pct over 46 GP). Adjustments: -0.08 with-vs-without (-1.00 goal diff/game dressed vs -0.33 without). Trajectory: fading (1.30 \u2192 0.61). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.56 P/GP in D (37th pct over 48 GP). Adjustments: -0.09 with-vs-without (-1.08 goal diff/game dressed vs -0.33 without). Trajectory: fading (0.99 \u2192 0.63). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -64,36 +64,34 @@
     "L5": {
       "gp": 5,
       "goals": 4,
-      "assists": 0,
-      "points": 4,
-      "points_per_game": 0.8
+      "assists": 2,
+      "points": 6,
+      "points_per_game": 1.2
     },
     "L10": {
       "gp": 10,
-      "goals": 8,
-      "assists": 1,
+      "goals": 7,
+      "assists": 2,
       "points": 9,
       "points_per_game": 0.9
     },
     "L20": {
       "gp": 20,
-      "goals": 13,
-      "assists": 6,
-      "points": 19,
-      "points_per_game": 0.95
+      "goals": 12,
+      "assists": 8,
+      "points": 20,
+      "points_per_game": 1.0
     },
     "All": {
-      "gp": 46,
+      "gp": 48,
       "goals": 18,
-      "assists": 7,
-      "points": 25,
-      "points_per_game": 0.54
+      "assists": 9,
+      "points": 27,
+      "points_per_game": 0.56
     }
   },
   "trend": {
     "sparkline": [
-      0,
-      2,
       0,
       2,
       1,
@@ -101,25 +99,27 @@
       0,
       0,
       0,
-      4
+      4,
+      2,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,16.0 L 20.0,9.0 L 26.7,12.5 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,12.5 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.2,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.65,
+      "label": "+0.65/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 46,
+      "gp": 48,
       "goals": 18,
-      "assists": 7,
-      "points": 25,
-      "points_per_game": 0.54,
+      "assists": 9,
+      "points": 27,
+      "points_per_game": 0.56,
       "division_avg_ppg": 0.7,
-      "pct": 36.2
+      "pct": 37.0
     }
   ],
   "seasons": [
@@ -150,10 +150,10 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 19,
-      "points": 18,
+      "gp": 21,
+      "points": 20,
       "goals": 12,
-      "assists": 6,
+      "assists": 8,
       "teams": [
         "Rink Ratz D1 (Adult D1)",
         "Rink Ratz D2 (Adult D2)"
@@ -174,24 +174,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 1,
       "assists": 1,
       "points": 2,
       "pims": 0,
-      "points_per_game": 0.25,
+      "points_per_game": 0.22,
       "rank": {
-        "pct": 2.1,
-        "rank": 95,
+        "pct": 1.0,
+        "rank": 96,
         "of": 97,
-        "division_avg_ppg": 0.81,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-10-10",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 0.53,
-      "weight": 7.98
+      "rung": 0.52,
+      "weight": 9.0
     },
     {
       "team": "Rink Ratz D2",
@@ -205,24 +205,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 11,
+      "gp": 12,
       "goals": 11,
-      "assists": 5,
-      "points": 16,
+      "assists": 7,
+      "points": 18,
       "pims": 4,
-      "points_per_game": 1.45,
+      "points_per_game": 1.5,
       "rank": {
-        "pct": 86.8,
-        "rank": 11,
+        "pct": 89.5,
+        "rank": 9,
         "of": 77,
         "division_avg_ppg": 0.67,
         "peers": "all skaters"
       },
       "first_date": "2026-09-17",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 1.3,
-      "weight": 11.0
+      "rung": 1.34,
+      "weight": 12.0
     },
     {
       "team": "Frozen Ratz",
@@ -253,7 +253,7 @@
       "last_date": "2026-05-30",
       "graded": true,
       "rung": 0.99,
-      "weight": 11.58
+      "weight": 11.53
     },
     {
       "team": "Frozen Ratz",
@@ -284,7 +284,7 @@
       "last_date": "2026-02-03",
       "graded": true,
       "rung": 0.25,
-      "weight": 9.63
+      "weight": 9.59
     }
   ],
   "log": [
@@ -977,6 +977,36 @@
       "assists": 0,
       "pts": 4,
       "pims": 2
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9701,
+      "team": "Rink Ratz D2",
+      "opponent": "The Regulars",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 2,
+      "pts": 2,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9703,
+      "team": "Rink Ratz D1",
+      "opponent": "Mid Ice Crisis",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -992,28 +1022,28 @@
   ],
   "tenure": {
     "first_date": "2025-10-09",
-    "last_date": "2026-12-16",
-    "days": 433,
+    "last_date": "2026-12-20",
+    "days": 437,
     "seasons": 3
   },
   "league_mix": {
-    "games": 46,
+    "games": 48,
     "our_league_pct": 100,
     "d_pct": 100,
     "by_league": {
-      "BH Adult": 46
+      "BH Adult": 48
     }
   },
   "vs_us": {
-    "gp": 4,
+    "gp": 5,
     "goals": 0,
     "assists": 1,
     "points": 1,
     "pims": 0,
-    "our_w": 1,
+    "our_w": 2,
     "our_l": 3,
     "our_t": 0,
-    "last_date": "2026-10-18",
+    "last_date": "2026-12-20",
     "games": [
       {
         "game_id": 4734,
@@ -1050,9 +1080,18 @@
         "assists": 0,
         "points": 0,
         "our_result": "L"
+      },
+      {
+        "game_id": 9703,
+        "date": "2026-12-20",
+        "season_label": "WFall 2026",
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
+        "our_result": "W"
       }
     ],
-    "points_per_game": 0.25
+    "points_per_game": 0.2
   },
   "situational": {
     "points_by_period": {
@@ -1066,11 +1105,11 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": -1.0,
+    "with_diff": -1.08,
     "without_diff": -0.33,
-    "with_gp": 35,
+    "with_gp": 36,
     "without_gp": 6,
-    "swing": -0.67
+    "swing": -0.75
   },
   "plus_minus": {
     "plus": 0,

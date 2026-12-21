@@ -3,16 +3,16 @@
   "name": "Alex Maxwell",
   "is_ours": false,
   "caliber": {
-    "score": 0.7,
+    "score": 0.4,
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 40,
-    "graded_stints": 3,
+    "graded_gp": 49,
+    "graded_stints": 4,
     "confidence": "high",
-    "base_score": 0.46,
-    "persistence_bonus": 0.3,
-    "seasons_at_top_tier": 3,
+    "base_score": 0.47,
+    "persistence_bonus": 0.0,
+    "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.068,
     "wowy": {
       "with_diff": -0.37,
@@ -25,24 +25,24 @@
   },
   "fit": {
     "direction": "below",
-    "gap": -0.55,
+    "gap": -2.85,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.14 P/GP in D (13th pct over 42 GP). Adjustments: +0.30 for 3 seasons kept at their top level; -0.07 with-vs-without (-0.37 goal diff/game dressed vs +0.17 without). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.14 P/GP in D (11th pct over 49 GP). Adjustments: -0.07 with-vs-without (-0.37 goal diff/game dressed vs +0.17 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
-      "team": "Puckaneers",
-      "level_label": "Adult D1",
-      "league_label": "BH Adult",
+      "team": "One More",
+      "level_label": "Adult C2 Upper",
+      "league_label": "ID Adult",
       "tier": {
-        "name": "D",
-        "rung": 1.25,
-        "label": "D1"
+        "name": "C2",
+        "rung": 3.25,
+        "label": "C2 Upper"
       },
       "is_us": false
     }
   ],
-  "latest_season_label": "WFall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
@@ -54,24 +54,24 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 2,
+      "goals": 1,
       "assists": 1,
-      "points": 3,
-      "points_per_game": 0.3
+      "points": 2,
+      "points_per_game": 0.2
     },
     "L20": {
       "gp": 20,
-      "goals": 4,
-      "assists": 2,
+      "goals": 3,
+      "assists": 3,
       "points": 6,
       "points_per_game": 0.3
     },
     "All": {
-      "gp": 42,
-      "goals": 4,
-      "assists": 2,
-      "points": 6,
-      "points_per_game": 0.14
+      "gp": 50,
+      "goals": 5,
+      "assists": 3,
+      "points": 8,
+      "points_per_game": 0.16
     }
   },
   "trend": {
@@ -79,31 +79,41 @@
       0,
       0,
       0,
+      0,
+      0,
       1,
       0,
       0,
-      2,
       0,
-      0,
-      0
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.2,
+      "value": 0.45,
       "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 42,
+      "gp": 49,
       "goals": 4,
-      "assists": 2,
-      "points": 6,
+      "assists": 3,
+      "points": 7,
       "points_per_game": 0.14,
-      "division_avg_ppg": 0.64,
-      "pct": 13.1
+      "division_avg_ppg": 0.67,
+      "pct": 10.7
+    },
+    {
+      "tier": "C2",
+      "gp": 1,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "points_per_game": 1.0,
+      "division_avg_ppg": null,
+      "pct": null
     }
   ],
   "seasons": [
@@ -146,17 +156,52 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 2,
-      "points": 0,
+      "gp": 9,
+      "points": 1,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "teams": [
         "Puckaneers (Adult D1)"
       ],
-      "points_per_game": 0.0
+      "points_per_game": 0.11
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-20",
+      "gp": 1,
+      "points": 1,
+      "goals": 1,
+      "assists": 0,
+      "teams": [
+        "One More (Adult C2 Upper)"
+      ],
+      "points_per_game": 1.0
     }
   ],
   "stints": [
+    {
+      "team": "One More",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C2 Upper",
+      "tier": {
+        "name": "C2",
+        "rung": 3.25,
+        "label": "C2 Upper"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "pims": 0,
+      "points_per_game": 1.0,
+      "rank": null,
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-20",
+      "graded": false
+    },
     {
       "team": "Puckaneers",
       "season_label": "WFall 2026",
@@ -169,16 +214,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 2,
+      "gp": 9,
       "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "pims": 0,
-      "points_per_game": 0.0,
-      "rank": null,
+      "assists": 1,
+      "points": 1,
+      "pims": 2,
+      "points_per_game": 0.11,
+      "rank": {
+        "pct": 0.0,
+        "rank": 97,
+        "of": 97,
+        "division_avg_ppg": 0.79,
+        "peers": "all skaters"
+      },
       "first_date": "2026-09-17",
-      "last_date": "2026-10-04",
-      "graded": false
+      "last_date": "2026-12-16",
+      "graded": true,
+      "rung": 0.5,
+      "weight": 8.97
     },
     {
       "team": "Puckaneers",
@@ -209,7 +262,7 @@
       "last_date": "2026-08-27",
       "graded": true,
       "rung": 0.92,
-      "weight": 10.61
+      "weight": 9.86
     },
     {
       "team": "PB Hooker$ D",
@@ -240,7 +293,7 @@
       "last_date": "2026-05-27",
       "graded": true,
       "rung": 0.28,
-      "weight": 12.37
+      "weight": 11.5
     },
     {
       "team": "Puckaneers",
@@ -271,7 +324,7 @@
       "last_date": "2026-02-05",
       "graded": true,
       "rung": 0.25,
-      "weight": 11.93
+      "weight": 11.09
     }
   ],
   "log": [
@@ -904,10 +957,131 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-10-22",
+      "game_id": 8912,
+      "team": "Puckaneers",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-10-24",
+      "game_id": 8921,
+      "team": "Puckaneers",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-11-05",
+      "game_id": 8978,
+      "team": "Puckaneers",
+      "opponent": "Broward Barracudas",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": 9068,
+      "team": "Puckaneers",
+      "opponent": "PB Hooker$ D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": 9101,
+      "team": "Puckaneers",
+      "opponent": "Fire Truck Club D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9689,
+      "team": "Puckaneers",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 2
+    },
+    {
+      "date": "2026-12-16",
+      "game_id": 9151,
+      "team": "Puckaneers",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9941,
+      "team": "One More",
+      "opponent": "Solar Bears",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C2 Upper",
+      "tier": "C2",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
   "teams": [
+    "One More",
     "PB Hooker$ D",
     "Puckaneers"
   ],
@@ -917,16 +1091,17 @@
   ],
   "tenure": {
     "first_date": "2025-10-05",
-    "last_date": "2026-10-04",
-    "days": 364,
-    "seasons": 4
+    "last_date": "2026-12-20",
+    "days": 441,
+    "seasons": 5
   },
   "league_mix": {
-    "games": 42,
-    "our_league_pct": 100,
-    "d_pct": 100,
+    "games": 50,
+    "our_league_pct": 98,
+    "d_pct": 98,
     "by_league": {
-      "BH Adult": 42
+      "BH Adult": 49,
+      "ID Adult": 1
     }
   },
   "vs_us": {

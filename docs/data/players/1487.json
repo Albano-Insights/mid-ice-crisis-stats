@@ -7,7 +7,7 @@
     "tier": "C2",
     "descriptor": "Entry-level",
     "label": "Entry-level C2",
-    "graded_gp": 187,
+    "graded_gp": 188,
     "graded_stints": 16,
     "confidence": "high",
     "base_score": 2.63,
@@ -22,9 +22,9 @@
       "swing": 0.66
     },
     "trajectory": {
-      "recent": 2.57,
-      "earlier": 2.67,
-      "delta": -0.1,
+      "recent": 2.63,
+      "earlier": 2.6,
+      "delta": 0.03,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.29,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C2 (high confidence): 0.92 P/GP in C2 (62nd pct over 86 GP); 1.35 P/GP in C3 (86th pct over 99 GP); 0.33 P/GP in D (11th pct over 3 GP). Adjustments: +0.08 with-vs-without (-2.67 goal diff/game dressed vs -3.33 without). Right where the numbers say they belong.",
+  "verdict": "Entry-level C2 (high confidence): 0.92 P/GP in C2 (62nd pct over 86 GP); 1.34 P/GP in C3 (86th pct over 100 GP); 0.33 P/GP in D (11th pct over 3 GP). Adjustments: +0.08 with-vs-without (-2.67 goal diff/game dressed vs -3.33 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -81,10 +81,10 @@
     },
     "L10": {
       "gp": 10,
-      "goals": 7,
+      "goals": 6,
       "assists": 4,
-      "points": 11,
-      "points_per_game": 1.1
+      "points": 10,
+      "points_per_game": 1.0
     },
     "L20": {
       "gp": 20,
@@ -94,16 +94,15 @@
       "points_per_game": 1.3
     },
     "All": {
-      "gp": 199,
+      "gp": 200,
       "goals": 120,
       "assists": 100,
       "points": 220,
-      "points_per_game": 1.11
+      "points_per_game": 1.1
     }
   },
   "trend": {
     "sparkline": [
-      1,
       0,
       0,
       1,
@@ -112,13 +111,14 @@
       1,
       0,
       2,
-      3
+      3,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,16.0 L 13.3,16.0 L 20.0,11.3 L 26.7,2.0 L 33.3,16.0 L 40.0,11.3 L 46.7,16.0 L 53.3,6.7 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,11.3 L 20.0,2.0 L 26.7,16.0 L 33.3,11.3 L 40.0,16.0 L 46.7,6.7 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.25,
-      "label": "steady"
+      "direction": "hot",
+      "value": 0.5,
+      "label": "+0.50/gm"
     }
   },
   "levels": [
@@ -134,13 +134,13 @@
     },
     {
       "tier": "C3",
-      "gp": 99,
+      "gp": 100,
       "goals": 71,
       "assists": 63,
       "points": 134,
-      "points_per_game": 1.35,
+      "points_per_game": 1.34,
       "division_avg_ppg": 0.76,
-      "pct": 86.0
+      "pct": 85.8
     },
     {
       "tier": "C2",
@@ -250,7 +250,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-14",
-      "gp": 28,
+      "gp": 29,
       "points": 40,
       "goals": 23,
       "assists": 17,
@@ -259,7 +259,7 @@
         "Lobos (Adult C3 Upper)",
         "BlackhawkTuas (Adult C2)"
       ],
-      "points_per_game": 1.43
+      "points_per_game": 1.38
     }
   ],
   "stints": [
@@ -285,14 +285,14 @@
         "pct": 81.0,
         "rank": 17,
         "of": 85,
-        "division_avg_ppg": 0.76,
+        "division_avg_ppg": 0.77,
         "peers": "all skaters"
       },
       "first_date": "2026-10-11",
       "last_date": "2026-12-14",
       "graded": true,
       "rung": 2.21,
-      "weight": 9.0
+      "weight": 8.95
     },
     {
       "team": "Lobos",
@@ -306,24 +306,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 3,
       "assists": 7,
       "points": 10,
       "pims": 0,
-      "points_per_game": 1.25,
+      "points_per_game": 1.11,
       "rank": {
-        "pct": 78.7,
-        "rank": 20,
-        "of": 90,
-        "division_avg_ppg": 0.81,
+        "pct": 77.8,
+        "rank": 21,
+        "of": 91,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-10-07",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 2.68,
-      "weight": 7.99
+      "rung": 2.67,
+      "weight": 9.0
     },
     {
       "team": "BlackhawkTuas",
@@ -354,7 +354,7 @@
       "last_date": "2026-12-14",
       "graded": true,
       "rung": 3.55,
-      "weight": 11.0
+      "weight": 10.94
     },
     {
       "team": "Wolves",
@@ -385,7 +385,7 @@
       "last_date": "2026-08-30",
       "graded": true,
       "rung": 2.77,
-      "weight": 9.04
+      "weight": 8.99
     },
     {
       "team": "Oathe HC C3",
@@ -416,7 +416,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 2.3,
-      "weight": 11.79
+      "weight": 11.72
     },
     {
       "team": "BlackhawkTuas",
@@ -447,7 +447,7 @@
       "last_date": "2026-08-24",
       "graded": true,
       "rung": 3.01,
-      "weight": 8.09
+      "weight": 8.05
     },
     {
       "team": "Wolves",
@@ -478,7 +478,7 @@
       "last_date": "2026-06-04",
       "graded": true,
       "rung": 2.33,
-      "weight": 12.49
+      "weight": 12.42
     },
     {
       "team": "BlackhawkTuas",
@@ -509,7 +509,7 @@
       "last_date": "2026-05-25",
       "graded": true,
       "rung": 2.79,
-      "weight": 9.9
+      "weight": 9.84
     },
     {
       "team": "Frozen Ratz",
@@ -540,7 +540,7 @@
       "last_date": "2026-01-21",
       "graded": true,
       "rung": 0.42,
-      "weight": 2.2
+      "weight": 2.19
     },
     {
       "team": "Hockers",
@@ -594,7 +594,7 @@
       "last_date": "2026-02-01",
       "graded": true,
       "rung": 2.33,
-      "weight": 10.37
+      "weight": 10.31
     },
     {
       "team": "BlackhawkTuas",
@@ -625,7 +625,7 @@
       "last_date": "2026-01-26",
       "graded": true,
       "rung": 3.12,
-      "weight": 9.58
+      "weight": 9.52
     },
     {
       "team": "BlackhawkTuas",
@@ -656,7 +656,7 @@
       "last_date": "2025-09-08",
       "graded": true,
       "rung": 2.95,
-      "weight": 9.03
+      "weight": 8.98
     },
     {
       "team": "Wolves",
@@ -687,7 +687,7 @@
       "last_date": "2025-09-10",
       "graded": true,
       "rung": 2.35,
-      "weight": 9.69
+      "weight": 9.64
     },
     {
       "team": "Ice Dogs D",
@@ -737,7 +737,7 @@
       "last_date": "2025-05-14",
       "graded": true,
       "rung": 2.26,
-      "weight": 8.08
+      "weight": 8.03
     },
     {
       "team": "BlackhawkTuas",
@@ -768,7 +768,7 @@
       "last_date": "2025-05-18",
       "graded": true,
       "rung": 2.42,
-      "weight": 8.11
+      "weight": 8.06
     },
     {
       "team": "Ice Dogs D",
@@ -818,7 +818,7 @@
       "last_date": "2025-01-06",
       "graded": true,
       "rung": 3.02,
-      "weight": 6.64
+      "weight": 6.61
     }
   ],
   "log": [
@@ -3806,6 +3806,21 @@
       "assists": 0,
       "pts": 3,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9704,
+      "team": "Lobos",
+      "opponent": "Broward Benders",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -3823,16 +3838,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-09",
-    "last_date": "2026-12-14",
-    "days": 826,
+    "last_date": "2026-12-20",
+    "days": 832,
     "seasons": 8
   },
   "league_mix": {
-    "games": 199,
+    "games": 200,
     "our_league_pct": 94,
     "d_pct": 2,
     "by_league": {
-      "BH Adult": 188,
+      "BH Adult": 189,
       "Other / tournaments": 11
     }
   },

@@ -3,37 +3,37 @@
   "name": "John Shortreed",
   "is_ours": true,
   "caliber": {
-    "score": 1.81,
+    "score": 1.83,
     "tier": "C3",
-    "descriptor": "Entry-level",
-    "label": "Entry-level C3",
-    "graded_gp": 25,
+    "descriptor": "Solid",
+    "label": "Solid C3",
+    "graded_gp": 26,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 1.56,
+    "base_score": 1.58,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.25,
     "wowy": {
-      "with_diff": 2.93,
+      "with_diff": 3.0,
       "without_diff": -1.0,
-      "with_gp": 15,
+      "with_gp": 16,
       "without_gp": 8,
-      "swing": 3.93
+      "swing": 4.0
     },
     "trajectory": {
-      "recent": 1.28,
-      "earlier": 1.92,
-      "delta": -0.64,
-      "direction": "fading"
+      "recent": 1.48,
+      "earlier": 1.7,
+      "delta": -0.22,
+      "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.31,
+    "gap": 0.33,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (medium confidence): 0.80 P/GP in D (59th pct over 15 GP); 1.10 P/GP in C4 (78th pct over 10 GP). Adjustments: +0.25 with-vs-without (+2.93 goal diff/game dressed vs -1.00 without). Trajectory: fading (1.92 \u2192 1.28). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (medium confidence): 0.88 P/GP in D (62nd pct over 16 GP); 1.10 P/GP in C4 (78th pct over 10 GP). Adjustments: +0.25 with-vs-without (+3.00 goal diff/game dressed vs -1.00 without). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Skateful Dead",
@@ -64,35 +64,34 @@
     "L5": {
       "gp": 5,
       "goals": 3,
-      "assists": 5,
-      "points": 8,
-      "points_per_game": 1.6
+      "assists": 4,
+      "points": 7,
+      "points_per_game": 1.4
     },
     "L10": {
       "gp": 10,
-      "goals": 9,
-      "assists": 5,
+      "goals": 8,
+      "assists": 6,
       "points": 14,
       "points_per_game": 1.4
     },
     "L20": {
       "gp": 20,
-      "goals": 13,
-      "assists": 8,
-      "points": 21,
-      "points_per_game": 1.05
+      "goals": 14,
+      "assists": 9,
+      "points": 23,
+      "points_per_game": 1.15
     },
     "All": {
-      "gp": 27,
-      "goals": 15,
-      "assists": 9,
-      "points": 24,
-      "points_per_game": 0.89
+      "gp": 28,
+      "goals": 16,
+      "assists": 10,
+      "points": 26,
+      "points_per_game": 0.93
     }
   },
   "trend": {
     "sparkline": [
-      2,
       0,
       1,
       1,
@@ -101,12 +100,13 @@
       0,
       2,
       2,
-      1
+      1,
+      2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,6.7 L 6.7,16.0 L 13.3,11.3 L 20.0,11.3 L 26.7,6.7 L 33.3,2.0 L 40.0,16.0 L 46.7,6.7 L 53.3,6.7 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,11.3 L 13.3,11.3 L 20.0,6.7 L 26.7,2.0 L 33.3,16.0 L 40.0,6.7 L 46.7,6.7 L 53.3,11.3 L 60.0,6.7\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.25,
+      "value": -0.1,
       "label": "steady"
     }
   },
@@ -123,13 +123,13 @@
     },
     {
       "tier": "D",
-      "gp": 15,
-      "goals": 9,
-      "assists": 3,
-      "points": 12,
-      "points_per_game": 0.8,
+      "gp": 16,
+      "goals": 10,
+      "assists": 4,
+      "points": 14,
+      "points_per_game": 0.88,
       "division_avg_ppg": 0.69,
-      "pct": 58.9
+      "pct": 62.3
     },
     {
       "tier": "C3",
@@ -159,15 +159,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 19,
-      "points": 21,
-      "goals": 13,
-      "assists": 8,
+      "gp": 20,
+      "points": 23,
+      "goals": 14,
+      "assists": 9,
       "teams": [
         "Skateful Dead (Adult C4)",
         "Mid Ice Crisis (Adult D1)"
       ],
-      "points_per_game": 1.11
+      "points_per_game": 1.15
     }
   ],
   "stints": [
@@ -200,7 +200,7 @@
       "last_date": "2026-12-13",
       "graded": true,
       "rung": 1.92,
-      "weight": 10.0
+      "weight": 9.93
     },
     {
       "team": "Mid Ice Crisis",
@@ -214,24 +214,24 @@
         "label": "D1"
       },
       "is_us": true,
-      "gp": 9,
-      "goals": 8,
-      "assists": 2,
-      "points": 10,
+      "gp": 10,
+      "goals": 9,
+      "assists": 3,
+      "points": 12,
       "pims": 4,
-      "points_per_game": 1.11,
+      "points_per_game": 1.2,
       "rank": {
-        "pct": 76.0,
-        "rank": 24,
+        "pct": 79.7,
+        "rank": 19,
         "of": 97,
-        "division_avg_ppg": 0.81,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-17",
-      "last_date": "2026-12-12",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 1.64,
-      "weight": 8.99
+      "rung": 1.7,
+      "weight": 10.0
     },
     {
       "team": "Globo Gym King Cobras C3",
@@ -285,7 +285,7 @@
       "last_date": "2026-09-03",
       "graded": true,
       "rung": 0.75,
-      "weight": 5.45
+      "weight": 5.42
     }
   ],
   "log": [
@@ -693,6 +693,21 @@
       "assists": 1,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9703,
+      "team": "Mid Ice Crisis",
+      "opponent": "Rink Ratz D1",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": true,
+      "goals": 1,
+      "assists": 1,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": "D",
@@ -708,36 +723,36 @@
   ],
   "tenure": {
     "first_date": "2026-06-25",
-    "last_date": "2026-12-13",
-    "days": 171,
+    "last_date": "2026-12-20",
+    "days": 178,
     "seasons": 2
   },
   "league_mix": {
-    "games": 27,
+    "games": 28,
     "our_league_pct": 100,
-    "d_pct": 56,
+    "d_pct": 57,
     "by_league": {
-      "BH Adult": 27
+      "BH Adult": 28
     }
   },
   "vs_us": null,
   "situational": {
     "points_by_period": {
       "1": 6,
-      "2": 5,
+      "2": 7,
       "3": 4,
       "OT": 0
     },
     "late_close_points": 1,
-    "pp_points": 1,
+    "pp_points": 2,
     "game_winners": 1
   },
   "wowy": {
-    "with_diff": 2.93,
+    "with_diff": 3.0,
     "without_diff": -1.0,
-    "with_gp": 15,
+    "with_gp": 16,
     "without_gp": 8,
-    "swing": 3.93
+    "swing": 4.0
   },
   "plus_minus": {
     "plus": 27,

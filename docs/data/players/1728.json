@@ -5,12 +5,12 @@
   "caliber": {
     "score": 0.83,
     "tier": "D",
-    "descriptor": "Solid",
-    "label": "Solid D",
-    "graded_gp": 21,
+    "descriptor": "Entry-level",
+    "label": "Entry-level D",
+    "graded_gp": 22,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 1.01,
+    "base_score": 1.0,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.172,
@@ -22,9 +22,9 @@
       "swing": -1.38
     },
     "trajectory": {
-      "recent": 0.71,
-      "earlier": 2.42,
-      "delta": -1.71,
+      "recent": 0.25,
+      "earlier": 1.56,
+      "delta": -1.31,
       "direction": "fading"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.42,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (medium confidence): 0.60 P/GP in C3 (61st pct over 5 GP); 0.58 P/GP in D (38th pct over 19 GP). Adjustments: -0.17 with-vs-without (-4.00 goal diff/game dressed vs -2.62 without). Trajectory: fading (2.42 \u2192 0.71). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.60 P/GP in C3 (61st pct over 5 GP); 0.55 P/GP in D (40th pct over 20 GP). Adjustments: -0.17 with-vs-without (-4.00 goal diff/game dressed vs -2.62 without). Trajectory: fading (1.56 \u2192 0.25). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Puckaneers",
@@ -64,16 +64,16 @@
     "L5": {
       "gp": 5,
       "goals": 0,
-      "assists": 3,
-      "points": 3,
-      "points_per_game": 0.6
+      "assists": 2,
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
       "goals": 2,
-      "assists": 8,
-      "points": 10,
-      "points_per_game": 1.0
+      "assists": 7,
+      "points": 9,
+      "points_per_game": 0.9
     },
     "L20": {
       "gp": 20,
@@ -83,16 +83,15 @@
       "points_per_game": 0.55
     },
     "All": {
-      "gp": 43,
+      "gp": 44,
       "goals": 7,
       "assists": 11,
       "points": 18,
-      "points_per_game": 0.42
+      "points_per_game": 0.41
     }
   },
   "trend": {
     "sparkline": [
-      1,
       2,
       0,
       4,
@@ -101,25 +100,26 @@
       0,
       2,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,9.0 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,12.5 L 40.0,16.0 L 46.7,9.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,12.5 L 33.3,16.0 L 40.0,9.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
-      "value": -0.9,
-      "label": "-0.90/gm"
+      "value": -1.1,
+      "label": "-1.10/gm"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 19,
+      "gp": 20,
       "goals": 3,
       "assists": 8,
       "points": 11,
-      "points_per_game": 0.58,
-      "division_avg_ppg": 0.74,
-      "pct": 38.4
+      "points_per_game": 0.55,
+      "division_avg_ppg": 0.73,
+      "pct": 39.5
     },
     {
       "tier": "C3",
@@ -196,7 +196,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 10,
+      "gp": 11,
       "points": 10,
       "goals": 2,
       "assists": 8,
@@ -204,7 +204,7 @@
         "Puckaneers (Adult D1)",
         "Rink Ratz D2 (Adult D2)"
       ],
-      "points_per_game": 1.0
+      "points_per_game": 0.91
     }
   ],
   "stints": [
@@ -243,24 +243,24 @@
         "label": "D2"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 2,
       "assists": 8,
       "points": 10,
       "pims": 6,
-      "points_per_game": 1.25,
+      "points_per_game": 1.11,
       "rank": {
-        "pct": 81.6,
-        "rank": 15,
+        "pct": 78.9,
+        "rank": 17,
         "of": 77,
         "division_avg_ppg": 0.67,
         "peers": "all skaters"
       },
       "first_date": "2026-09-17",
-      "last_date": "2026-11-29",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 1.22,
-      "weight": 7.95
+      "rung": 1.18,
+      "weight": 9.0
     },
     {
       "team": "Frozen Ratz",
@@ -291,7 +291,7 @@
       "last_date": "2026-01-04",
       "graded": true,
       "rung": 0.25,
-      "weight": 6.55
+      "weight": 6.46
     },
     {
       "team": "Mighty Schmucks",
@@ -364,7 +364,7 @@
       "last_date": "2025-05-08",
       "graded": true,
       "rung": 2.42,
-      "weight": 2.31
+      "weight": 2.28
     },
     {
       "team": "Ice Dogs D",
@@ -1031,6 +1031,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9701,
+      "team": "Rink Ratz D2",
+      "opponent": "The Regulars",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D2",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1048,16 +1063,16 @@
   ],
   "tenure": {
     "first_date": "2024-09-15",
-    "last_date": "2026-12-05",
-    "days": 811,
+    "last_date": "2026-12-20",
+    "days": 826,
     "seasons": 6
   },
   "league_mix": {
-    "games": 43,
-    "our_league_pct": 56,
-    "d_pct": 44,
+    "games": 44,
+    "our_league_pct": 57,
+    "d_pct": 45,
     "by_league": {
-      "BH Adult": 24,
+      "BH Adult": 25,
       "Other / tournaments": 19
     }
   },

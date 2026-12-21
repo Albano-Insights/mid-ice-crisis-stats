@@ -7,17 +7,17 @@
     "tier": "D",
     "descriptor": "Entry-level",
     "label": "Entry-level D",
-    "graded_gp": 9,
+    "graded_gp": 10,
     "graded_stints": 1,
-    "confidence": "low",
+    "confidence": "medium",
     "base_score": 0.52,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
     "wowy": {
-      "with_diff": -2.56,
+      "with_diff": -2.1,
       "without_diff": null,
-      "with_gp": 9,
+      "with_gp": 10,
       "without_gp": 0,
       "swing": null
     },
@@ -28,7 +28,7 @@
     "gap": -0.48,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (low confidence): 0.60 P/GP in D (1st pct over 10 GP). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.55 P/GP in D (1st pct over 11 GP). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club",
@@ -60,23 +60,22 @@
       "points_per_game": 0.6
     },
     "L20": {
-      "gp": 12,
+      "gp": 13,
       "goals": 2,
       "assists": 4,
       "points": 6,
-      "points_per_game": 0.5
+      "points_per_game": 0.46
     },
     "All": {
-      "gp": 12,
+      "gp": 13,
       "goals": 2,
       "assists": 4,
       "points": 6,
-      "points_per_game": 0.5
+      "points_per_game": 0.46
     }
   },
   "trend": {
     "sparkline": [
-      0,
       1,
       0,
       0,
@@ -85,9 +84,10 @@
       0,
       1,
       0,
-      4
+      4,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,12.5 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,12.5 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,12.5 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
       "value": 0.9,
@@ -97,12 +97,12 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 10,
+      "gp": 11,
       "goals": 2,
       "assists": 4,
       "points": 6,
-      "points_per_game": 0.6,
-      "division_avg_ppg": 0.81,
+      "points_per_game": 0.55,
+      "division_avg_ppg": 0.79,
       "pct": 1.0
     },
     {
@@ -120,7 +120,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-20",
-      "gp": 11,
+      "gp": 12,
       "points": 2,
       "goals": 0,
       "assists": 2,
@@ -128,7 +128,7 @@
         "FLs Bar and Lounge (Adult C3 Lower)",
         "Night Raiders (Adult D1)"
       ],
-      "points_per_game": 0.18
+      "points_per_game": 0.17
     },
     {
       "season_label": "Winter 2026",
@@ -202,24 +202,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 9,
+      "gp": 10,
       "goals": 0,
       "assists": 2,
       "points": 2,
       "pims": 6,
-      "points_per_game": 0.22,
+      "points_per_game": 0.2,
       "rank": {
         "pct": 1.0,
         "rank": 96,
         "of": 97,
-        "division_avg_ppg": 0.81,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-09-20",
-      "last_date": "2026-12-06",
+      "last_date": "2026-12-20",
       "graded": true,
       "rung": 0.52,
-      "weight": 8.93
+      "weight": 10.0
     }
   ],
   "log": [
@@ -402,6 +402,21 @@
       "assists": 2,
       "pts": 4,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9706,
+      "team": "Night Raiders",
+      "opponent": "PB Hooker$ D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -415,16 +430,16 @@
   ],
   "tenure": {
     "first_date": "2026-09-20",
-    "last_date": "2026-12-14",
-    "days": 85,
+    "last_date": "2026-12-20",
+    "days": 91,
     "seasons": 2
   },
   "league_mix": {
-    "games": 12,
+    "games": 13,
     "our_league_pct": 92,
-    "d_pct": 83,
+    "d_pct": 85,
     "by_league": {
-      "BH Adult": 11,
+      "BH Adult": 12,
       "ID Adult": 1
     }
   },
@@ -463,9 +478,9 @@
     "game_winners": 0
   },
   "wowy": {
-    "with_diff": -2.56,
+    "with_diff": -2.1,
     "without_diff": null,
-    "with_gp": 9,
+    "with_gp": 10,
     "without_gp": 0,
     "swing": null
   },

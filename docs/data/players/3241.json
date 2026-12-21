@@ -3,14 +3,14 @@
   "name": "Tom Bryan",
   "is_ours": false,
   "caliber": {
-    "score": 1.96,
+    "score": 1.95,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
     "graded_gp": 58,
     "graded_stints": 6,
     "confidence": "high",
-    "base_score": 1.96,
+    "base_score": 1.95,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": null,
@@ -22,18 +22,18 @@
       "swing": null
     },
     "trajectory": {
-      "recent": 1.98,
-      "earlier": 1.84,
-      "delta": 0.14,
-      "direction": "flat"
+      "recent": 2.03,
+      "earlier": 1.55,
+      "delta": 0.48,
+      "direction": "rising"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.21,
+    "gap": 0.2,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 1.17 P/GP in C2 (82nd pct over 12 GP); 1.00 P/GP in C3 (80th pct over 11 GP); 0.78 P/GP in D (75th pct over 36 GP). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 1.17 P/GP in C2 (82nd pct over 12 GP); 0.92 P/GP in C3 (80th pct over 12 GP); 0.78 P/GP in D (75th pct over 36 GP). Trajectory: rising (1.55 \u2192 2.03). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Tusken Skaters C3",
@@ -45,54 +45,42 @@
         "label": "C3 Lower"
       },
       "is_us": false
-    },
-    {
-      "team": "Tusken Skaters D",
-      "level_label": "Adult D",
-      "league_label": "ID Adult",
-      "tier": {
-        "name": "D",
-        "rung": 1.0,
-        "label": "D"
-      },
-      "is_us": false
     }
   ],
-  "latest_season_label": "ID Fall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
+      "goals": 1,
       "assists": 1,
-      "points": 3,
-      "points_per_game": 0.6
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
       "goals": 4,
-      "assists": 5,
-      "points": 9,
-      "points_per_game": 0.9
+      "assists": 4,
+      "points": 8,
+      "points_per_game": 0.8
     },
     "L20": {
       "gp": 20,
-      "goals": 11,
-      "assists": 7,
-      "points": 18,
-      "points_per_game": 0.9
+      "goals": 10,
+      "assists": 6,
+      "points": 16,
+      "points_per_game": 0.8
     },
     "All": {
-      "gp": 59,
+      "gp": 60,
       "goals": 28,
       "assists": 25,
       "points": 53,
-      "points_per_game": 0.9
+      "points_per_game": 0.88
     }
   },
   "trend": {
     "sparkline": [
-      1,
       1,
       0,
       4,
@@ -101,13 +89,14 @@
       1,
       1,
       0,
+      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,12.5 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,12.5 L 40.0,12.5 L 46.7,12.5 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,12.5 L 33.3,12.5 L 40.0,12.5 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
-      "value": -0.6,
-      "label": "-0.60/gm"
+      "value": -0.9,
+      "label": "-0.90/gm"
     }
   },
   "levels": [
@@ -123,11 +112,11 @@
     },
     {
       "tier": "C3",
-      "gp": 11,
+      "gp": 12,
       "goals": 5,
       "assists": 6,
       "points": 11,
-      "points_per_game": 1.0,
+      "points_per_game": 0.92,
       "division_avg_ppg": 0.62,
       "pct": 80.4
     },
@@ -204,9 +193,44 @@
         "Tusken Skaters D (Adult D)"
       ],
       "points_per_game": 0.86
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-20",
+      "gp": 1,
+      "points": 0,
+      "goals": 0,
+      "assists": 0,
+      "teams": [
+        "Tusken Skaters C3 (Adult C3 Lower)"
+      ],
+      "points_per_game": 0.0
     }
   ],
   "stints": [
+    {
+      "team": "Tusken Skaters C3",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 0,
+      "points_per_game": 0.0,
+      "rank": null,
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-20",
+      "graded": false
+    },
     {
       "team": "Tusken Skaters C3",
       "season_label": "ID Fall 2026",
@@ -236,7 +260,7 @@
       "last_date": "2026-11-22",
       "graded": true,
       "rung": 2.21,
-      "weight": 11.0
+      "weight": 10.71
     },
     {
       "team": "Tusken Skaters D",
@@ -267,7 +291,7 @@
       "last_date": "2026-10-11",
       "graded": true,
       "rung": 0.7,
-      "weight": 2.88
+      "weight": 2.81
     },
     {
       "team": "AlliBladers",
@@ -321,7 +345,7 @@
       "last_date": "2026-07-19",
       "graded": true,
       "rung": 1.2,
-      "weight": 5.32
+      "weight": 5.18
     },
     {
       "team": "Tusken Skaters C3",
@@ -352,7 +376,7 @@
       "last_date": "2026-07-05",
       "graded": true,
       "rung": 3.23,
-      "weight": 10.51
+      "weight": 10.23
     },
     {
       "team": "Tusken Skaters C3",
@@ -383,7 +407,7 @@
       "last_date": "2026-02-22",
       "graded": true,
       "rung": 1.43,
-      "weight": 9.26
+      "weight": 9.02
     },
     {
       "team": "Tusken Skaters C3",
@@ -414,7 +438,7 @@
       "last_date": "2025-08-31",
       "graded": true,
       "rung": 1.55,
-      "weight": 9.15
+      "weight": 8.91
     }
   ],
   "log": [
@@ -1302,6 +1326,21 @@
       "assists": 0,
       "pts": 0,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9942,
+      "team": "Tusken Skaters C3",
+      "opponent": "Beavers",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1315,16 +1354,16 @@
   ],
   "tenure": {
     "first_date": "2025-03-31",
-    "last_date": "2026-11-22",
-    "days": 601,
-    "seasons": 5
+    "last_date": "2026-12-20",
+    "days": 629,
+    "seasons": 6
   },
   "league_mix": {
-    "games": 59,
+    "games": 60,
     "our_league_pct": 2,
-    "d_pct": 61,
+    "d_pct": 60,
     "by_league": {
-      "ID Adult": 58,
+      "ID Adult": 59,
       "BH Adult": 1
     }
   },

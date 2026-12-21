@@ -17,14 +17,14 @@
     "wowy": {
       "with_diff": null,
       "without_diff": 1.1,
-      "with_gp": 1,
+      "with_gp": 2,
       "without_gp": 10,
       "swing": null
     },
     "trajectory": {
-      "recent": 1.5,
-      "earlier": 1.57,
-      "delta": -0.07,
+      "recent": 1.65,
+      "earlier": 1.55,
+      "delta": 0.1,
       "direction": "flat"
     }
   },
@@ -33,7 +33,7 @@
     "gap": -0.65,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level C3 (high confidence): 0.14 P/GP in C2 (0th pct over 7 GP); 0.28 P/GP in C3 (22nd pct over 53 GP); 1.00 P/GP in D (85th pct over 13 GP). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level C3 (high confidence): 0.14 P/GP in C2 (0th pct over 7 GP); 0.28 P/GP in C3 (22nd pct over 53 GP); 0.93 P/GP in D (85th pct over 14 GP). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "PB Hooker$ D",
@@ -83,11 +83,11 @@
       "points_per_game": 0.15
     },
     "All": {
-      "gp": 73,
+      "gp": 74,
       "goals": 18,
       "assists": 11,
       "points": 29,
-      "points_per_game": 0.4
+      "points_per_game": 0.39
     }
   },
   "trend": {
@@ -97,13 +97,13 @@
       0,
       0,
       0,
-      0,
       1,
       1,
       0,
-      1
+      1,
+      0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,2.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,2.0 L 40.0,2.0 L 46.7,16.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
       "value": 0.75,
@@ -113,11 +113,11 @@
   "levels": [
     {
       "tier": "D",
-      "gp": 13,
+      "gp": 14,
       "goals": 8,
       "assists": 5,
       "points": 13,
-      "points_per_game": 1.0,
+      "points_per_game": 0.93,
       "division_avg_ppg": 0.52,
       "pct": 84.7
     },
@@ -129,7 +129,7 @@
       "points": 15,
       "points_per_game": 0.28,
       "division_avg_ppg": 0.81,
-      "pct": 22.1
+      "pct": 22.0
     },
     {
       "tier": "C2",
@@ -219,7 +219,7 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
-      "gp": 8,
+      "gp": 9,
       "points": 3,
       "goals": 3,
       "assists": 0,
@@ -227,7 +227,7 @@
         "PB Hooker$ D (Adult D1)",
         "Dynamo Miami (Adult C3 Upper)"
       ],
-      "points_per_game": 0.38
+      "points_per_game": 0.33
     }
   ],
   "stints": [
@@ -243,15 +243,15 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 1,
+      "gp": 2,
       "goals": 1,
       "assists": 0,
       "points": 1,
-      "pims": 2,
-      "points_per_game": 1.0,
+      "pims": 4,
+      "points_per_game": 0.5,
       "rank": null,
       "first_date": "2026-11-08",
-      "last_date": "2026-11-08",
+      "last_date": "2026-12-20",
       "graded": false
     },
     {
@@ -273,17 +273,17 @@
       "pims": 6,
       "points_per_game": 0.29,
       "rank": {
-        "pct": 20.2,
-        "rank": 72,
-        "of": 90,
-        "division_avg_ppg": 0.81,
+        "pct": 20.0,
+        "rank": 73,
+        "of": 91,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-09-27",
       "last_date": "2026-12-16",
       "graded": true,
       "rung": 1.8,
-      "weight": 7.0
+      "weight": 6.97
     },
     {
       "team": "Dynamo Miami",
@@ -314,7 +314,7 @@
       "last_date": "2026-01-14",
       "graded": true,
       "rung": 1.5,
-      "weight": 5.09
+      "weight": 5.07
     },
     {
       "team": "Dynamo Miami",
@@ -345,7 +345,7 @@
       "last_date": "2025-09-09",
       "graded": true,
       "rung": 1.5,
-      "weight": 3.87
+      "weight": 3.85
     },
     {
       "team": "Hooligans",
@@ -376,7 +376,7 @@
       "last_date": "2025-08-03",
       "graded": true,
       "rung": 2.0,
-      "weight": 4.35
+      "weight": 4.34
     },
     {
       "team": "Dynamo Miami",
@@ -407,7 +407,7 @@
       "last_date": "2025-05-22",
       "graded": true,
       "rung": 1.69,
-      "weight": 7.54
+      "weight": 7.52
     },
     {
       "team": "Sharknado",
@@ -438,7 +438,7 @@
       "last_date": "2025-03-09",
       "graded": true,
       "rung": 1.52,
-      "weight": 6.49
+      "weight": 6.47
     },
     {
       "team": "FLs Bar and Lounge",
@@ -469,7 +469,7 @@
       "last_date": "2024-12-16",
       "graded": true,
       "rung": 1.4,
-      "weight": 5.5
+      "weight": 5.48
     },
     {
       "team": "FLs Bar and Lounge",
@@ -500,7 +500,7 @@
       "last_date": "2024-08-29",
       "graded": true,
       "rung": 1.24,
-      "weight": 4.06
+      "weight": 4.04
     }
   ],
   "log": [
@@ -1598,6 +1598,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9706,
+      "team": "PB Hooker$ D",
+      "opponent": "Night Raiders",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 2
     }
   ],
   "position": null,
@@ -1613,16 +1628,16 @@
   ],
   "tenure": {
     "first_date": "2024-05-16",
-    "last_date": "2026-12-16",
-    "days": 944,
+    "last_date": "2026-12-20",
+    "days": 948,
     "seasons": 7
   },
   "league_mix": {
-    "games": 73,
+    "games": 74,
     "our_league_pct": 74,
-    "d_pct": 18,
+    "d_pct": 19,
     "by_league": {
-      "BH Adult": 54,
+      "BH Adult": 55,
       "ID Adult": 19
     }
   },
@@ -1641,7 +1656,7 @@
   "wowy": {
     "with_diff": null,
     "without_diff": 1.1,
-    "with_gp": 1,
+    "with_gp": 2,
     "without_gp": 10,
     "swing": null
   },

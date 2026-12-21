@@ -22,61 +22,61 @@
       "swing": 4.0
     },
     "trajectory": {
-      "recent": 1.75,
-      "earlier": 1.55,
-      "delta": 0.2,
+      "recent": 1.69,
+      "earlier": 1.56,
+      "delta": 0.13,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.4,
+    "gap": 0.15,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (high confidence): 0.49 P/GP in C3 (36th pct over 37 GP); 1.79 P/GP in D (96th pct over 14 GP); 0.60 P/GP in C4 (52nd pct over 10 GP). Adjustments: +0.25 with-vs-without (+5.25 goal diff/game dressed vs +1.25 without). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (high confidence): 0.53 P/GP in C3 (36th pct over 38 GP); 1.79 P/GP in D (96th pct over 14 GP); 0.60 P/GP in C4 (52nd pct over 10 GP). Adjustments: +0.25 with-vs-without (+5.25 goal diff/game dressed vs +1.25 without). Right where the numbers say they belong.",
   "current_teams": [
     {
-      "team": "Zambronies",
-      "level_label": "Adult C4",
-      "league_label": "BH Adult",
+      "team": "Tusken Skaters C3",
+      "level_label": "Adult C3 Lower",
+      "league_label": "ID Adult",
       "tier": {
-        "name": "C4",
-        "rung": 1.5,
-        "label": "C4"
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
       },
       "is_us": false
     }
   ],
-  "latest_season_label": "WFall 2026",
+  "latest_season_label": "Winter 2026",
   "on_our_roster_now": false,
   "windows": {
     "L5": {
       "gp": 5,
       "goals": 2,
-      "assists": 0,
-      "points": 2,
-      "points_per_game": 0.4
+      "assists": 2,
+      "points": 4,
+      "points_per_game": 0.8
     },
     "L10": {
       "gp": 10,
       "goals": 2,
-      "assists": 4,
-      "points": 6,
-      "points_per_game": 0.6
+      "assists": 5,
+      "points": 7,
+      "points_per_game": 0.7
     },
     "L20": {
       "gp": 20,
       "goals": 4,
-      "assists": 6,
-      "points": 10,
-      "points_per_game": 0.5
+      "assists": 8,
+      "points": 12,
+      "points_per_game": 0.6
     },
     "All": {
-      "gp": 65,
+      "gp": 66,
       "goals": 27,
-      "assists": 22,
-      "points": 49,
-      "points_per_game": 0.75
+      "assists": 24,
+      "points": 51,
+      "points_per_game": 0.77
     }
   },
   "trend": {
@@ -84,18 +84,18 @@
       1,
       1,
       1,
-      1,
       0,
       0,
       1,
       0,
       0,
-      1
+      1,
+      2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,2.0 L 13.3,2.0 L 20.0,2.0 L 26.7,16.0 L 33.3,16.0 L 40.0,2.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 6.7,9.0 L 13.3,9.0 L 20.0,16.0 L 26.7,16.0 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,9.0 L 60.0,2.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": -0.3,
+      "value": 0.3,
       "label": "steady"
     }
   },
@@ -122,11 +122,11 @@
     },
     {
       "tier": "C3",
-      "gp": 37,
+      "gp": 38,
       "goals": 8,
-      "assists": 10,
-      "points": 18,
-      "points_per_game": 0.49,
+      "assists": 12,
+      "points": 20,
+      "points_per_game": 0.53,
       "division_avg_ppg": 0.78,
       "pct": 36.2
     },
@@ -238,9 +238,44 @@
         "Zambronies (Adult C4)"
       ],
       "points_per_game": 0.6
+    },
+    {
+      "season_label": "Winter 2026",
+      "first_date": "2026-12-20",
+      "gp": 1,
+      "points": 2,
+      "goals": 0,
+      "assists": 2,
+      "teams": [
+        "Tusken Skaters C3 (Adult C3 Lower)"
+      ],
+      "points_per_game": 2.0
     }
   ],
   "stints": [
+    {
+      "team": "Tusken Skaters C3",
+      "season_label": "Winter 2026",
+      "season_id": 26,
+      "league_label": "ID Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 1,
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "pims": 0,
+      "points_per_game": 2.0,
+      "rank": null,
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-20",
+      "graded": false
+    },
     {
       "team": "Zambronies",
       "season_label": "WFall 2026",
@@ -270,7 +305,7 @@
       "last_date": "2026-12-13",
       "graded": true,
       "rung": 1.53,
-      "weight": 10.0
+      "weight": 9.93
     },
     {
       "team": "Fire Truck Club C3",
@@ -301,7 +336,7 @@
       "last_date": "2026-08-16",
       "graded": true,
       "rung": 2.26,
-      "weight": 6.25
+      "weight": 6.21
     },
     {
       "team": "Wings Plus",
@@ -355,7 +390,7 @@
       "last_date": "2026-05-31",
       "graded": true,
       "rung": 1.57,
-      "weight": 10.79
+      "weight": 10.72
     },
     {
       "team": "K. Love Brewing",
@@ -409,7 +444,7 @@
       "last_date": "2026-01-24",
       "graded": true,
       "rung": 1.55,
-      "weight": 4.42
+      "weight": 4.39
     },
     {
       "team": "Fire Truck Club D",
@@ -440,7 +475,7 @@
       "last_date": "2025-10-26",
       "graded": true,
       "rung": 1.75,
-      "weight": 2.7
+      "weight": 2.68
     },
     {
       "team": "PB Hooker$ D",
@@ -471,7 +506,7 @@
       "last_date": "2025-08-28",
       "graded": true,
       "rung": 1.68,
-      "weight": 6.39
+      "weight": 6.35
     },
     {
       "team": "No Regretzkys C3",
@@ -502,7 +537,7 @@
       "last_date": "2025-05-21",
       "graded": true,
       "rung": 1.38,
-      "weight": 6.4
+      "weight": 6.35
     }
   ],
   "log": [
@@ -1480,6 +1515,21 @@
       "assists": 0,
       "pts": 1,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9942,
+      "team": "Tusken Skaters C3",
+      "opponent": "Beavers",
+      "season_label": "Winter 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "ID Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 2,
+      "pts": 2,
+      "pims": 0
     }
   ],
   "position": null,
@@ -1490,6 +1540,7 @@
     "Narwhals C3",
     "No Regretzkys C3",
     "PB Hooker$ D",
+    "Tusken Skaters C3",
     "Wings Plus",
     "Zambronies"
   ],
@@ -1499,17 +1550,17 @@
   ],
   "tenure": {
     "first_date": "2025-01-30",
-    "last_date": "2026-12-13",
-    "days": 682,
-    "seasons": 8
+    "last_date": "2026-12-20",
+    "days": 689,
+    "seasons": 9
   },
   "league_mix": {
-    "games": 65,
-    "our_league_pct": 94,
-    "d_pct": 22,
+    "games": 66,
+    "our_league_pct": 92,
+    "d_pct": 21,
     "by_league": {
       "BH Adult": 61,
-      "ID Adult": 4
+      "ID Adult": 5
     }
   },
   "vs_us": {

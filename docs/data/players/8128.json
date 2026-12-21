@@ -3,37 +3,37 @@
   "name": "Soloman Sultan",
   "is_ours": false,
   "caliber": {
-    "score": 2.08,
+    "score": 2.12,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
-    "graded_gp": 27,
+    "graded_gp": 29,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 1.93,
+    "base_score": 1.97,
     "persistence_bonus": 0.15,
     "seasons_at_top_tier": 2,
     "wowy_adjustment": null,
     "wowy": {
-      "with_diff": 3.25,
+      "with_diff": 2.44,
       "without_diff": null,
-      "with_gp": 8,
+      "with_gp": 9,
       "without_gp": 2,
       "swing": null
     },
     "trajectory": {
-      "recent": 1.93,
-      "earlier": 1.92,
-      "delta": 0.01,
+      "recent": 1.89,
+      "earlier": 2.0,
+      "delta": -0.11,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.17,
+    "gap": -0.13,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (medium confidence): 0.37 P/GP in C3 (28th pct over 19 GP); 1.75 P/GP in D (95th pct over 8 GP). Adjustments: +0.15 for 2 seasons kept at their top level. Right where the numbers say they belong.",
+  "verdict": "Solid C3 (medium confidence): 0.40 P/GP in C3 (34th pct over 20 GP); 1.56 P/GP in D (91st pct over 9 GP). Adjustments: +0.15 for 2 seasons kept at their top level. Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -63,10 +63,10 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 8,
+      "goals": 5,
       "assists": 2,
-      "points": 10,
-      "points_per_game": 2.0
+      "points": 7,
+      "points_per_game": 1.4
     },
     "L10": {
       "gp": 10,
@@ -77,23 +77,21 @@
     },
     "L20": {
       "gp": 20,
-      "goals": 14,
-      "assists": 5,
+      "goals": 15,
+      "assists": 4,
       "points": 19,
       "points_per_game": 0.95
     },
     "All": {
-      "gp": 27,
-      "goals": 15,
+      "gp": 29,
+      "goals": 16,
       "assists": 6,
-      "points": 21,
-      "points_per_game": 0.78
+      "points": 22,
+      "points_per_game": 0.76
     }
   },
   "trend": {
     "sparkline": [
-      1,
-      0,
       2,
       0,
       0,
@@ -101,35 +99,37 @@
       0,
       1,
       0,
-      5
+      5,
+      0,
+      1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,13.2 L 6.7,16.0 L 13.3,10.4 L 20.0,16.0 L 26.7,16.0 L 33.3,4.8 L 40.0,16.0 L 46.7,13.2 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,10.4 L 6.7,16.0 L 13.3,16.0 L 20.0,4.8 L 26.7,16.0 L 33.3,13.2 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,13.2\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 1.7,
-      "label": "+1.70/gm"
+      "direction": "steady",
+      "value": 0.2,
+      "label": "steady"
     }
   },
   "levels": [
     {
       "tier": "D",
-      "gp": 8,
+      "gp": 9,
       "goals": 11,
       "assists": 3,
       "points": 14,
-      "points_per_game": 1.75,
-      "division_avg_ppg": 0.81,
-      "pct": 94.8
+      "points_per_game": 1.56,
+      "division_avg_ppg": 0.79,
+      "pct": 90.6
     },
     {
       "tier": "C3",
-      "gp": 19,
-      "goals": 4,
+      "gp": 20,
+      "goals": 5,
       "assists": 3,
-      "points": 7,
-      "points_per_game": 0.37,
+      "points": 8,
+      "points_per_game": 0.4,
       "division_avg_ppg": 0.77,
-      "pct": 28.5
+      "pct": 34.0
     }
   ],
   "seasons": [
@@ -148,15 +148,15 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-10-07",
-      "gp": 17,
-      "points": 18,
-      "goals": 14,
+      "gp": 19,
+      "points": 19,
+      "goals": 15,
       "assists": 4,
       "teams": [
         "Rink Ratz D1 (Adult D1)",
         "Hockers (Adult C3 Upper)"
       ],
-      "points_per_game": 1.06
+      "points_per_game": 1.0
     }
   ],
   "stints": [
@@ -172,24 +172,24 @@
         "label": "D1"
       },
       "is_us": false,
-      "gp": 8,
+      "gp": 9,
       "goals": 11,
       "assists": 3,
       "points": 14,
-      "pims": 6,
-      "points_per_game": 1.75,
+      "pims": 10,
+      "points_per_game": 1.56,
       "rank": {
-        "pct": 94.8,
-        "rank": 6,
+        "pct": 90.6,
+        "rank": 10,
         "of": 97,
-        "division_avg_ppg": 0.81,
+        "division_avg_ppg": 0.79,
         "peers": "all skaters"
       },
       "first_date": "2026-10-10",
-      "last_date": "2026-12-13",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 1.92,
-      "weight": 8.0
+      "rung": 1.86,
+      "weight": 9.0
     },
     {
       "team": "Hockers",
@@ -203,24 +203,24 @@
         "label": "C3 Upper"
       },
       "is_us": false,
-      "gp": 9,
-      "goals": 3,
+      "gp": 10,
+      "goals": 4,
       "assists": 1,
-      "points": 4,
+      "points": 5,
       "pims": 18,
-      "points_per_game": 0.44,
+      "points_per_game": 0.5,
       "rank": {
-        "pct": 31.5,
-        "rank": 62,
-        "of": 90,
-        "division_avg_ppg": 0.81,
+        "pct": 42.2,
+        "rank": 49,
+        "of": 91,
+        "division_avg_ppg": 0.8,
         "peers": "all skaters"
       },
       "first_date": "2026-10-07",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-20",
       "graded": true,
-      "rung": 1.97,
-      "weight": 8.97
+      "rung": 2.13,
+      "weight": 10.0
     },
     {
       "team": "Hockers",
@@ -251,7 +251,7 @@
       "last_date": "2026-09-02",
       "graded": true,
       "rung": 1.89,
-      "weight": 9.08
+      "weight": 9.02
     }
   ],
   "log": [
@@ -659,6 +659,36 @@
       "assists": 2,
       "pts": 5,
       "pims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9703,
+      "team": "Rink Ratz D1",
+      "opponent": "Mid Ice Crisis",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 4
+    },
+    {
+      "date": "2026-12-20",
+      "game_id": 9705,
+      "team": "Hockers",
+      "opponent": "Globo Gym King Cobras C3",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
     }
   ],
   "position": null,
@@ -671,28 +701,28 @@
   ],
   "tenure": {
     "first_date": "2026-06-17",
-    "last_date": "2026-12-13",
-    "days": 179,
+    "last_date": "2026-12-20",
+    "days": 186,
     "seasons": 2
   },
   "league_mix": {
-    "games": 27,
+    "games": 29,
     "our_league_pct": 100,
-    "d_pct": 30,
+    "d_pct": 31,
     "by_league": {
-      "BH Adult": 27
+      "BH Adult": 29
     }
   },
   "vs_us": {
-    "gp": 1,
+    "gp": 2,
     "goals": 0,
     "assists": 0,
     "points": 0,
-    "pims": 2,
-    "our_w": 0,
+    "pims": 6,
+    "our_w": 1,
     "our_l": 1,
     "our_t": 0,
-    "last_date": "2026-10-18",
+    "last_date": "2026-12-20",
     "games": [
       {
         "game_id": 9643,
@@ -702,6 +732,15 @@
         "assists": 0,
         "points": 0,
         "our_result": "L"
+      },
+      {
+        "game_id": 9703,
+        "date": "2026-12-20",
+        "season_label": "WFall 2026",
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
+        "our_result": "W"
       }
     ],
     "points_per_game": 0.0
@@ -718,9 +757,9 @@
     "game_winners": 2
   },
   "wowy": {
-    "with_diff": 3.25,
+    "with_diff": 2.44,
     "without_diff": null,
-    "with_gp": 8,
+    "with_gp": 9,
     "without_gp": 2,
     "swing": null
   },
