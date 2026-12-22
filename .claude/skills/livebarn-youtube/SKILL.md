@@ -87,7 +87,26 @@ Quote every path — game folders usually contain spaces.
    - First run needs `%LOCALAPPDATA%\livebarn-youtube\secrets\client_secret.json` (see setup below) and opens a browser for Google sign-in once; the token is cached next to it as `token.json`. Credentials deliberately live outside the skill/repo folder.
    - Print the `https://youtu.be/<id>` link back. YouTube's own processing of a 1080p/1440p upload takes a while — HD renditions appear some minutes after the upload finishes.
 
-8. **Highlights — this is part of the job, not an extra.** A game is not finished at `update`.
+8. **Key the anchors — goals AND penalties.** `film`'s own timings are never published, so until
+   this step runs the video has no `▶` stamps and no chapter list. The clock-freeze method in
+   *Exact goal + penalty times* is the only procedure that has ever placed either accurately.
+   - Goals have a UI (the box score's on-ice tag form). **Penalties have none at all** — they are
+     hand-written into `by_penalty` in `data/film_anchors/<id>.json` and committed. That asymmetry
+     is exactly why penalties get skipped: nothing prompts for them, and nothing reports them
+     missing. `describe` prints a clean PENALTIES block with no `▶` on it and does not complain,
+     so the omission is invisible in the output you are checking.
+   - Do every penalty on the scoresheet, not a sample. `by_penalty: []` on a game that had
+     penalties is an unfinished game, not a game that happens to have no penalty links.
+   - **Two shortcuts, before probing anything.** A minor whose scoresheet END time equals a goal's
+     time was killed by that goal: its start is that goal's anchor minus the penalty's elapsed
+     clock time, with no hunting at all — and it confirms the goal was a PP. For the rest,
+     interpolate the stopped clock between the goal anchors in the same period to get a ±40 s
+     window, and probe only that. On 9703 this turned five blind hunts into three narrow ones.
+     An interpolated time picks the probe window; it is never written as an anchor.
+   - Then `describe` → `update`. The all-or-nothing guard covers goals, so one mistimed goal
+     anchor publishes nothing for the whole game.
+
+9. **Highlights — this is part of the job, not an extra.** A game is not finished at `update`.
    The user wants the reel every time, so do not wait to be asked and do not ask whether they
    want one; the only things worth asking are the clip list and the title. Full detail in
    *Highlight reels, and the human approval step* below — this is the running order:
@@ -138,7 +157,7 @@ The team's stats live in `C:\Users\alban\code\mid-ice-crisis-stats` (see its REA
 
 **After a stat correction or new +/- tags** (the repo's GitHub workflows commit those): run `describe` (pulls) then `update`. That is the whole loop. Use `--no-pull` only when offline.
 
-Typical new-game flow: build → `describe --game <id>` → upload (`--title-file youtube-title.txt --desc-file youtube-description.txt`) → **`link <videoId>`** → **`film <videoId> <master.mp4>`** → `refresh --wait` → **key the anchors** (goals: the box score's on-ice tag form, with the video time in `mm:ss`; penalties: hand-edit `by_penalty` in `data/film_anchors/<id>.json`) — see *Exact goal + penalty times* for how the times are actually derived → `describe` again → `update` → `refresh`. The last four steps are what put the `▶` stamps and the YouTube chapter list into the description; skip them and the video is published without chapters, since `film`'s own timings are estimates and are never published (see *Goal and penalty deep links* above). Then the **highlights pass** (step 8): offset → `chance_scan` → review artifact → user's decisions → `highlights --clips` → upload off-playlist. A game is not done until the reel is out. The game id is in `data/derived/games_index.json` (`game_id`, `iso_date`); the video id comes back from `upload`. If you uploaded with a hand-written description instead, follow with `describe` → `update`, then `link`.
+Typical new-game flow: build → `describe --game <id>` → upload (`--title-file youtube-title.txt --desc-file youtube-description.txt`) → **`link <videoId>`** → **`film <videoId> <master.mp4>`** → `refresh --wait` → **key the anchors** (goals: the box score's on-ice tag form, with the video time in `mm:ss`; penalties: hand-edit `by_penalty` in `data/film_anchors/<id>.json`) — see *Exact goal + penalty times* for how the times are actually derived → `describe` again → `update` → `refresh`. The last four steps are what put the `▶` stamps and the YouTube chapter list into the description; skip them and the video is published without chapters, since `film`'s own timings are estimates and are never published (see *Goal and penalty deep links* above). Then the **highlights pass** (step 9): offset → `chance_scan` → review artifact → user's decisions → `highlights --clips` → upload off-playlist. A game is not done until the reel is out. The game id is in `data/derived/games_index.json` (`game_id`, `iso_date`); the video id comes back from `upload`. If you uploaded with a hand-written description instead, follow with `describe` → `update`, then `link`.
 
 ## Linking the video to the dashboard and timestamping the goals (laptop-side, since Sep 2026)
 
