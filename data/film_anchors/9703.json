@@ -1,11 +1,63 @@
 {
   "goals": {},
   "by_goal": [
-    { "team": "home", "period": "2", "time": "12:35", "video_t": 1510 },
-    { "team": "home", "period": "2", "time": "8:07",  "video_t": 1927 },
-    { "team": "home", "period": "3", "time": "10:22", "video_t": 3078 },
-    { "team": "home", "period": "3", "time": "19.1",  "video_t": 3887 }
+    {
+      "team": "home",
+      "period": "2",
+      "time": "12:35",
+      "video_t": 1510
+    },
+    {
+      "team": "home",
+      "period": "2",
+      "time": "8:07",
+      "video_t": 1927
+    },
+    {
+      "team": "home",
+      "period": "3",
+      "time": "10:22",
+      "video_t": 3078
+    },
+    {
+      "team": "home",
+      "period": "3",
+      "time": "19.1",
+      "video_t": 3887
+    }
   ],
-  "by_penalty": [],
-  "_note": "Goal anchors read from the pano scoreboard clock freezes, not from film_sync. pano_t -> master_t = pano_t - 336 (tape_t = pano_t + 7, cut started at 5:43 = 343 s). Freezes observed: 12:35 held pano 1850-1880, 8:07 held ~2263-2285, 10:22 held pano 3420-3450, 19.1 held pano 4230-4260. film_sync's own estimates for this game were wrong by up to 29 minutes (it placed the 19.1 goal at 2145 against a measured 3887) while reporting order_matches_scoresheet: true and 4/4 matched -- board seen in only 178/807 samples."
+  "by_penalty": [
+    {
+      "team": "home",
+      "period": "1",
+      "time": "2:29",
+      "video_t": 975
+    },
+    {
+      "team": "away",
+      "period": "2",
+      "time": "13:48",
+      "video_t": 1398
+    },
+    {
+      "team": "away",
+      "period": "2",
+      "time": "1:21",
+      "video_t": 2460
+    },
+    {
+      "team": "away",
+      "period": "3",
+      "time": "11:59",
+      "video_t": 2936
+    },
+    {
+      "team": "home",
+      "period": "3",
+      "time": "5:13",
+      "video_t": 3478
+    }
+  ],
+  "_note": "Goal anchors read from the pano scoreboard clock freezes, not from film_sync. pano_t -> master_t = pano_t - 336 (tape_t = pano_t + 7, cut started at 5:43 = 343 s). Freezes observed: 12:35 held pano 1850-1880, 8:07 held ~2263-2285, 10:22 held pano 3420-3450, 19.1 held pano 4230-4260. film_sync's own estimates for this game were wrong by up to 29 minutes (it placed the 19.1 goal at 2145 against a measured 3887) while reporting order_matches_scoresheet: true and 4/4 matched -- board seen in only 178/807 samples.",
+  "_note_penalties": "Penalty anchors from clock freezes on the pano board, master_t = pano_t - 336. Freeze onsets (pano): 2:29 held 1311-1345, 13:48 held 1734-1776, 1:21 held 2796-2854, 11:59 held 3272-3311, 5:13 held 3814-3847. In this stop-time division the clock freezes at EVERY whistle, so a freeze alone proves nothing -- the identification is the freeze landing on the scoresheet value (an unrelated stoppage froze P1 at 3:41). All five verified that way."
 }
