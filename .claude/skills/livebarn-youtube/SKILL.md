@@ -86,6 +86,27 @@ Quote every path — game folders usually contain spaces.
    - Ask for the title (and privacy, default `unlisted`) before uploading; don't invent a title.
    - First run needs `%LOCALAPPDATA%\livebarn-youtube\secrets\client_secret.json` (see setup below) and opens a browser for Google sign-in once; the token is cached next to it as `token.json`. Credentials deliberately live outside the skill/repo folder.
    - Print the `https://youtu.be/<id>` link back. YouTube's own processing of a 1080p/1440p upload takes a while — HD renditions appear some minutes after the upload finishes.
+   - **Replacing a published video takes three API calls, and the script has none of them.**
+     YouTube cannot swap a video's file, so a re-cut is always a NEW video and the old one has to
+     be taken down by hand. `upload` has no `--replace` and there is no `delete` command: drive
+     `youtube/v3` directly with the cached token in `%LOCALAPPDATA%\livebarn-youtube\secrets\token.json`,
+     which already holds the full `youtube` scope (not just `youtube.upload`), refreshed with a
+     plain POST to `oauth2.googleapis.com/token` -- no `googleapis` import needed. In order:
+     1. `GET videos?part=snippet,status&id=<old>` and copy privacy + `categoryId` onto the new
+        upload, so the replacement is not accidentally more public than what it replaces.
+     2. Upload the new cut and **verify it is up and in the playlist before deleting anything.**
+     3. `DELETE videos?id=<old>` (204 = gone, irreversible), then
+        `DELETE playlistItems?id=<item>` -- **both**. Deleting a video leaves its playlist entry
+        behind as a dead `Deleted video` row that nothing cleans up; that is where the stale
+        tombstones in these playlists came from. Get the item id from
+        `playlistItems?part=snippet&playlistId=<pl>&videoId=<old>` BEFORE the delete, since
+        afterwards the row no longer names the video.
+   - **A reel upload exits 1 and that is normal.** `upload` runs `link` as a post-step, which needs
+     a `Game #<id>` marker in the description. A highlight reel deliberately has none -- the
+     dashboard links the game *film*, not the reel -- so the reel prints
+     `THE UPLOAD SUCCEEDED, BUT 1 FOLLOW-UP STEP(S) DID NOT` and returns a failing exit code every
+     time. Read the log before believing a reel upload failed, and do not "fix" it by running
+     `link` on a reel.
 
 8. **Key the anchors — goals AND penalties.** `film`'s own timings are never published, so until
    this step runs the video has no `▶` stamps and no chapter list. The clock-freeze method in
