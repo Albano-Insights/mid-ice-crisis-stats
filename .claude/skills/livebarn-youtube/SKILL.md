@@ -787,8 +787,21 @@ Two limits to state plainly rather than paper over: output is **left end / right
 
 `node $LB highlights "<master.mp4>" --game <id>` cuts one clip per anchored goal and penalty
 (`--goals-only` to skip penalties), captions each for its first 5 s, and concats them through a
-single-input `filter_complex` with the same PTS rebuild and the same per-stream duration check that
-`build` uses. It **refuses to run without hand-keyed anchors**: `film`'s estimates are off by up to
+`filter_complex` with the same PTS rebuild and the same per-stream duration check that
+`build` uses. It also reports into the `status --serve` page as a `highlights <id>` job, so a
+20-minute reel cut no longer leaves that page showing the last thing that finished.
+
+**Each clip is its own input, seeked with `-ss` BEFORE `-i`.** It used to be one input with N
+`trim` filters, which is the obvious way to write it and is a trap: every trim reads the same
+decoded stream, so ffmpeg decodes the WHOLE master once per run. Cutting 13:33 of reel out of
+the 67-minute 9703 master ran at **0.26x** that way, heading for ~52 min. Per-clip input seeking
+decodes only what is kept: the same reel came out in **19:41 at 0.675x**, about 2.6x faster.
+Not the 5x the decode saving alone suggests -- the 1440p *encode* is the remaining floor and no
+amount of seeking touches it, so expect roughly 1.5x reel length on this laptop. Input-side `-ss`
+is frame-accurate in modern ffmpeg (it decodes the keyframe pre-roll and discards it rather than
+snapping the cut), verified on 9703 by extracting reel t=19/44 and master t=950/975 and finding
+the frames identical. Use `-t` for the length, not `-to`: on the input side `-to` is an absolute
+timestamp and silently gives the wrong clip. It **refuses to run without hand-keyed anchors**: `film`'s estimates are off by up to
 67 s, which is longer than a clip, so a reel built on them would contain no goals at all.
 
 **The user approves the clip list before anything is encoded.** `tools/highlight-review.html` is the

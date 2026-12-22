@@ -1653,30 +1653,52 @@ async function cmdHighlights(pos, opt) {
   console.log(`${events.length} event(s) -> ${clips.length} clip(s), ${fmtTime(total)} of reel`);
   for (const c of clips) console.log(`  ${fmtTime(c.s)} - ${fmtTime(c.e)}   ${c.labels.join(' + ')}`);
 
-  // One input, N trims, concat. Each segment's PTS is reset to zero exactly as `build` does -- the
-  // concat filter requires it, and the audio clock is rebuilt the same way for the same reason.
+  // ONE INPUT PER CLIP, seeked on the input side -- not one input with N trim filters.
+  // A trim graph forces ffmpeg to decode the WHOLE master once per run, because every trim reads
+  // from the same decoded stream: on game 9703 that meant decoding 4037 s of 1440p to emit 813 s
+  // of reel, which ran at 0.26x and was heading for ~52 min. Opening the master once per clip
+  // with `-ss` BEFORE `-i` makes ffmpeg seek the index and start decoding at the preceding
+  // keyframe, so only the kept footage is ever decoded. Input-side `-ss` is frame-accurate in
+  // modern ffmpeg -- it decodes the pre-roll and discards it, it does not shift the cut to the
+  // keyframe -- and `-t` (duration, not `-to`) bounds each input unambiguously.
+  // The order matters: `-ss`/`-t` are INPUT options and must precede their own `-i`.
+  // Each segment's PTS is still reset to zero exactly as `build` does -- the concat filter
+  // requires it, and the audio clock is rebuilt the same way for the same reason.
   const fontArg = DRAW_FONT ? `fontfile='${DRAW_FONT.replace(/:/g, '\\:')}':` : '';
-  const parts = [], vlab = [], alab = [];
+  const parts = [], inputs = [];
   clips.forEach((c, i) => {
+    inputs.push('-ss', c.s.toFixed(3), '-t', (c.e - c.s).toFixed(3), '-i', master);
     const text = escDraw(c.labels.join('   |   '));
     // Hold the caption for the first 5 s of the clip, then let the hockey speak.
     const draw = `,drawtext=${fontArg}text='${text}':x=(w-text_w)/2:y=h-120:fontsize=44:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=18:enable='lt(t,5)'`;
-    parts.push(`[0:v]trim=start=${c.s.toFixed(3)}:end=${c.e.toFixed(3)},setpts=N/FRAME_RATE/TB${draw}[v${i}]`);
-    parts.push(`[0:a]atrim=start=${c.s.toFixed(3)}:end=${c.e.toFixed(3)},asetpts=N/SR/TB[a${i}]`);
-    vlab.push(`[v${i}]`); alab.push(`[a${i}]`);
+    parts.push(`[${i}:v]setpts=N/FRAME_RATE/TB${draw}[v${i}]`);
+    parts.push(`[${i}:a]asetpts=N/SR/TB[a${i}]`);
   });
   const graph = parts.join(';') + ';' +
     clips.map((_, i) => `[v${i}][a${i}]`).join('') + `concat=n=${clips.length}:v=1:a=1[v][a]`;
 
   const fps = 30;
-  const args = ['-y', '-i', master, '-filter_complex', graph, '-map', '[v]', '-map', '[a]',
+  const args = ['-y', ...inputs, '-filter_complex', graph, '-map', '[v]', '-map', '[a]',
     ...encoderArgs(opt.encoder === 'nvenc' ? 'nvenc' : 'x264', fps, true, opt.preset, opt.crf),
     '-c:a', 'aac', '-b:a', '384k', '-ar', '48000', '-movflags', '+faststart', out];
   if (opt['dry-run']) { console.log(FFMPEG + ' ' + args.map(a => /[ ';]/.test(a) ? `"${a}"` : a).join(' ')); return; }
 
+  // Report into the same status page `build` and `upload` use. Without this the page keeps
+  // showing whatever ran last, which during a 20-minute reel cut is actively misleading --
+  // on 2026-12-21 it sat on a finished upload while a reel encoded behind it.
   console.log(`\nEncoding ${out} ...`);
-  const r = spawnSync(FFMPEG, args, { stdio: 'inherit' });
-  if (r.status !== 0) throw new Error('ffmpeg failed building the highlight reel.');
+  prog.startJob(`highlights ${gameId}`, ['reel'],
+    { out: path.basename(out), cut: `${clips.length} clip(s), ${fmtTime(total)}` });
+  const t0 = Date.now();
+  try {
+    await runLiveProgress(FFMPEG, args,
+      prog.ffmpegProgress(Math.round(total * fps), total, stageReporter('reel', 'reel')));
+  } catch (e) {
+    prog.stage('reel', { status: 'failed' }); prog.finishJob(e.message);
+    throw new Error('ffmpeg failed building the highlight reel: ' + e.message);
+  }
+  prog.stage('reel', { status: 'done', pct: 1 });
+  console.log(`\nEncoded in ${((Date.now() - t0) / 60000).toFixed(1)} min`);
 
   // Same verification `build` does: a truncated encode exits 0 and the container reports the
   // LONGEST stream, so check each stream against what was asked for.
@@ -1686,6 +1708,8 @@ async function cmdHighlights(pos, opt) {
   console.log(ok
     ? `Done: ${out}  (${fmtTime(v)}, video and audio both match the requested clips)`
     : `THIS REEL IS BROKEN: asked for ${fmtTime(total)} but video is ${fmtTime(v)} and audio ${fmtTime(a)}.`);
+  if (!ok) prog.stage('reel', { status: 'failed', warn: 'stream durations do not match the clip list' });
+  prog.finishJob(ok ? undefined : 'reel streams do not match the clip list');
 }
 
 const commands = { status: cmdStatus, doctor: cmdDoctor, whichgame: cmdWhichGame, probe: cmdProbe, sheet: cmdSheet, detect: cmdDetect, build: cmdBuild, upload: cmdUpload, describe: cmdDescribe, update: cmdUpdate, refresh: cmdRefresh, link: cmdLink, film: cmdFilm, fetch: cmdFetch, playlist: cmdPlaylist, highlights: cmdHighlights };
