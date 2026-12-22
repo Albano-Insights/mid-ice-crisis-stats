@@ -33,6 +33,7 @@ YOUTUBE_VIDEOS_PATH = ROOT / "data" / "raw" / "youtube_videos.json"
 RINK_EVENTS_RAW_PATH = ROOT / "data" / "raw" / "rink_events.json"
 PLAYERS_RAW_DIR = ROOT / "data" / "raw" / "players"
 POSITIONS_PATH = ROOT / "data" / "positions.json"
+IDENTITIES_PATH = ROOT / "data" / "player_identities.json"
 ON_ICE_DIR = ROOT / "data" / "on_ice"
 LEAGUES_RAW_DIR = ROOT / "data" / "raw" / "leagues"
 
@@ -163,6 +164,98 @@ def assign_iso_dates(games: list[dict], season_id: int) -> None:
 _CAREER_NAME_INDEX: dict[str, int] | None = None
 _CAREER_NAME_BY_ID: dict[int, str] = {}
 
+_ALIAS_TO_CANONICAL: dict[int, int] | None = None
+
+
+def alias_to_canonical() -> dict[int, int]:
+    """alias player id -> the id it should be counted as, from data/player_identities.json.
+
+    The league site issues a new player id each time someone is added to another team's roster, so
+    one person can hold several, each with its own partial career page. Nothing on the site ties
+    them together. Left unmerged, the Spotlight grades each slice separately and a skater can show
+    fewer overall games than they have played for us alone -- our own roster merges by name, the
+    career aggregation cannot. This is the hand-maintained bridge; see the file's _help."""
+    global _ALIAS_TO_CANONICAL
+    if _ALIAS_TO_CANONICAL is None:
+        raw = _load_json(IDENTITIES_PATH, {})
+        mapping: dict[int, int] = {}
+        for alias, row in raw.items():
+            if not alias.isdigit() or not isinstance(row, dict):
+                continue
+            canonical = row.get("canonical")
+            if canonical is None or int(alias) == int(canonical):
+                continue
+            mapping[int(alias)] = int(canonical)
+        # Follow chains (a -> b -> c) so the map is flat, and refuse to loop on a cycle.
+        resolved: dict[int, int] = {}
+        for alias in mapping:
+            seen = {alias}
+            target = mapping[alias]
+            while target in mapping and target not in seen:
+                seen.add(target)
+                target = mapping[target]
+            resolved[alias] = target
+        _ALIAS_TO_CANONICAL = resolved
+    return _ALIAS_TO_CANONICAL
+
+
+def canonical_pid(pid: int | None) -> int | None:
+    """The one id a player's games should all be credited to. Identity for anyone unaliased."""
+    if pid is None:
+        return None
+    return alias_to_canonical().get(pid, pid)
+
+
+_ALIAS_NAMES: dict[str, str] | None = None
+
+
+def alias_name_to_canonical_name() -> dict[str, str]:
+    """Scoresheet spelling -> the spelling to count it under, from data/player_identities.json.
+
+    The id map cannot do this job on its own: our roster is grouped by the name printed on the
+    scoresheet, before anything has resolved an id, so "Christopher Rhomberg" and "Chris Rhomberg"
+    become two rows no matter how their ids merge."""
+    global _ALIAS_NAMES
+    if _ALIAS_NAMES is None:
+        out: dict[str, str] = {}
+        for alias, row in _load_json(IDENTITIES_PATH, {}).items():
+            if not alias.isdigit() or not isinstance(row, dict):
+                continue
+            target = row.get("canonical_name")
+            if not target:
+                continue
+            for spelling in row.get("alias_names") or []:
+                if spelling and spelling != target:
+                    out[spelling] = target
+        _ALIAS_NAMES = out
+    return _ALIAS_NAMES
+
+
+def canonical_name(name: str | None) -> str | None:
+    """The spelling a player's rows should be grouped under. Identity for anyone unaliased."""
+    if name is None:
+        return None
+    return alias_name_to_canonical_name().get(name, name)
+
+
+def canonical_position(positions_raw: dict, pid: int | None, name: str | None) -> str | None:
+    """Hand-set position for a player, looked up across every id and spelling they answer to.
+
+    A position keyed against a duplicate id (or an old "name:" key from before the id was pinned
+    down) has to survive the merge, or fixing the identity silently blanks the position."""
+    keys: list[str] = []
+    if pid is not None:
+        keys.append(str(pid))
+        keys += [str(a) for a, c in alias_to_canonical().items() if c == pid]
+    if name:
+        keys.append(f"name:{name}")
+        keys += [f"name:{a}" for a, c in alias_name_to_canonical_name().items() if c == name]
+    for key in keys:
+        pos = (positions_raw.get(key) or {}).get("pos")
+        if pos:
+            return pos
+    return None
+
 
 def career_name_index() -> dict[str, int]:
     """name -> player_id across everyone the league has ever shown us, built once.
@@ -181,11 +274,17 @@ def career_name_index() -> dict[str, int]:
         seen: dict[str, set[int]] = defaultdict(set)
         for path in (sorted(PLAYERS_RAW_DIR.glob("*.json")) if PLAYERS_RAW_DIR.exists() else []):
             page = _load_json(path, {})
-            pid = page.get("player_id")
+            raw_pid = page.get("player_id")
+            pid = canonical_pid(raw_pid)
             if pid is None:
                 continue
             if page.get("name"):
-                _CAREER_NAME_BY_ID[pid] = page["name"]
+                # The canonical id's own page names the player; an alias's page only fills a gap,
+                # so a merged player is never displayed under the duplicate's spelling.
+                if raw_pid == pid:
+                    _CAREER_NAME_BY_ID[pid] = page["name"]
+                else:
+                    _CAREER_NAME_BY_ID.setdefault(pid, page["name"])
             # Both spellings: the career page's own, and the one the team page rostered them
             # under, which is what a scoresheet (and so an added entry) tends to match.
             for key in (page.get("name"), page.get("roster_name")):
@@ -193,7 +292,7 @@ def career_name_index() -> dict[str, int]:
                     seen[key].add(pid)
         for path in (sorted(LEAGUES_RAW_DIR.glob("*/*/level_*_players.json")) if LEAGUES_RAW_DIR.exists() else []):
             for row in _load_json(path, []):
-                pid, name = row.get("player_id"), row.get("name")
+                pid, name = canonical_pid(row.get("player_id")), row.get("name")
                 if pid is not None and name:
                     seen[name].add(pid)
                     _CAREER_NAME_BY_ID.setdefault(pid, name)
@@ -238,7 +337,7 @@ class SeasonData:
             name_map = {}
             for prow in page["player_stats"] + page["goalie_stats"]:
                 if prow.get("player_id") is not None:
-                    name_map[prow["name"]] = prow["player_id"]
+                    name_map[prow["name"]] = canonical_pid(prow["player_id"])
             self.name_to_player_id[team_id] = name_map
             self.pid_to_name[team_id] = {pid: name for name, pid in name_map.items()}
 
@@ -259,7 +358,7 @@ class SeasonData:
         if not name:
             return None
         pid = name_map.get(name)
-        return pid if pid is not None else self.league_name_to_player_id.get(name)
+        return canonical_pid(pid if pid is not None else self.league_name_to_player_id.get(name))
 
     def load_corrected_boxscore(self, game_id: int) -> dict | None:
         box = _load_json(self.dir / f"boxscore_{game_id}.json")
@@ -399,6 +498,10 @@ def build_team_game_log(season: SeasonData, team_id: int) -> tuple[dict[int, lis
             points = stats["goals"] + stats["primary_assists"] + stats["secondary_assists"]
             player_logs[pid].append({
                 "game_id": game["game_id"], "date": game["date"], "iso_date": game["iso_date"],
+                # Which bench this entry was earned on. A player can appear for two teams in one
+                # division in one season, so "whose leaderboard does this game belong on" cannot be
+                # answered from the player id alone -- see build_leaderboards.
+                "team": team_name,
                 "goals": stats["goals"], "primary_assists": stats["primary_assists"],
                 "secondary_assists": stats["secondary_assists"], "points": points, "pims": stats["pims"],
             })
@@ -452,7 +555,8 @@ def collect_division_logs(season: SeasonData) -> dict:
             games_by_pid_team[pid][team_name] += len(entries)
         for row in page["player_stats"]:
             if row.get("player_id") is not None:
-                reported_extra[row["player_id"]] = {"shots": row.get("shots"), "plus_minus": row.get("plus_minus")}
+                reported_extra[canonical_pid(row["player_id"])] = {"shots": row.get("shots"),
+                                                                   "plus_minus": row.get("plus_minus")}
 
     # Ties go to the team they played more for; a true 50/50 split picks the first by name so the
     # answer doesn't change between builds.
@@ -506,7 +610,14 @@ def stamp_leaderboard_positions(our_leaderboards: dict, division_leaderboards: d
     where the name is known to be unambiguous -- across the whole division it is not.
     """
     raw = _load_json(POSITIONS_PATH, {})
-    by_id = {int(k): (v.get("pos") or None) for k, v in raw.items() if k.isdigit()}
+    by_id: dict[int, str | None] = {}
+    for k, v in raw.items():
+        if not k.isdigit():
+            continue
+        # Through the identity map, same as the spotlight's copy -- see build_player_spotlights.
+        cid, pos = canonical_pid(int(k)), (v.get("pos") or None)
+        if pos is not None or cid not in by_id:
+            by_id[cid] = pos if pos is not None else by_id.get(cid)
     by_name = {k[5:]: (v.get("pos") or None) for k, v in raw.items() if k.startswith("name:")}
 
     def apply(rows: list[dict], allow_name: bool) -> None:
@@ -536,11 +647,20 @@ def build_leaderboards(seasons: list[SeasonData], division_logs: dict[int, dict]
         our_team_names = {season.team_name_by_id.get(tid) for tid in season.our_team_pages}
         our_pids = {pid for pid, team in dl["teams_by_pid"].items() if team in our_team_names}
 
-        our_logs_this_season = {pid: dl["player_logs"][pid] for pid in our_pids}
+        # Only the games actually played on our bench. `teams_by_pid` assigns each player to the
+        # one team they played most for, so taking their whole log credited every game to that
+        # team -- a player who split a season between us and a division opponent had the
+        # opponent's games counted on our leaderboard too. That stayed invisible while each stint
+        # sat under its own league player id; merging a split identity is what surfaced it
+        # (Christopher Mayor's 3 games for Motorboatin' Joes, WSummer 2026).
+        def ours_only(pid: int) -> list[dict]:
+            return [e for e in dl["player_logs"][pid] if e.get("team") in our_team_names]
+
+        our_logs_this_season = {pid: logs for pid in our_pids if (logs := ours_only(pid))}
         our_by_season[season.season_id] = _finalize_leaderboard(our_logs_this_season, dl["names"], dl["reported_extra"], pm_by_season.get(season.season_id, {}))
 
         for pid in our_pids:
-            our_career_logs[pid].extend(dl["player_logs"][pid])
+            our_career_logs[pid].extend(ours_only(pid))
             our_career_names[pid] = dl["names"][pid]
         our_career_extra.update(dl["reported_extra"])
 
@@ -1921,6 +2041,21 @@ def build_player_spotlight(raw: dict, ctx: LeagueContext, our_team_names: set[st
     current = [s for s in stints if s["season_label"] == latest_label] if latest_label else []
     current_teams = [{"team": s["team"], "level_label": s["level_label"], "league_label": s["league_label"],
                       "tier": s["tier"], "is_us": s["is_us"]} for s in current]
+    # Teams from earlier seasons, newest first and one chip per team at the highest level they
+    # played it. The header used to show `current_teams` alone, so a player who went up a division
+    # in a past season looked like he had only ever played one place -- the levels table below
+    # counted those games the whole time, which made the header read as missing data.
+    past_teams: dict[str, dict] = {}
+    for s in sorted(stints, key=lambda s: -(s["season_id"] or 0)):
+        if s["season_label"] == latest_label:
+            continue
+        rung = s["tier"]["rung"] if s["tier"] else -1
+        prev = past_teams.get(s["team"])
+        if prev is None or rung > (prev["tier"]["rung"] if prev["tier"] else -1):
+            past_teams[s["team"]] = {"team": s["team"], "level_label": s["level_label"],
+                                     "league_label": s["league_label"], "tier": s["tier"],
+                                     "is_us": s["is_us"], "season_label": s["season_label"]}
+    past_teams_list = [t for t in past_teams.values() if t["team"] not in {c["team"] for c in current_teams}]
     current_rungs = [s["tier"]["rung"] for s in current if s["tier"]]
     fit = sp.fit_vs_current(caliber["score"], max(current_rungs)) if (caliber and current_rungs) else None
 
@@ -1982,8 +2117,11 @@ def build_player_spotlight(raw: dict, ctx: LeagueContext, our_team_names: set[st
 
     return {
         "player_id": raw["player_id"], "name": name, "is_ours": is_ours,
+        # Duplicate league ids folded in here, so a merged career is auditable from the output.
+        "merged_from": raw.get("merged_from") or [],
         "caliber": caliber, "fit": fit, "verdict": verdict,
-        "current_teams": current_teams, "latest_season_label": latest_label,
+        "current_teams": current_teams, "past_teams": past_teams_list,
+        "latest_season_label": latest_label,
         "on_our_roster_now": any(s["is_us"] for s in current),
         "windows": windows, "trend": trend,
         "levels": levels, "seasons": seasons_out, "stints": stints, "log": log,
@@ -2043,17 +2181,85 @@ def _caliber_verdict(name: str, caliber: dict | None, levels: list[dict], fit: d
     return sentence
 
 
+def _merged_career_pages() -> list[dict]:
+    """Every scraped career page, with the pages of aliased ids folded into their canonical one.
+
+    One person holding several league ids holds several career pages, each covering only the teams
+    that id was rostered on. Graded apart, each is a fragment: a 52-game career shows up as a
+    9-game one and a 22-game one, both ranked on too little, and the Spotlight can report fewer
+    overall games than the player has played for us alone. Merging here -- before any stint is
+    located or percentile-ranked -- means every downstream number (caliber, windows, levels,
+    seasons, log) is computed once over the whole career.
+
+    Stints are keyed (team, season_label), which is exactly how the site splits them, so two ids
+    never describe the same stint twice; a date appearing on two ids is a doubleheader on two
+    teams, not a duplicate. Games are deduped on (game_id, team) anyway, to be safe."""
+    if not PLAYERS_RAW_DIR.exists():
+        return []
+    pages: dict[int, dict] = {}
+    aliased: dict[int, list[dict]] = defaultdict(list)
+    for path in sorted(PLAYERS_RAW_DIR.glob("*.json")):
+        raw = _load_json(path)
+        if not raw or raw.get("player_id") is None:
+            continue
+        pid, cid = raw["player_id"], canonical_pid(raw["player_id"])
+        if pid == cid:
+            pages[cid] = raw
+        else:
+            aliased[cid].append(raw)
+    for cid, extras in aliased.items():
+        base = pages.get(cid)
+        if base is None:
+            # The canonical id has no page of its own (never fetched). Promote the richest alias
+            # so the career is graded as one player rather than dropped.
+            extras = sorted(extras, key=lambda r: len(r.get("games") or []), reverse=True)
+            base = dict(extras[0])
+            base["summary"] = list(base.get("summary") or [])
+            base["games"] = list(base.get("games") or [])
+            extras = extras[1:]
+            pages[cid] = base
+        else:
+            base = pages[cid] = {**base, "summary": list(base.get("summary") or []),
+                                 "games": list(base.get("games") or [])}
+        base["player_id"] = cid
+        seen_stints = {(r.get("team"), r.get("season_label")) for r in base["summary"]}
+        seen_games = {(g.get("game_id"), g.get("team")) for g in base["games"]}
+        base["merged_from"] = sorted(r["player_id"] for r in extras)
+        for extra in extras:
+            for row in extra.get("summary") or []:
+                key = (row.get("team"), row.get("season_label"))
+                if key not in seen_stints:
+                    seen_stints.add(key)
+                    base["summary"].append(row)
+            for game in extra.get("games") or []:
+                key = (game.get("game_id"), game.get("team"))
+                if key not in seen_games:
+                    seen_games.add(key)
+                    base["games"].append(game)
+        base["games"].sort(key=lambda g: (g.get("date") or "", g.get("game_id") or 0))
+    return [pages[pid] for pid in sorted(pages)]
+
+
 def build_player_spotlights(seasons: list[SeasonData], franchises: dict, division_logs: dict[int, dict]) -> tuple[dict[int, dict], list[dict]]:
     """Returns (player_id -> full spotlight, index rows for the Players grid). The population is
     every skater with a scraped career page: everyone who has appeared in our division in any season
     we played (ours, every opponent's, one-off appearances). `is_ours` marks who has ever been on
     one of our own rosters."""
     ctx = LeagueContext(franchises)
-    our_pids = {row["player_id"] for season in seasons for page in season.our_team_pages.values()
+    our_pids = {canonical_pid(row["player_id"]) for season in seasons
+                for page in season.our_team_pages.values()
                 for row in page["player_stats"] if row.get("player_id") is not None}
     # Positions are hand-maintained (the site records none) -- see data/positions.json.
     positions_raw = _load_json(POSITIONS_PATH, {})
-    positions = {int(k): (v.get("pos") or None) for k, v in positions_raw.items() if k.isdigit()}
+    # Keyed through the identity map: a position hand-set against a duplicate id still applies to
+    # the merged player, and a set value never loses to an unset one on the other id.
+    positions: dict[int, str | None] = {}
+    for k, v in positions_raw.items():
+        if not k.isdigit():
+            continue
+        cid, pos = canonical_pid(int(k)), (v.get("pos") or None)
+        if pos is not None or cid not in positions:
+            positions[cid] = pos if pos is not None else positions.get(cid)
     # Players who dressed for us but whom the league credits to another division's team have no id
     # to key, so positions.json holds them under "name:<Full Name>". Those entries keep working
     # after the league starts crediting the player to us and an id appears: the id-keyed value wins
@@ -2084,14 +2290,13 @@ def build_player_spotlights(seasons: list[SeasonData], franchises: dict, divisio
         for page in season.division_team_pages.values():
             for row in (page.get("player_stats") or []) + (page.get("goalie_stats") or []):
                 if row.get("player_id") is not None:
-                    in_scope.add(row["player_id"])
+                    in_scope.add(canonical_pid(row["player_id"]))
 
     profiles: dict[int, dict] = {}
     index: list[dict] = []
     if not PLAYERS_RAW_DIR.exists():
         return profiles, index
-    for path in sorted(PLAYERS_RAW_DIR.glob("*.json")):
-        raw = _load_json(path)
+    for raw in _merged_career_pages():
         if not raw or not raw.get("summary"):
             continue
         if in_scope and raw["player_id"] not in in_scope:
@@ -2101,7 +2306,8 @@ def build_player_spotlights(seasons: list[SeasonData], franchises: dict, divisio
         if prof is None:
             continue
         prof["position"] = positions.get(prof["player_id"]) or (
-            positions_by_name.get(prof["name"]) if prof.get("is_ours") else None)
+            canonical_position(positions_raw, prof["player_id"], prof["name"])
+            if prof.get("is_ours") else None)
         prof["teams"] = sorted({st["team"] for st in prof["stints"]})
         # Teams in OUR division (D, in our league) the player has skated for -- the Players tab's team
         # filter is scoped to these, not to every C3/other-league team on their career.
@@ -2574,8 +2780,11 @@ def build_our_roster(seasons: list[SeasonData], franchises: dict, players_index:
                     if team not in our_names:
                         continue
                     for p in roster:
-                        r = rows.setdefault(p["name"], {
-                            "name": p["name"], "numbers": set(), "games": 0,
+                        # Fold a known misspelling into the one spelling before counting, or the
+                        # same person lands on the roster twice with their games divided up.
+                        pname = canonical_name(p["name"])
+                        r = rows.setdefault(pname, {
+                            "name": pname, "numbers": set(), "games": 0,
                             "goalie_games": 0, "captain_games": 0, "last_date": "",
                         })
                         r["games"] += 1
@@ -2601,7 +2810,6 @@ def build_our_roster(seasons: list[SeasonData], franchises: dict, players_index:
         hits = by_name.get(name, [])
         pid = hits[0]["player_id"] if len(hits) == 1 else None
         key = str(pid) if pid is not None else f"name:{name}"
-        entry = positions_raw.get(key) or {}
         out.append({
             "key": key,
             "player_id": pid,
@@ -2613,7 +2821,7 @@ def build_our_roster(seasons: list[SeasonData], franchises: dict, players_index:
             "is_goalie": r["goalie_games"] > r["games"] - r["goalie_games"],
             "captain": r["captain_games"] > 0,
             "in_index": pid is not None,
-            "position": entry.get("pos") or None,
+            "position": canonical_position(positions_raw, pid, name),
             "last_date": r["last_date"],
         })
     out.sort(key=lambda r: (r["is_goalie"], -r["games"], r["name"].lower()))

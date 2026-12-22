@@ -783,6 +783,19 @@ th[data-tip]:hover { text-decoration-color: var(--ac); }
 }
 .chip-us { border-color: var(--ac); color: var(--ac); font-weight: 600; }
 .chip-mu { color: var(--mu); font-weight: 400; }
+/* Past-season teams sit under the current ones, quieter, so the header shows the whole career
+   without competing with where the player is now. */
+.chips-past { align-items: center; }
+.chips-past .chip-past { background: transparent; border-style: dashed; color: var(--mu); }
+.chips-past .chip-past.chip-us { border-color: var(--ac); color: var(--ac); }
+.chips-lead {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.6em;
+  color: var(--mu);
+}
 
 .bc { font-size: 0.82em; margin-bottom: 0.6rem; }
 .bc a { color: var(--ac); text-decoration: none; font-weight: 600; }

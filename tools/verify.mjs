@@ -15,6 +15,13 @@ import { createServer } from "node:http";
 import { readFile, mkdir, access } from "node:fs/promises";
 import { extname, join, resolve, normalize } from "node:path";
 import puppeteer from "puppeteer-core";
+import os from "node:os";
+import path from "node:path";
+// Edge/Chrome refuses to start if the user's own browser already holds the default
+// profile lock, which it does any time they have Edge open. Always hand the headless
+// run a throwaway profile of its own so verification does not depend on that.
+const USER_DATA_DIR = path.join(os.tmpdir(), "mic-verify-profile-" + path.basename(import.meta.filename, ".mjs"));
+
 
 const ROOT = resolve(import.meta.dirname, "..", "docs");
 const SHOTS = resolve(import.meta.dirname, "_shots");
@@ -171,7 +178,7 @@ const url = live ? `${live}/index.html`
                  : `http://127.0.0.1:${server.address().port}/index.html`;
 if (live) console.log(`auditing DEPLOYED site: ${url}`);
 const browser = await puppeteer.launch({ executablePath: await findChrome(), headless: "new",
-                                         args: ["--no-sandbox", "--force-color-profile=srgb"] });
+                                         args: ["--no-sandbox", "--force-color-profile=srgb", `--user-data-dir=${USER_DATA_DIR}`] });
 let failed = false;
 try {
   const page = await browser.newPage();

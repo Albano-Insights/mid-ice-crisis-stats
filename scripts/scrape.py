@@ -39,6 +39,7 @@ YOUTUBE_VIDEOS_PATH = DATA_RAW / "youtube_videos.json"
 RINK_EVENTS_PATH = DATA_RAW / "rink_events.json"
 PLAYERS_DIR = DATA_RAW / "players"
 PLAYER_HEALTH_PATH = DATA_RAW / "player_health.json"
+IDENTITIES_PATH = ROOT / "data" / "player_identities.json"
 # After this many career pages fail in a row, stop asking: the endpoint is down, not the player.
 CAREER_ENDPOINT_GIVE_UP_AFTER = 5
 CAREER_PAGE_RETRIES = 2  # per-page budget; the breaker handles a sustained outage, not backoff
@@ -310,6 +311,19 @@ def scrape_players(franchises: dict, our_team_ids: set[int], seasons_touched: se
     if not leagues:
         leagues = [LEAGUE]
     roster = spotlight_player_ids(our_team_ids, seasons_touched)
+    # Every id named in data/player_identities.json, whichever side of a merge it sits on. A
+    # duplicate id usually belongs to a team in a division we never play (a C4 or C3 side one of
+    # ours also skates for), so it is not in `roster` and its career page never gets fetched --
+    # and without that page the merge has nothing to fold in, so the games stay missing and the
+    # fix looks like it did nothing. Declaring two ids to be one person is the instruction to go
+    # and get both careers.
+    for alias, row in (_load_json(IDENTITIES_PATH, {}) or {}).items():
+        if not str(alias).isdigit() or not isinstance(row, dict):
+            continue
+        name = row.get("canonical_name") or "merged identity"
+        roster.setdefault(int(alias), name)
+        if row.get("canonical") is not None:
+            roster.setdefault(int(row["canonical"]), name)
 
     # Resolve the current season of each lookup league first: its label never appears in any
     # dropdown (the site just says "Current"), so it has to be learned from the id the team links

@@ -2138,6 +2138,23 @@ function teamChips(teams) {
   ));
 }
 
+// Teams from earlier seasons. Without these the header shows only the current season's teams, so a
+// player who spent a past season up in C3 reads as having only ever played one place, even though
+// the levels table below has been counting those games all along.
+function pastTeamChips(teams) {
+  if (!teams || !teams.length) return null;
+  return el("div", { class: "chips chips-past" }, [
+    el("span", { class: "chips-lead" }, "also played"),
+    ...teams.map((t) =>
+      el("span", { class: `chip chip-past${t.is_us ? " chip-us" : ""}` }, [
+        t.team,
+        t.level_label ? el("span", { class: "chip-mu" }, ` · ${t.level_label.replace("Adult ", "")}`) : null,
+        t.season_label ? el("span", { class: "chip-mu" }, ` · ${t.season_label}`) : null,
+      ])
+    ),
+  ]);
+}
+
 function positionChip(position) {
   if (!position) return null;
   return el("span", { class: `pos-chip pos-${position}`, "data-tip": TIPS.Position }, position);
@@ -2817,6 +2834,7 @@ async function buildSpotlight(playerId, container) {
         el("div", {}, [
           el("div", { class: "sp-name" }, [p.name, " ", positionChip(p.position)]),
           teamChips(p.current_teams),
+          pastTeamChips(p.past_teams),
           tenureLine(p),
         ]),
         el("div", { class: "sp-grade" }, [

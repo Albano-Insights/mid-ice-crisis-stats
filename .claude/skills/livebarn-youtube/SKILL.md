@@ -98,8 +98,10 @@ Quote every path — game folders usually contain spaces.
    - Do every penalty on the scoresheet, not a sample. `by_penalty: []` on a game that had
      penalties is an unfinished game, not a game that happens to have no penalty links.
    - **Two shortcuts, before probing anything.** A minor whose scoresheet END time equals a goal's
-     time was killed by that goal: its start is that goal's anchor minus the penalty's elapsed
-     clock time, with no hunting at all — and it confirms the goal was a PP. For the rest,
+     time was killed by that goal, which both confirms the goal was a PP and bounds the search
+     hard: the clock elapsed between the two is a FLOOR on the real time elapsed, never the
+     answer, because the clock stops and video time does not. Subtract it from the goal's
+     anchor to get the LATE edge of the window and probe backwards from there. For the rest,
      interpolate the stopped clock between the goal anchors in the same period to get a ±40 s
      window, and probe only that. On 9703 this turned five blind hunts into three narrow ones.
      An interpolated time picks the probe window; it is never written as an anchor.
