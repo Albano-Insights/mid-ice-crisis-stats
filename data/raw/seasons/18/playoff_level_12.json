@@ -1,0 +1,167 @@
+{
+  "title": "Adult D Playoffs",
+  "rounds": [
+    "Round 1",
+    "Round 2"
+  ],
+  "seed_order": [
+    1,
+    4,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "byes": [
+    7
+  ],
+  "games": [
+    {
+      "game_id": 8591,
+      "label": "Adult D Game 1",
+      "when": "Tue Aug 25th 9:00PM Baptist Health Iceplex Rink 1",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "Motorboatin' Joes",
+          "score": 4,
+          "winner": true
+        },
+        {
+          "name": "Fire Truck Club D",
+          "score": 2,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        1,
+        4
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 8627,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 8598,
+      "label": "Adult D Game 2",
+      "when": "Thu Aug 27th 10:30PM Baptist Health Iceplex Rink 1",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "Globo Gym King Cobras D",
+          "score": 2,
+          "winner": true
+        },
+        {
+          "name": "Puckaneers",
+          "score": 1,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        2,
+        3
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 8627,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 8599,
+      "label": "Adult D Game 3",
+      "when": "Thu Aug 27th 10:45PM Baptist Health Iceplex Rink 2",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "PB Hooker$ D",
+          "score": 6,
+          "winner": true
+        },
+        {
+          "name": "Frozen Ratz",
+          "score": 2,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        5,
+        6
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 8626,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 8626,
+      "label": "Adult D Consolation",
+      "when": "Thu Sep 3rd 10:45PM Baptist Health Iceplex Rink 2",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": "AlliBladers",
+          "score": 2,
+          "winner": false
+        },
+        {
+          "name": "PB Hooker$ D",
+          "score": 11,
+          "winner": true
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        8599
+      ],
+      "bye_seeds": [
+        7
+      ],
+      "advances_to": null,
+      "played": true,
+      "is_final": false,
+      "is_consolation": true
+    },
+    {
+      "game_id": 8627,
+      "label": "Adult D Championship",
+      "when": "Thu Sep 3rd 9:15PM Baptist Health Iceplex Rink 2",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": "Motorboatin' Joes",
+          "score": 3,
+          "winner": true
+        },
+        {
+          "name": "Globo Gym King Cobras D",
+          "score": 1,
+          "winner": false
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        8591,
+        8598
+      ],
+      "bye_seeds": [],
+      "advances_to": null,
+      "played": true,
+      "is_final": true,
+      "is_consolation": false
+    }
+  ]
+}

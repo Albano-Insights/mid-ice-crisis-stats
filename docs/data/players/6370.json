@@ -26,7 +26,7 @@
       "recent": 1.01,
       "earlier": 1.69,
       "delta": -0.68,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.36,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.74 P/GP in D (64th pct over 35 GP). Adjustments: +0.30 for 3 seasons kept at their top level; -0.18 with-vs-without (+0.47 goal diff/game dressed vs +1.89 without). Trajectory: fading (1.69 \u2192 1.01). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.74 P/GP in D (64th pct over 35 GP). Adjustments: +0.30 for 3 seasons kept at their top level; -0.18 with-vs-without (+0.47 goal diff/game dressed vs +1.89 without). Lately playing down a level from where they used to (1.69 \u2192 1.01 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "PB Hooker$ D",
@@ -96,10 +96,23 @@
     ],
     "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,14.2 L 26.7,16.0 L 33.3,16.0 L 40.0,14.2 L 46.7,14.2 L 53.3,14.2 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 2.15,
-      "label": "+2.15/gm"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 108 days",
+      "window_games": 10,
+      "season": "WSummer 2026",
+      "days_since": 108
     }
+  },
+  "points_trend": {
+    "now": 1.2,
+    "before": 0.56,
+    "delta": 0.64,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 10,
+    "before_gp": 25,
+    "season": "WSummer 2026"
   },
   "levels": [
     {

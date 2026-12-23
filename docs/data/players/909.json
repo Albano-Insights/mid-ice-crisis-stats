@@ -194,19 +194,26 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 15.0,16.0 L 30.0,16.0 L 45.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.0,
-      "label": "steady"
+      "label": "needs 6 games this season",
+      "window_games": 5,
+      "season": "WFall 2026"
     }
+  },
+  "points_trend": {
+    "now": 0.0,
+    "before": 0.34,
+    "delta": -0.34,
+    "bar": 0.2,
+    "direction": "down",
+    "now_gp": 5,
+    "before_gp": 125,
+    "season": "WFall 2026"
   },
   "levels": [
     {

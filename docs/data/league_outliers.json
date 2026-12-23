@@ -34,9 +34,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,2.0 L 13.3,5.5 L 20.0,5.5 L 26.7,5.5 L 33.3,5.5 L 40.0,2.0 L 46.7,16.0 L 53.3,5.5 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "cold",
+            "direction": "steady",
             "value": -0.85,
-            "label": "-0.85/gm"
+            "label": "steady",
+            "threshold": 1.03,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 2.07
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -70,9 +74,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,9.0 L 13.3,5.5 L 20.0,5.5 L 26.7,9.0 L 33.3,12.5 L 40.0,2.0 L 46.7,5.5 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "cold",
+            "direction": "steady",
             "value": -0.75,
-            "label": "-0.75/gm"
+            "label": "steady",
+            "threshold": 0.87,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.73
           },
           "team": "Globo Gym King Cobras D",
           "position": "F"
@@ -108,7 +116,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.96,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.92
           },
           "team": "Puckaneers",
           "position": null
@@ -142,9 +154,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,7.6 L 6.7,7.6 L 13.3,16.0 L 20.0,10.4 L 26.7,16.0 L 33.3,16.0 L 40.0,7.6 L 46.7,13.2 L 53.3,2.0 L 60.0,10.4\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "hot",
+            "direction": "steady",
             "value": 0.8,
-            "label": "+0.80/gm"
+            "label": "steady",
+            "threshold": 0.85,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.69
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -180,7 +196,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.2,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.57,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.14
           },
           "team": "AlliBladers",
           "position": null
@@ -218,7 +238,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.4,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.67,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.33
           },
           "team": "Oathe HC C3",
           "position": null
@@ -254,7 +278,11 @@
           "momentum": {
             "direction": "hot",
             "value": 0.5,
-            "label": "+0.50/gm"
+            "label": "+0.50/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 0.93
           },
           "team": "Florida Freeze",
           "position": null
@@ -288,9 +316,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,2.0 L 13.3,5.5 L 20.0,5.5 L 26.7,5.5 L 33.3,5.5 L 40.0,2.0 L 46.7,16.0 L 53.3,5.5 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "cold",
+            "direction": "steady",
             "value": -0.85,
-            "label": "-0.85/gm"
+            "label": "steady",
+            "threshold": 1.03,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 2.07
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -326,7 +358,11 @@
           "momentum": {
             "direction": "cold",
             "value": -1.3,
-            "label": "-1.30/gm"
+            "label": "-1.30/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.0
           },
           "team": "Puckaneers",
           "position": null
@@ -362,7 +398,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.1,
-            "label": "+1.10/gm"
+            "label": "+1.10/gm",
+            "threshold": 0.75,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.5
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -398,9 +438,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,2.0 L 13.3,5.5 L 20.0,5.5 L 26.7,5.5 L 33.3,5.5 L 40.0,2.0 L 46.7,16.0 L 53.3,5.5 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "cold",
+            "direction": "steady",
             "value": -0.85,
-            "label": "-0.85/gm"
+            "label": "steady",
+            "threshold": 1.03,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 2.07
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -434,9 +478,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,9.0 L 13.3,5.5 L 20.0,5.5 L 26.7,9.0 L 33.3,12.5 L 40.0,2.0 L 46.7,5.5 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "cold",
+            "direction": "steady",
             "value": -0.75,
-            "label": "-0.75/gm"
+            "label": "steady",
+            "threshold": 0.87,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.73
           },
           "team": "Globo Gym King Cobras D",
           "position": "F"
@@ -472,7 +520,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.96,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.92
           },
           "team": "Puckaneers",
           "position": null
@@ -506,9 +558,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,7.6 L 6.7,7.6 L 13.3,16.0 L 20.0,10.4 L 26.7,16.0 L 33.3,16.0 L 40.0,7.6 L 46.7,13.2 L 53.3,2.0 L 60.0,10.4\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "hot",
+            "direction": "steady",
             "value": 0.8,
-            "label": "+0.80/gm"
+            "label": "steady",
+            "threshold": 0.85,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.69
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -544,7 +600,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.4,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.67,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.33
           },
           "team": "Oathe HC C3",
           "position": null
@@ -582,7 +642,11 @@
           "momentum": {
             "direction": "cold",
             "value": -0.55,
-            "label": "-0.55/gm"
+            "label": "-0.55/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 0.85
           },
           "team": "Globo Gym King Cobras D",
           "position": "F"
@@ -616,9 +680,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,9.0 L 13.3,5.5 L 20.0,5.5 L 26.7,9.0 L 33.3,12.5 L 40.0,2.0 L 46.7,5.5 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "cold",
+            "direction": "steady",
             "value": -0.75,
-            "label": "-0.75/gm"
+            "label": "steady",
+            "threshold": 0.87,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.73
           },
           "team": "Globo Gym King Cobras D",
           "position": "F"
@@ -654,7 +722,11 @@
           "momentum": {
             "direction": "cold",
             "value": -1.3,
-            "label": "-1.30/gm"
+            "label": "-1.30/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 1.0
           },
           "team": "Puckaneers",
           "position": null
@@ -690,7 +762,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.45,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 0.71
           },
           "team": "Florida Freeze",
           "position": null
@@ -726,7 +802,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.35,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WM Fall 2025",
+            "baseline_rate": 0.79
           },
           "team": "Florida Freeze",
           "position": null
@@ -771,7 +851,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.2,
-            "label": "+1.20/gm"
+            "label": "+1.20/gm",
+            "threshold": 0.82,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.64
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -807,7 +891,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.75,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.5
           },
           "team": "Oathe HC C3",
           "position": null
@@ -843,7 +931,11 @@
           "momentum": {
             "direction": "hot",
             "value": 2.35,
-            "label": "+2.35/gm"
+            "label": "+2.35/gm",
+            "threshold": 0.81,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.62
           },
           "team": "Frozen Ratz",
           "position": null
@@ -879,7 +971,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.0,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.57,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.13
           },
           "team": "Frozen Ratz",
           "position": null
@@ -915,7 +1011,11 @@
           "momentum": {
             "direction": "cold",
             "value": -0.55,
-            "label": "-0.55/gm"
+            "label": "-0.55/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.0
           },
           "team": "AlliBladers",
           "position": null
@@ -953,7 +1053,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.05,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.73,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.45
           },
           "team": "Oathe HC C3",
           "position": null
@@ -989,7 +1093,11 @@
           "momentum": {
             "direction": "hot",
             "value": 0.65,
-            "label": "+0.65/gm"
+            "label": "+0.65/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 0.69
           },
           "team": "Florida Freeze",
           "position": null
@@ -1025,7 +1133,11 @@
           "momentum": {
             "direction": "hot",
             "value": 2.35,
-            "label": "+2.35/gm"
+            "label": "+2.35/gm",
+            "threshold": 0.81,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.62
           },
           "team": "Frozen Ratz",
           "position": null
@@ -1060,7 +1172,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.463,
-            "label": "+1.46/gm"
+            "label": "+1.46/gm",
+            "threshold": 1.0,
+            "window_games": 9,
+            "season": "WSpring 2026",
+            "baseline_rate": 2.0
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -1096,7 +1212,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.57,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.14
           },
           "team": "Frozen Ratz",
           "position": null
@@ -1134,7 +1254,11 @@
           "momentum": {
             "direction": "hot",
             "value": 2.35,
-            "label": "+2.35/gm"
+            "label": "+2.35/gm",
+            "threshold": 0.81,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.62
           },
           "team": "Frozen Ratz",
           "position": null
@@ -1170,7 +1294,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.75,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.5
           },
           "team": "Oathe HC C3",
           "position": null
@@ -1205,7 +1333,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.463,
-            "label": "+1.46/gm"
+            "label": "+1.46/gm",
+            "threshold": 1.0,
+            "window_games": 9,
+            "season": "WSpring 2026",
+            "baseline_rate": 2.0
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -1241,7 +1373,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.2,
-            "label": "+1.20/gm"
+            "label": "+1.20/gm",
+            "threshold": 0.82,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.64
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -1277,7 +1413,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.0,
-            "label": "+1.00/gm"
+            "label": "+1.00/gm",
+            "threshold": 0.65,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.31
           },
           "team": "Oathe HC C3",
           "position": null
@@ -1315,7 +1455,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.2,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 0.71
           },
           "team": "Globo Gym King Cobras D",
           "position": "F"
@@ -1351,7 +1495,11 @@
           "momentum": {
             "direction": "hot",
             "value": 0.65,
-            "label": "+0.65/gm"
+            "label": "+0.65/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 0.69
           },
           "team": "Florida Freeze",
           "position": null
@@ -1387,7 +1535,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 0.4
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -1423,7 +1575,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.2,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 0.09
           },
           "team": "Oathe HC C3",
           "position": null
@@ -1459,7 +1615,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.0,
-            "label": "+1.00/gm"
+            "label": "+1.00/gm",
+            "threshold": 0.65,
+            "window_games": 10,
+            "season": "WSpring 2026",
+            "baseline_rate": 1.31
           },
           "team": "Oathe HC C3",
           "position": null
@@ -1504,7 +1664,11 @@
           "momentum": {
             "direction": "hot",
             "value": 0.65,
-            "label": "+0.65/gm"
+            "label": "+0.65/gm",
+            "threshold": 0.55,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.1
           },
           "team": "Frozen Ratz",
           "position": null
@@ -1545,7 +1709,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.45,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.7,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.4
           },
           "team": "Motorboatin' Joes",
           "position": null
@@ -1586,7 +1754,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.05,
-            "label": "+1.05/gm"
+            "label": "+1.05/gm",
+            "threshold": 0.55,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.1
           },
           "team": "Motorboatin' Joes",
           "position": null
@@ -1627,7 +1799,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.55,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.1
           },
           "team": "Motorboatin' Joes",
           "position": null
@@ -1668,7 +1844,11 @@
           "momentum": {
             "direction": "cold",
             "value": -0.55,
-            "label": "-0.55/gm"
+            "label": "-0.55/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 0.8
           },
           "team": "Globo Gym King Cobras D",
           "position": "F"
@@ -1706,7 +1886,11 @@
           "momentum": {
             "direction": "hot",
             "value": 2.15,
-            "label": "+2.15/gm"
+            "label": "+2.15/gm",
+            "threshold": 0.6,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.2
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -1738,9 +1922,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,13.2 L 8.6,10.4 L 17.1,10.4 L 25.7,16.0 L 34.3,16.0 L 42.9,13.2 L 51.4,10.4 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "hot",
+            "direction": "steady",
             "value": 0.5,
-            "label": "+0.50/gm"
+            "label": "steady",
+            "threshold": 0.81,
+            "window_games": 8,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.62
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -1775,7 +1963,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.287,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.56,
+            "window_games": 9,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.11
           },
           "team": "Motorboatin' Joes",
           "position": null
@@ -1811,7 +2003,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.15,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.55,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.1
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -1849,7 +2045,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 7,
+            "season": "WSummer 2026",
+            "baseline_rate": 0.86
           },
           "team": "Globo Gym King Cobras D",
           "position": "D"
@@ -1892,7 +2092,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.45,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.7,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.4
           },
           "team": "Motorboatin' Joes",
           "position": null
@@ -1924,9 +2128,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,13.2 L 8.6,10.4 L 17.1,10.4 L 25.7,16.0 L 34.3,16.0 L 42.9,13.2 L 51.4,10.4 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "hot",
+            "direction": "steady",
             "value": 0.5,
-            "label": "+0.50/gm"
+            "label": "steady",
+            "threshold": 0.81,
+            "window_games": 8,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.62
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -1962,7 +2170,11 @@
           "momentum": {
             "direction": "hot",
             "value": 2.15,
-            "label": "+2.15/gm"
+            "label": "+2.15/gm",
+            "threshold": 0.6,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.2
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -2003,7 +2215,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.05,
-            "label": "+1.05/gm"
+            "label": "+1.05/gm",
+            "threshold": 0.55,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.1
           },
           "team": "Motorboatin' Joes",
           "position": null
@@ -2039,7 +2255,11 @@
           "momentum": {
             "direction": "hot",
             "value": 0.65,
-            "label": "+0.65/gm"
+            "label": "+0.65/gm",
+            "threshold": 0.55,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.1
           },
           "team": "Frozen Ratz",
           "position": null
@@ -2076,7 +2296,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.425,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 9,
+            "season": "WSummer 2026",
+            "baseline_rate": 0.33
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -2117,7 +2341,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 0.3
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -2149,7 +2377,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.333,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 6,
+            "season": "WSummer 2026",
+            "baseline_rate": 0.17
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -2190,7 +2422,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WSummer 2026",
+            "baseline_rate": 0.09
           },
           "team": "Globo Gym King Cobras D",
           "position": "D"
@@ -2224,7 +2460,11 @@
           "momentum": {
             "direction": "cold",
             "value": -1.125,
-            "label": "-1.12/gm"
+            "label": "-1.12/gm",
+            "threshold": 0.5,
+            "window_games": 8,
+            "season": "WSummer 2026",
+            "baseline_rate": 1.0
           },
           "team": "Globo Gym King Cobras D",
           "position": "F"
@@ -2265,7 +2505,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.833,
-            "label": "+1.83/gm"
+            "label": "+1.83/gm",
+            "threshold": 1.17,
+            "window_games": 6,
+            "season": "WFall 2026",
+            "baseline_rate": 2.33
           },
           "team": "Night Raiders",
           "position": null
@@ -2298,9 +2542,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,9.0 L 15.0,12.5 L 22.5,9.0 L 30.0,12.5 L 37.5,2.0 L 45.0,12.5 L 52.5,12.5 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "hot",
+            "direction": "steady",
             "value": 0.7,
-            "label": "+0.70/gm"
+            "label": "steady",
+            "threshold": 0.78,
+            "window_games": 9,
+            "season": "WFall 2026",
+            "baseline_rate": 1.56
           },
           "team": "Broward Barracudas",
           "position": null
@@ -2340,7 +2588,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.663,
-            "label": "+1.66/gm"
+            "label": "+1.66/gm",
+            "threshold": 0.78,
+            "window_games": 9,
+            "season": "WFall 2026",
+            "baseline_rate": 1.56
           },
           "team": "Rink Ratz D1",
           "position": null
@@ -2380,7 +2632,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.413,
-            "label": "+1.41/gm"
+            "label": "+1.41/gm",
+            "threshold": 0.72,
+            "window_games": 9,
+            "season": "WFall 2026",
+            "baseline_rate": 1.44
           },
           "team": "Mid Ice Crisis",
           "position": "F"
@@ -2419,9 +2675,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,5.5 L 13.3,12.5 L 20.0,16.0 L 26.7,12.5 L 33.3,12.5 L 40.0,9.0 L 46.7,9.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "hot",
+            "direction": "steady",
             "value": 0.7,
-            "label": "+0.70/gm"
+            "label": "steady",
+            "threshold": 0.75,
+            "window_games": 10,
+            "season": "WFall 2026",
+            "baseline_rate": 1.5
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -2464,7 +2724,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WFall 2026",
+            "baseline_rate": 0.9
           },
           "team": "Mid Ice Crisis",
           "position": "D"
@@ -2503,7 +2767,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.312,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.81,
+            "window_games": 8,
+            "season": "WFall 2026",
+            "baseline_rate": 1.62
           },
           "team": "Broward Barracudas",
           "position": null
@@ -2544,7 +2812,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.1,
-            "label": "+1.10/gm"
+            "label": "+1.10/gm",
+            "threshold": 0.5,
+            "window_games": 10,
+            "season": "WFall 2026",
+            "baseline_rate": 0.82
           },
           "team": "Mid Ice Crisis",
           "position": "F"
@@ -2577,7 +2849,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.063,
-            "label": "+1.06/gm"
+            "label": "+1.06/gm",
+            "threshold": 0.64,
+            "window_games": 7,
+            "season": "WFall 2026",
+            "baseline_rate": 1.29
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -2616,7 +2892,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.438,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.75,
+            "window_games": 8,
+            "season": "WFall 2026",
+            "baseline_rate": 1.5
           },
           "team": "Oathe HC D",
           "position": null
@@ -2657,9 +2937,13 @@
           ],
           "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,5.5 L 13.3,12.5 L 20.0,16.0 L 26.7,12.5 L 33.3,12.5 L 40.0,9.0 L 46.7,9.0 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
           "momentum": {
-            "direction": "hot",
+            "direction": "steady",
             "value": 0.7,
-            "label": "+0.70/gm"
+            "label": "steady",
+            "threshold": 0.75,
+            "window_games": 10,
+            "season": "WFall 2026",
+            "baseline_rate": 1.5
           },
           "team": "PB Hooker$ D",
           "position": null
@@ -2700,7 +2984,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.25,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.75,
+            "window_games": 10,
+            "season": "WFall 2026",
+            "baseline_rate": 1.5
           },
           "team": "Mid Ice Crisis",
           "position": "D"
@@ -2739,7 +3027,11 @@
           "momentum": {
             "direction": "cold",
             "value": -1.375,
-            "label": "-1.38/gm"
+            "label": "-1.38/gm",
+            "threshold": 0.94,
+            "window_games": 8,
+            "season": "WFall 2026",
+            "baseline_rate": 1.88
           },
           "team": "Oathe HC D",
           "position": null
@@ -2771,7 +3063,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.833,
-            "label": "+1.83/gm"
+            "label": "+1.83/gm",
+            "threshold": 1.17,
+            "window_games": 6,
+            "season": "WFall 2026",
+            "baseline_rate": 2.33
           },
           "team": "Night Raiders",
           "position": null
@@ -2811,7 +3107,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.663,
-            "label": "+1.66/gm"
+            "label": "+1.66/gm",
+            "threshold": 0.78,
+            "window_games": 9,
+            "season": "WFall 2026",
+            "baseline_rate": 1.56
           },
           "team": "Rink Ratz D1",
           "position": null
@@ -2848,7 +3148,11 @@
           "momentum": {
             "direction": "hot",
             "value": 1.95,
-            "label": "+1.95/gm"
+            "label": "+1.95/gm",
+            "threshold": 0.5,
+            "window_games": 9,
+            "season": "WFall 2026",
+            "baseline_rate": 0.89
           },
           "team": "Night Raiders",
           "position": null
@@ -2880,7 +3184,11 @@
           "momentum": {
             "direction": "cold",
             "value": -0.75,
-            "label": "-0.75/gm"
+            "label": "-0.75/gm",
+            "threshold": 0.5,
+            "window_games": 6,
+            "season": "WFall 2026",
+            "baseline_rate": 0.33
           },
           "team": "Night Raiders",
           "position": null
@@ -2919,7 +3227,11 @@
           "momentum": {
             "direction": "hot",
             "value": 0.875,
-            "label": "+0.88/gm"
+            "label": "+0.88/gm",
+            "threshold": 0.5,
+            "window_games": 8,
+            "season": "WFall 2026",
+            "baseline_rate": 0.62
           },
           "team": "Puckaneers",
           "position": null
@@ -2952,7 +3264,11 @@
           "momentum": {
             "direction": "steady",
             "value": 0.292,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 7,
+            "season": "WFall 2026",
+            "baseline_rate": 0.43
           },
           "team": "Fire Truck Club D",
           "position": null
@@ -2985,7 +3301,11 @@
           "momentum": {
             "direction": "steady",
             "value": -0.333,
-            "label": "steady"
+            "label": "steady",
+            "threshold": 0.5,
+            "window_games": 7,
+            "season": "WFall 2026",
+            "baseline_rate": 0.14
           },
           "team": "Oathe HC D",
           "position": null

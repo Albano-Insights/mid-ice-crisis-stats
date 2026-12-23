@@ -87,7 +87,11 @@
       "momentum": {
         "direction": "hot",
         "value": 1.833,
-        "label": "+1.83/gm"
+        "label": "+1.83/gm",
+        "threshold": 1.17,
+        "window_games": 6,
+        "season": "WFall 2026",
+        "baseline_rate": 2.33
       },
       "team": "Night Raiders",
       "position": null
@@ -122,7 +126,11 @@
       "momentum": {
         "direction": "hot",
         "value": 1.95,
-        "label": "+1.95/gm"
+        "label": "+1.95/gm",
+        "threshold": 0.5,
+        "window_games": 9,
+        "season": "WFall 2026",
+        "baseline_rate": 0.89
       },
       "team": "Night Raiders",
       "position": null
@@ -156,7 +164,11 @@
       "momentum": {
         "direction": "hot",
         "value": 1.438,
-        "label": "+1.44/gm"
+        "label": "+1.44/gm",
+        "threshold": 0.5,
+        "window_games": 8,
+        "season": "WFall 2026",
+        "baseline_rate": 0.88
       },
       "team": "Night Raiders",
       "position": null
@@ -191,7 +203,11 @@
       "momentum": {
         "direction": "hot",
         "value": 1.15,
-        "label": "+1.15/gm"
+        "label": "+1.15/gm",
+        "threshold": 0.5,
+        "window_games": 9,
+        "season": "WFall 2026",
+        "baseline_rate": 0.56
       },
       "team": "Night Raiders",
       "position": null
@@ -225,7 +241,11 @@
       "momentum": {
         "direction": "steady",
         "value": 0.312,
-        "label": "steady"
+        "label": "steady",
+        "threshold": 0.5,
+        "window_games": 8,
+        "season": "WFall 2026",
+        "baseline_rate": 0.62
       },
       "team": "Night Raiders",
       "position": null
@@ -261,7 +281,11 @@
     "momentum": {
       "direction": "hot",
       "value": 1.95,
-      "label": "+1.95/gm"
+      "label": "+1.95/gm",
+      "threshold": 0.5,
+      "window_games": 9,
+      "season": "WFall 2026",
+      "baseline_rate": 0.89
     },
     "team": "Night Raiders",
     "position": null

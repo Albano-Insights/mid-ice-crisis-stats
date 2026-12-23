@@ -26,7 +26,7 @@
       "recent": 0.97,
       "earlier": 0.7,
       "delta": 0.27,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.34,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.42 P/GP in D (45th pct over 36 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.14 with-vs-without (+1.08 goal diff/game dressed vs -0.07 without). Trajectory: rising (0.70 \u2192 0.97). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.42 P/GP in D (45th pct over 36 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.14 with-vs-without (+1.08 goal diff/game dressed vs -0.07 without). Lately playing up a level from where they used to (0.70 \u2192 0.97 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "PB Hooker$ D",
@@ -83,9 +83,6 @@
   },
   "trend": {
     "sparkline": [
-      1,
-      0,
-      0,
       0,
       0,
       0,
@@ -94,12 +91,25 @@
       0,
       1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 10.0,16.0 L 20.0,16.0 L 30.0,16.0 L 40.0,2.0 L 50.0,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.2,
-      "label": "steady"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 123 days",
+      "window_games": 7,
+      "season": "WSummer 2026",
+      "days_since": 123
     }
+  },
+  "points_trend": {
+    "now": 0.29,
+    "before": 0.45,
+    "delta": -0.16,
+    "bar": 0.2,
+    "direction": "same",
+    "now_gp": 7,
+    "before_gp": 29,
+    "season": "WSummer 2026"
   },
   "levels": [
     {

@@ -26,7 +26,7 @@
       "recent": 1.22,
       "earlier": 0.76,
       "delta": 0.47,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.03,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (high confidence): 0.28 P/GP in C3 (21st pct over 18 GP); 0.29 P/GP in D (31st pct over 21 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.05 with-vs-without (+0.20 goal diff/game dressed vs +0.60 without). Trajectory: rising (0.76 \u2192 1.22). Right where the numbers say they belong.",
+  "verdict": "Solid D (high confidence): 0.28 P/GP in C3 (21st pct over 18 GP); 0.29 P/GP in D (31st pct over 21 GP). Adjustments: +0.15 for 2 seasons kept at their top level; -0.05 with-vs-without (+0.20 goal diff/game dressed vs +0.60 without). Lately playing up a level from where they used to (0.76 \u2192 1.22 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -121,10 +121,23 @@
     ],
     "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.2,
-      "label": "steady"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 322 days",
+      "window_games": 10,
+      "season": "WM Fall 2025",
+      "days_since": 322
     }
+  },
+  "points_trend": {
+    "now": 0.1,
+    "before": 0.34,
+    "delta": -0.24,
+    "bar": 0.2,
+    "direction": "down",
+    "now_gp": 10,
+    "before_gp": 29,
+    "season": "WM Fall 2025"
   },
   "levels": [
     {

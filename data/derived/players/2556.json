@@ -26,7 +26,7 @@
       "recent": 1.27,
       "earlier": 0.61,
       "delta": 0.66,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.44,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (medium confidence): 0.25 P/GP in C3 (18th pct over 4 GP); 0.43 P/GP in D (24th pct over 7 GP). Adjustments: -0.25 with-vs-without (-4.71 goal diff/game dressed vs -1.88 without). Trajectory: rising (0.61 \u2192 1.27). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.25 P/GP in C3 (18th pct over 4 GP); 0.43 P/GP in D (24th pct over 7 GP). Adjustments: -0.25 with-vs-without (-4.71 goal diff/game dressed vs -1.88 without). Lately playing up a level from where they used to (0.61 \u2192 1.27 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Frozen Ratz",
@@ -97,9 +97,6 @@
   "trend": {
     "sparkline": [
       0,
-      0,
-      0,
-      0,
       1,
       1,
       0,
@@ -107,13 +104,17 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,2.0 L 40.0,16.0 L 46.7,2.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 10.0,2.0 L 20.0,2.0 L 30.0,16.0 L 40.0,2.0 L 50.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.25,
-      "label": "steady"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 367 days",
+      "window_games": 7,
+      "season": "WM Fall 2025",
+      "days_since": 367
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

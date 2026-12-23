@@ -26,7 +26,7 @@
       "recent": 0.33,
       "earlier": 0.85,
       "delta": -0.51,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.72,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (high confidence): 0.34 P/GP in D (19th pct over 56 GP). Adjustments: -0.02 with-vs-without (-1.07 goal diff/game dressed vs -0.89 without). Trajectory: fading (0.85 \u2192 0.33). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (high confidence): 0.34 P/GP in D (19th pct over 56 GP). Adjustments: -0.02 with-vs-without (-1.07 goal diff/game dressed vs -0.89 without). Lately playing down a level from where they used to (0.85 \u2192 0.33 on the division scale). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -122,8 +122,22 @@
     "momentum": {
       "direction": "steady",
       "value": -0.25,
-      "label": "steady"
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.62
     }
+  },
+  "points_trend": {
+    "now": 0.62,
+    "before": 0.17,
+    "delta": 0.45,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 21,
+    "before_gp": 35,
+    "season": "WFall 2026"
   },
   "levels": [
     {

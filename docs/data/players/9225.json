@@ -26,7 +26,7 @@
       "recent": 0.84,
       "earlier": 1.15,
       "delta": -0.31,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.26,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (low confidence): 0.56 P/GP in D (49th pct over 9 GP). Adjustments: -0.03 with-vs-without (-2.20 goal diff/game dressed vs -2.00 without). Trajectory: fading (1.15 \u2192 0.84). Right where the numbers say they belong.",
+  "verdict": "Solid D (low confidence): 0.56 P/GP in D (49th pct over 9 GP). Adjustments: -0.03 with-vs-without (-2.20 goal diff/game dressed vs -2.00 without). Lately playing down a level from where they used to (1.15 \u2192 0.84 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Florida Freeze",
@@ -108,9 +108,14 @@
     "momentum": {
       "direction": "cold",
       "value": -0.988,
-      "label": "-0.99/gm"
+      "label": "-0.99/gm",
+      "threshold": 0.5,
+      "window_games": 9,
+      "season": "WFall 2026",
+      "baseline_rate": 0.56
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

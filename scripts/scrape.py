@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from lib import ttscore_client as tt
+from lib import playoff_tree as pt
 from lib import youtube_client as yt
 from lib import daysmart_client as ds
 
@@ -149,6 +150,31 @@ def fetch_league_stats_cached(season_id: int, level_id: int, refresh: bool = Fal
     rows = tt.parse_league_player_stats(html)
     _save_json(path, rows)
     return rows
+
+
+def fetch_playoff_tree_cached(season_id: int, level_id: int, refresh: bool = False) -> dict | None:
+    """One division's playoff bracket, cached like the standings.
+
+    The tree page is the only published source for the bracket's STRUCTURE (rounds, seeds, byes,
+    and which game feeds which) -- the schedule only tags a game `Playoff`. See
+    lib/playoff_tree.parse_playoff_tree.
+
+    It is posted as soon as the games are booked, with the team names still blank, so a `None`
+    here means "no playoffs booked for this division yet", not "no playoffs". A tree is cached
+    for good once every game in it has a score; until then it is refetched, since names and
+    results land in it one at a time through the run-in.
+    """
+    path = _season_dir(season_id) / f"playoff_level_{level_id}.json"
+    cached = _load_json(path, None)
+    if cached is not None and not refresh and cached.get("games") \
+            and all(g.get("played") for g in cached["games"]):
+        return cached
+    html = tt.fetch("display-playoff", stat_class=STAT_CLASS, league=LEAGUE,
+                    season=season_id, level=level_id, conf=0)
+    tree = pt.parse_playoff_tree(html)
+    if tree is not None:
+        _save_json(path, tree)
+    return tree
 
 
 def scrape_team_season(team_id: int, season_id: int) -> dict | None:
@@ -544,6 +570,13 @@ def scrape() -> None:
                 continue
             print(f"  fetching league-wide player stats: season {season_id} level {level_id}")
             fetch_league_stats_cached(season_id, level_id, refresh=live)
+
+            tree = fetch_playoff_tree_cached(season_id, level_id, refresh=live)
+            if tree is None:
+                print(f"  no playoff tree posted yet: season {season_id} level {level_id}")
+            else:
+                done = sum(1 for g in tree["games"] if g["played"])
+                print(f"  playoff tree: {tree['title']} -- {done}/{len(tree['games'])} games played")
 
             division_team_ids = sorted({row["team_id"] for row in standings if row["level_id"] == level_id})
             print(f"  scraping {len(division_team_ids)} division teams for season {season_id}: {division_team_ids}")

@@ -1,0 +1,167 @@
+{
+  "title": "Adult D Playoffs",
+  "rounds": [
+    "Round 1",
+    "Round 2"
+  ],
+  "seed_order": [
+    1,
+    4,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "byes": [
+    7
+  ],
+  "games": [
+    {
+      "game_id": 7399,
+      "label": "Adult D Game 1",
+      "when": "Wed May 27th 9:30PM Baptist Health Iceplex Rink 2",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "Oathe HC C3",
+          "score": 4,
+          "winner": true
+        },
+        {
+          "name": "PB Hooker$ D",
+          "score": 1,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        1,
+        4
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 7427,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 7400,
+      "label": "Adult D Game 3",
+      "when": "Wed May 27th 11:00PM Baptist Health Iceplex Rink 2",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "Frozen Ratz",
+          "score": 4,
+          "winner": true
+        },
+        {
+          "name": "Globo Gym King Cobras D",
+          "score": 1,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        5,
+        6
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 7411,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 7414,
+      "label": "Adult D Game 2",
+      "when": "Sun May 31st 8:30PM Baptist Health Iceplex Rink 1",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "Fire Truck Club D",
+          "score": 7,
+          "winner": true
+        },
+        {
+          "name": "Florida Freeze",
+          "score": 6,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        2,
+        3
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 7427,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 7411,
+      "label": "Adult D Consolation",
+      "when": "Sat May 30th 10:45PM Baptist Health Iceplex Rink 1",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": "AlliBladers",
+          "score": 7,
+          "winner": true
+        },
+        {
+          "name": "Frozen Ratz",
+          "score": 4,
+          "winner": false
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        7400
+      ],
+      "bye_seeds": [
+        7
+      ],
+      "advances_to": null,
+      "played": true,
+      "is_final": false,
+      "is_consolation": true
+    },
+    {
+      "game_id": 7427,
+      "label": "Adult D Championship",
+      "when": "Thu Jun 4th 9:00PM Baptist Health Iceplex Rink 2",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": "Oathe HC C3",
+          "score": 3,
+          "winner": true
+        },
+        {
+          "name": "Fire Truck Club D",
+          "score": 1,
+          "winner": false
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        7399,
+        7414
+      ],
+      "bye_seeds": [],
+      "advances_to": null,
+      "played": true,
+      "is_final": true,
+      "is_consolation": false
+    }
+  ]
+}

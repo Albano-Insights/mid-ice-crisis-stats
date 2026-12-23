@@ -26,7 +26,7 @@
       "recent": 1.01,
       "earlier": 0.55,
       "delta": 0.46,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.54,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Entry-level D (medium confidence): 0.33 P/GP in D (26th pct over 21 GP). Adjustments: -0.05 with-vs-without (+1.62 goal diff/game dressed vs +2.00 without). Trajectory: rising (0.55 \u2192 1.01). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Entry-level D (medium confidence): 0.33 P/GP in D (26th pct over 21 GP). Adjustments: -0.05 with-vs-without (+1.62 goal diff/game dressed vs +2.00 without). Lately playing up a level from where they used to (0.55 \u2192 1.01 on the division scale). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Mid Ice Crisis",
@@ -111,8 +111,22 @@
     "momentum": {
       "direction": "cold",
       "value": -0.7,
-      "label": "-0.70/gm"
+      "label": "-0.70/gm",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.27
     }
+  },
+  "points_trend": {
+    "now": 0.27,
+    "before": 0.4,
+    "delta": -0.13,
+    "bar": 0.2,
+    "direction": "same",
+    "now_gp": 11,
+    "before_gp": 10,
+    "season": "WFall 2026"
   },
   "levels": [
     {

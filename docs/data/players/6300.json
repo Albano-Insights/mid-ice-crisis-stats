@@ -26,7 +26,7 @@
       "recent": 0.83,
       "earlier": 1.42,
       "delta": -0.59,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.05,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.63 P/GP in D (44th pct over 43 GP). Adjustments: +0.25 with-vs-without (+0.67 goal diff/game dressed vs -1.30 without). Trajectory: fading (1.42 \u2192 0.83). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.63 P/GP in D (44th pct over 43 GP). Adjustments: +0.25 with-vs-without (+0.67 goal diff/game dressed vs -1.30 without). Lately playing down a level from where they used to (1.42 \u2192 0.83 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club D",
@@ -85,7 +85,6 @@
     "sparkline": [
       0,
       0,
-      0,
       1,
       1,
       3,
@@ -94,12 +93,26 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,11.3 L 26.7,11.3 L 33.3,2.0 L 40.0,11.3 L 46.7,11.3 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,16.0 L 15.0,11.3 L 22.5,11.3 L 30.0,2.0 L 37.5,11.3 L 45.0,11.3 L 52.5,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "hot",
-      "value": 0.75,
-      "label": "+0.75/gm"
+      "value": 0.637,
+      "label": "+0.64/gm",
+      "threshold": 0.5,
+      "window_games": 9,
+      "season": "WFall 2026",
+      "baseline_rate": 0.78
     }
+  },
+  "points_trend": {
+    "now": 0.78,
+    "before": 0.59,
+    "delta": 0.19,
+    "bar": 0.2,
+    "direction": "same",
+    "now_gp": 9,
+    "before_gp": 34,
+    "season": "WFall 2026"
   },
   "levels": [
     {

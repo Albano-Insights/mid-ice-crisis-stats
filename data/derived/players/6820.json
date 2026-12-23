@@ -95,9 +95,6 @@
   "trend": {
     "sparkline": [
       0,
-      0,
-      0,
-      0,
       1,
       0,
       0,
@@ -105,12 +102,25 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 10.0,2.0 L 20.0,16.0 L 30.0,16.0 L 40.0,16.0 L 50.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.25,
-      "label": "steady"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 115 days",
+      "window_games": 7,
+      "season": "WSummer 2026",
+      "days_since": 115
     }
+  },
+  "points_trend": {
+    "now": 0.14,
+    "before": 0.14,
+    "delta": -0.0,
+    "bar": 0.2,
+    "direction": "same",
+    "now_gp": 7,
+    "before_gp": 7,
+    "season": "WSummer 2026"
   },
   "levels": [
     {

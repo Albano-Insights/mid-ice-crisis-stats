@@ -26,7 +26,7 @@
       "recent": 2.28,
       "earlier": 1.78,
       "delta": 0.5,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.85,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid C3 (high confidence): 1.00 P/GP in C2 (54th pct over 3 GP); 0.75 P/GP in C3 (58th pct over 87 GP); 0.67 P/GP in D (82nd pct over 9 GP). Trajectory: rising (1.78 \u2192 2.28). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid C3 (high confidence): 1.00 P/GP in C2 (54th pct over 3 GP); 0.75 P/GP in C3 (58th pct over 87 GP); 0.67 P/GP in D (82nd pct over 9 GP). Lately playing up a level from where they used to (1.78 \u2192 2.28 on the division scale). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Backdoor Bandits",
@@ -146,8 +146,22 @@
     "momentum": {
       "direction": "cold",
       "value": -1.05,
-      "label": "-1.05/gm"
+      "label": "-1.05/gm",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 1.0
     }
+  },
+  "points_trend": {
+    "now": 1.0,
+    "before": 0.72,
+    "delta": 0.28,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 11,
+    "before_gp": 88,
+    "season": "WFall 2026"
   },
   "levels": [
     {

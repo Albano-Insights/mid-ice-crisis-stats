@@ -1,0 +1,200 @@
+{
+  "title": "Adult D Playoffs",
+  "rounds": [
+    "Round 1",
+    "Round 2",
+    "Championship"
+  ],
+  "seed_order": [
+    1,
+    4,
+    5,
+    2,
+    3,
+    6,
+    7,
+    8
+  ],
+  "byes": [
+    1,
+    2
+  ],
+  "games": [
+    {
+      "game_id": 5293,
+      "label": "Adult D 2",
+      "when": "Thu Jan 29th 9:30PM Baptist Health Iceplex Rink 2",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "PB Hooker$ D",
+          "score": 3,
+          "winner": false
+        },
+        {
+          "name": "Puckaneers",
+          "score": 4,
+          "winner": true
+        }
+      ],
+      "seeds": [
+        3,
+        6
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 5296,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 5294,
+      "label": "Adult D 1",
+      "when": "Thu Jan 29th 11:00PM Baptist Health Iceplex Rink 2",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "Globo Gym King Cobras D",
+          "score": 4,
+          "winner": true
+        },
+        {
+          "name": "Florida Freeze",
+          "score": 3,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        4,
+        5
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 5295,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 5297,
+      "label": "Adult D 3",
+      "when": "Tue Feb 3rd 10:30PM Baptist Health Iceplex Rink 1",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": "AlliBladers",
+          "score": 3,
+          "winner": false
+        },
+        {
+          "name": "Frozen Ratz",
+          "score": 5,
+          "winner": true
+        }
+      ],
+      "seeds": [
+        7,
+        8
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": null,
+      "played": true,
+      "is_final": false,
+      "is_consolation": true
+    },
+    {
+      "game_id": 5295,
+      "label": "Adult D 4",
+      "when": "Sun Feb 1st 5:30PM Baptist Health Iceplex Rink 1",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": "Fire Truck Club D",
+          "score": 4,
+          "winner": true
+        },
+        {
+          "name": "Globo Gym King Cobras D",
+          "score": 2,
+          "winner": false
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        5294
+      ],
+      "bye_seeds": [
+        1
+      ],
+      "advances_to": 5298,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 5296,
+      "label": "Adult D 5",
+      "when": "Sun Feb 1st 7:00PM Baptist Health Iceplex Rink 1",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": "Oathe HC C3",
+          "score": 1,
+          "winner": false
+        },
+        {
+          "name": "Puckaneers",
+          "score": 2,
+          "winner": true
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        5293
+      ],
+      "bye_seeds": [
+        2
+      ],
+      "advances_to": 5298,
+      "played": true,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 5298,
+      "label": "Adult D Championship",
+      "when": "Thu Feb 5th 7:45PM Baptist Health Iceplex Rink 1",
+      "round_index": 3,
+      "round": "Championship",
+      "teams": [
+        {
+          "name": "Fire Truck Club D",
+          "score": 0,
+          "winner": false
+        },
+        {
+          "name": "Puckaneers",
+          "score": 4,
+          "winner": true
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        5295,
+        5296
+      ],
+      "bye_seeds": [],
+      "advances_to": null,
+      "played": true,
+      "is_final": true,
+      "is_consolation": false
+    }
+  ]
+}

@@ -26,7 +26,7 @@
       "recent": 0.3,
       "earlier": 1.38,
       "delta": -1.08,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.23,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (medium confidence): 0.55 P/GP in D (49th pct over 11 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.06 with-vs-without (-1.00 goal diff/game dressed vs -1.47 without). Trajectory: fading (1.38 \u2192 0.30). Right where the numbers say they belong.",
+  "verdict": "Top-end D (medium confidence): 0.55 P/GP in D (49th pct over 11 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.06 with-vs-without (-1.00 goal diff/game dressed vs -1.47 without). Lately playing down a level from where they used to (1.38 \u2192 0.30 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -83,9 +83,6 @@
   },
   "trend": {
     "sparkline": [
-      0,
-      0,
-      0,
       1,
       0,
       0,
@@ -94,13 +91,17 @@
       1,
       1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,9.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,2.0 L 53.3,9.0 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,9.0 L 10.0,16.0 L 20.0,16.0 L 30.0,16.0 L 40.0,2.0 L 50.0,9.0 L 60.0,9.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.55,
-      "label": "+0.55/gm"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 262 days",
+      "window_games": 7,
+      "season": "WSpring 2026",
+      "days_since": 262
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

@@ -26,7 +26,7 @@
       "recent": 1.13,
       "earlier": 0.5,
       "delta": 0.63,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.38,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.55 P/GP in C3 (30th pct over 20 GP); 0.32 P/GP in D (25th pct over 25 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.16 with-vs-without (+2.28 goal diff/game dressed vs +1.00 without). Trajectory: rising (0.50 \u2192 1.13). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.55 P/GP in C3 (30th pct over 20 GP); 0.32 P/GP in D (25th pct over 25 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.16 with-vs-without (+2.28 goal diff/game dressed vs +1.00 without). Lately playing up a level from where they used to (0.50 \u2192 1.13 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Oathe HC D",
@@ -109,8 +109,22 @@
     "momentum": {
       "direction": "steady",
       "value": 0.2,
-      "label": "steady"
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.62
     }
+  },
+  "points_trend": {
+    "now": 0.62,
+    "before": 0.31,
+    "delta": 0.31,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 16,
+    "before_gp": 29,
+    "season": "WFall 2026"
   },
   "levels": [
     {

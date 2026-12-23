@@ -26,7 +26,7 @@
       "recent": 1.28,
       "earlier": 2.0,
       "delta": -0.72,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.13,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.20 P/GP in C3 (0th pct over 5 GP); 0.96 P/GP in D (72nd pct over 24 GP); 1.20 P/GP in C4 (83rd pct over 5 GP). Adjustments: -0.04 with-vs-without (+0.79 goal diff/game dressed vs +1.12 without). Trajectory: fading (2.00 \u2192 1.28). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.20 P/GP in C3 (0th pct over 5 GP); 0.96 P/GP in D (72nd pct over 24 GP); 1.20 P/GP in C4 (83rd pct over 5 GP). Adjustments: -0.04 with-vs-without (+0.79 goal diff/game dressed vs +1.12 without). Lately playing down a level from where they used to (2.00 \u2192 1.28 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Ice Dogs",
@@ -96,23 +96,30 @@
   },
   "trend": {
     "sparkline": [
-      0,
-      0,
-      0,
-      1,
-      0,
       1,
       1,
       3,
       1,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,11.3 L 26.7,16.0 L 33.3,11.3 L 40.0,11.3 L 46.7,2.0 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 15.0,11.3 L 30.0,2.0 L 45.0,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 1.1,
-      "label": "+1.10/gm"
+      "direction": "steady",
+      "value": 0.0,
+      "label": "needs 6 games this season",
+      "window_games": 5,
+      "season": "WFall 2026"
     }
+  },
+  "points_trend": {
+    "now": 1.2,
+    "before": 0.83,
+    "delta": 0.37,
+    "bar": 0.21,
+    "direction": "up",
+    "now_gp": 5,
+    "before_gp": 29,
+    "season": "WFall 2026"
   },
   "levels": [
     {

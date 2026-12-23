@@ -2,16 +2,18 @@
   "player_id": 7653,
   "name": "Justin Jennings",
   "is_ours": true,
-  "merged_from": [],
+  "merged_from": [
+    9204
+  ],
   "caliber": {
-    "score": 1.11,
+    "score": 1.04,
     "tier": "D",
     "descriptor": "Solid",
     "label": "Solid D",
-    "graded_gp": 32,
-    "graded_stints": 3,
+    "graded_gp": 36,
+    "graded_stints": 4,
     "confidence": "high",
-    "base_score": 1.36,
+    "base_score": 1.29,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": -0.25,
@@ -23,19 +25,30 @@
       "swing": -2.05
     },
     "trajectory": {
-      "recent": 1.36,
+      "recent": 1.27,
       "earlier": 1.36,
-      "delta": -0.0,
+      "delta": -0.09,
       "direction": "flat"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": -0.14,
+    "gap": -0.46,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (high confidence): 0.72 P/GP in D (70th pct over 32 GP). Adjustments: -0.25 with-vs-without (+0.38 goal diff/game dressed vs +2.43 without). Right where the numbers say they belong.",
+  "verdict": "Solid D (high confidence): 0.72 P/GP in D (70th pct over 32 GP); 0.00 P/GP in C4 (0th pct over 4 GP). Adjustments: -0.25 with-vs-without (+0.38 goal diff/game dressed vs +2.43 without). Right where the numbers say they belong.",
   "current_teams": [
+    {
+      "team": "Skateful Dead",
+      "level_label": "Adult C4",
+      "league_label": "BH Adult",
+      "tier": {
+        "name": "C4",
+        "rung": 1.5,
+        "label": "C4"
+      },
+      "is_us": false
+    },
     {
       "team": "Mid Ice Crisis",
       "level_label": "Adult D1",
@@ -67,54 +80,78 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 2,
-      "assists": 3,
-      "points": 5,
-      "points_per_game": 1.0
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "points_per_game": 0.4
     },
     "L10": {
       "gp": 10,
-      "goals": 3,
+      "goals": 2,
       "assists": 3,
-      "points": 6,
-      "points_per_game": 0.6
+      "points": 5,
+      "points_per_game": 0.5
     },
     "L20": {
       "gp": 20,
-      "goals": 11,
+      "goals": 9,
       "assists": 4,
-      "points": 15,
-      "points_per_game": 0.75
+      "points": 13,
+      "points_per_game": 0.65
     },
     "All": {
-      "gp": 32,
+      "gp": 36,
       "goals": 18,
       "assists": 5,
       "points": 23,
-      "points_per_game": 0.72
+      "points_per_game": 0.64
     }
   },
   "trend": {
     "sparkline": [
       0,
       0,
-      0,
-      1,
-      0,
       3,
       0,
       0,
+      0,
+      0,
       1,
+      0,
       1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,11.3 L 26.7,16.0 L 33.3,2.0 L 40.0,16.0 L 46.7,16.0 L 53.3,11.3 L 60.0,11.3\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,2.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,11.3 L 53.3,16.0 L 60.0,11.3\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.85,
-      "label": "+0.85/gm"
+      "direction": "steady",
+      "value": -0.3,
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.5
     }
   },
+  "points_trend": {
+    "now": 0.5,
+    "before": 0.71,
+    "delta": -0.21,
+    "bar": 0.2,
+    "direction": "down",
+    "now_gp": 12,
+    "before_gp": 24,
+    "season": "WFall 2026"
+  },
   "levels": [
+    {
+      "tier": "C4",
+      "gp": 4,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "points_per_game": 0.0,
+      "division_avg_ppg": 0.74,
+      "pct": 0.0
+    },
     {
       "tier": "D",
       "gp": 32,
@@ -154,17 +191,49 @@
     {
       "season_label": "WFall 2026",
       "first_date": "2026-09-17",
-      "gp": 8,
+      "gp": 12,
       "points": 6,
       "goals": 3,
       "assists": 3,
       "teams": [
+        "Skateful Dead (Adult C4)",
         "Mid Ice Crisis (Adult D1)"
       ],
-      "points_per_game": 0.75
+      "points_per_game": 0.5
     }
   ],
   "stints": [
+    {
+      "team": "Skateful Dead",
+      "season_label": "WFall 2026",
+      "season_id": 19,
+      "league_label": "BH Adult",
+      "level_label": "Adult C4",
+      "tier": {
+        "name": "C4",
+        "rung": 1.5,
+        "label": "C4"
+      },
+      "is_us": false,
+      "gp": 4,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "pims": 2,
+      "points_per_game": 0.0,
+      "rank": {
+        "pct": 0.0,
+        "rank": 91,
+        "of": 91,
+        "division_avg_ppg": 0.74,
+        "peers": "all skaters"
+      },
+      "first_date": "2026-10-04",
+      "last_date": "2026-12-13",
+      "graded": true,
+      "rung": 0.75,
+      "weight": 3.97
+    },
     {
       "team": "Mid Ice Crisis",
       "season_label": "WFall 2026",
@@ -667,6 +736,21 @@
     },
     {
       "date": "2026-10-04",
+      "game_id": 8823,
+      "team": "Skateful Dead",
+      "opponent": "Ice Dogs",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-10-04",
       "game_id": 8829,
       "team": "Mid Ice Crisis",
       "opponent": "Oathe HC D",
@@ -681,6 +765,21 @@
       "pims": 0
     },
     {
+      "date": "2026-10-11",
+      "game_id": 8866,
+      "team": "Skateful Dead",
+      "opponent": "Motorboatin' Joes",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 2
+    },
+    {
       "date": "2026-10-18",
       "game_id": 9643,
       "team": "Mid Ice Crisis",
@@ -690,6 +789,21 @@
       "tier": "D",
       "league_label": "BH Adult",
       "is_us": true,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-11-08",
+      "game_id": 8990,
+      "team": "Skateful Dead",
+      "opponent": "Bandits",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
       "goals": 0,
       "assists": 0,
       "pts": 0,
@@ -726,6 +840,21 @@
       "pims": 0
     },
     {
+      "date": "2026-12-13",
+      "game_id": 9693,
+      "team": "Skateful Dead",
+      "opponent": "Zambronies",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C4",
+      "tier": "C4",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
       "date": "2026-12-20",
       "game_id": 9703,
       "team": "Mid Ice Crisis",
@@ -744,7 +873,8 @@
   "position": "F",
   "teams": [
     "Globo Gym King Cobras D",
-    "Mid Ice Crisis"
+    "Mid Ice Crisis",
+    "Skateful Dead"
   ],
   "division_teams": [
     "Globo Gym King Cobras D",
@@ -757,11 +887,11 @@
     "seasons": 3
   },
   "league_mix": {
-    "games": 32,
+    "games": 36,
     "our_league_pct": 100,
-    "d_pct": 100,
+    "d_pct": 89,
     "by_league": {
-      "BH Adult": 32
+      "BH Adult": 36
     }
   },
   "vs_us": null,

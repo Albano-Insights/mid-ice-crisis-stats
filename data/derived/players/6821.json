@@ -2,40 +2,53 @@
   "player_id": 6821,
   "name": "Chris Rhomberg",
   "is_ours": true,
-  "merged_from": [],
+  "merged_from": [
+    7673
+  ],
   "caliber": {
-    "score": 2.12,
+    "score": 2.3,
     "tier": "C3",
-    "descriptor": "Solid",
-    "label": "Solid C3",
-    "graded_gp": 12,
-    "graded_stints": 2,
-    "confidence": "medium",
-    "base_score": 1.87,
+    "descriptor": "Top-end",
+    "label": "Top-end C3",
+    "graded_gp": 33,
+    "graded_stints": 5,
+    "confidence": "high",
+    "base_score": 2.05,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.25,
     "wowy": {
-      "with_diff": 2.71,
-      "without_diff": -1.44,
-      "with_gp": 7,
-      "without_gp": 9,
-      "swing": 4.15
+      "with_diff": 2.88,
+      "without_diff": 0.7,
+      "with_gp": 8,
+      "without_gp": 20,
+      "swing": 2.18
     },
     "trajectory": {
-      "recent": 1.64,
+      "recent": 2.01,
       "earlier": 2.1,
-      "delta": -0.46,
-      "direction": "fading"
+      "delta": -0.09,
+      "direction": "flat"
     }
   },
   "fit": {
     "direction": "below",
-    "gap": -0.88,
+    "gap": -0.7,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid C3 (medium confidence): 1.57 P/GP in D (93rd pct over 7 GP); 1.60 P/GP in C4 (90th pct over 5 GP). Adjustments: +0.25 with-vs-without (+2.71 goal diff/game dressed vs -1.44 without). Trajectory: fading (2.10 \u2192 1.64). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end C3 (high confidence): 0.90 P/GP in C3 (63rd pct over 21 GP); 1.62 P/GP in D (93rd pct over 8 GP); 1.60 P/GP in C4 (90th pct over 5 GP). Adjustments: +0.25 with-vs-without (+2.88 goal diff/game dressed vs +0.70 without). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
+    {
+      "team": "Mid Ice Crisis",
+      "level_label": "Adult D1",
+      "league_label": "BH Adult",
+      "tier": {
+        "name": "D",
+        "rung": 1.25,
+        "label": "D1"
+      },
+      "is_us": true
+    },
     {
       "team": "Globo Gym King Cobras C2",
       "level_label": "Adult C2",
@@ -57,6 +70,17 @@
         "label": "C4"
       },
       "is_us": false
+    },
+    {
+      "team": "Globo Gym King Cobras C3",
+      "level_label": "Adult C3 Upper",
+      "league_label": "BH Adult",
+      "tier": {
+        "name": "C3",
+        "rung": 2.25,
+        "label": "C3 Upper"
+      },
+      "is_us": false
     }
   ],
   "past_teams": [
@@ -74,56 +98,70 @@
     }
   ],
   "latest_season_label": "WFall 2026",
-  "on_our_roster_now": false,
+  "on_our_roster_now": true,
   "windows": {
     "L5": {
       "gp": 5,
       "goals": 7,
-      "assists": 1,
-      "points": 8,
-      "points_per_game": 1.6
+      "assists": 0,
+      "points": 7,
+      "points_per_game": 1.4
     },
     "L10": {
       "gp": 10,
-      "goals": 13,
-      "assists": 1,
-      "points": 14,
-      "points_per_game": 1.4
+      "goals": 9,
+      "assists": 4,
+      "points": 13,
+      "points_per_game": 1.3
     },
     "L20": {
-      "gp": 13,
-      "goals": 17,
-      "assists": 2,
+      "gp": 20,
+      "goals": 13,
+      "assists": 6,
       "points": 19,
-      "points_per_game": 1.46
+      "points_per_game": 0.95
     },
     "All": {
-      "gp": 13,
-      "goals": 17,
-      "assists": 2,
-      "points": 19,
-      "points_per_game": 1.46
+      "gp": 35,
+      "goals": 31,
+      "assists": 9,
+      "points": 40,
+      "points_per_game": 1.14
     }
   },
   "trend": {
     "sparkline": [
-      2,
-      1,
-      2,
       1,
       0,
-      0,
+      1,
+      2,
       2,
       3,
       1,
+      0,
+      1,
       2
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,6.7 L 6.7,11.3 L 13.3,6.7 L 20.0,11.3 L 26.7,16.0 L 33.3,16.0 L 40.0,6.7 L 46.7,2.0 L 53.3,11.3 L 60.0,6.7\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,16.0 L 13.3,11.3 L 20.0,6.7 L 26.7,6.7 L 33.3,2.0 L 40.0,11.3 L 46.7,16.0 L 53.3,11.3 L 60.0,6.7\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
       "value": 0.45,
-      "label": "steady"
+      "label": "steady",
+      "threshold": 0.57,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 1.13
     }
+  },
+  "points_trend": {
+    "now": 1.13,
+    "before": 1.15,
+    "delta": -0.02,
+    "bar": 0.29,
+    "direction": "same",
+    "now_gp": 15,
+    "before_gp": 20,
+    "season": "WFall 2026"
   },
   "levels": [
     {
@@ -138,13 +176,23 @@
     },
     {
       "tier": "D",
-      "gp": 7,
-      "goals": 10,
+      "gp": 8,
+      "goals": 12,
       "assists": 1,
-      "points": 11,
-      "points_per_game": 1.57,
+      "points": 13,
+      "points_per_game": 1.62,
       "division_avg_ppg": 0.8,
       "pct": 92.8
+    },
+    {
+      "tier": "C3",
+      "gp": 21,
+      "goals": 12,
+      "assists": 7,
+      "points": 19,
+      "points_per_game": 0.9,
+      "division_avg_ppg": 0.89,
+      "pct": 62.8
     },
     {
       "tier": "C2",
@@ -171,20 +219,69 @@
       "points_per_game": 1.57
     },
     {
-      "season_label": "WFall 2026",
-      "first_date": "2026-09-19",
+      "season_label": "WSpring 2026",
+      "first_date": "2026-04-16",
       "gp": 6,
-      "points": 8,
-      "goals": 7,
+      "points": 6,
+      "goals": 5,
       "assists": 1,
       "teams": [
-        "Globo Gym King Cobras C2 (Adult C2)",
-        "Skateful Dead (Adult C4)"
+        "Globo Gym King Cobras C3 (Adult C3 Lower)"
       ],
-      "points_per_game": 1.33
+      "points_per_game": 1.0
+    },
+    {
+      "season_label": "WSummer 2026",
+      "first_date": "2026-06-18",
+      "gp": 7,
+      "points": 6,
+      "goals": 4,
+      "assists": 2,
+      "teams": [
+        "Globo Gym King Cobras C3 (Adult C3 Lower)"
+      ],
+      "points_per_game": 0.86
+    },
+    {
+      "season_label": "WFall 2026",
+      "first_date": "2026-09-19",
+      "gp": 15,
+      "points": 17,
+      "goals": 12,
+      "assists": 5,
+      "teams": [
+        "Mid Ice Crisis (Adult D1)",
+        "Globo Gym King Cobras C2 (Adult C2)",
+        "Skateful Dead (Adult C4)",
+        "Globo Gym King Cobras C3 (Adult C3 Upper)"
+      ],
+      "points_per_game": 1.13
     }
   ],
   "stints": [
+    {
+      "team": "Mid Ice Crisis",
+      "season_label": "WFall 2026",
+      "season_id": 19,
+      "league_label": "BH Adult",
+      "level_label": "Adult D1",
+      "tier": {
+        "name": "D",
+        "rung": 1.25,
+        "label": "D1"
+      },
+      "is_us": true,
+      "gp": 1,
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "pims": 0,
+      "points_per_game": 2.0,
+      "rank": null,
+      "first_date": "2026-10-04",
+      "last_date": "2026-10-04",
+      "graded": false
+    },
     {
       "team": "Globo Gym King Cobras C2",
       "season_label": "WFall 2026",
@@ -238,6 +335,99 @@
       "graded": true,
       "rung": 2.1,
       "weight": 5.0
+    },
+    {
+      "team": "Globo Gym King Cobras C3",
+      "season_label": "WFall 2026",
+      "season_id": 19,
+      "league_label": "BH Adult",
+      "level_label": "Adult C3 Upper",
+      "tier": {
+        "name": "C3",
+        "rung": 2.25,
+        "label": "C3 Upper"
+      },
+      "is_us": false,
+      "gp": 8,
+      "goals": 3,
+      "assists": 4,
+      "points": 7,
+      "pims": 4,
+      "points_per_game": 0.88,
+      "rank": {
+        "pct": 67.8,
+        "rank": 30,
+        "of": 91,
+        "division_avg_ppg": 0.8,
+        "peers": "all skaters"
+      },
+      "first_date": "2026-09-19",
+      "last_date": "2026-12-13",
+      "graded": true,
+      "rung": 2.52,
+      "weight": 7.98
+    },
+    {
+      "team": "Globo Gym King Cobras C3",
+      "season_label": "WSummer 2026",
+      "season_id": 18,
+      "league_label": "BH Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 7,
+      "goals": 4,
+      "assists": 2,
+      "points": 6,
+      "pims": 16,
+      "points_per_game": 0.86,
+      "rank": {
+        "pct": 53.1,
+        "rank": 46,
+        "of": 97,
+        "division_avg_ppg": 0.98,
+        "peers": "all skaters"
+      },
+      "first_date": "2026-06-18",
+      "last_date": "2026-08-26",
+      "graded": true,
+      "rung": 1.8,
+      "weight": 6.3
+    },
+    {
+      "team": "Globo Gym King Cobras C3",
+      "season_label": "WSpring 2026",
+      "season_id": 14,
+      "league_label": "BH Adult",
+      "level_label": "Adult C3 Lower",
+      "tier": {
+        "name": "C3",
+        "rung": 1.75,
+        "label": "C3 Lower"
+      },
+      "is_us": false,
+      "gp": 6,
+      "goals": 5,
+      "assists": 1,
+      "points": 6,
+      "pims": 2,
+      "points_per_game": 1.0,
+      "rank": {
+        "pct": 67.3,
+        "rank": 30,
+        "of": 99,
+        "division_avg_ppg": 0.9,
+        "peers": "all skaters"
+      },
+      "first_date": "2026-04-16",
+      "last_date": "2026-05-27",
+      "graded": true,
+      "rung": 2.01,
+      "weight": 4.95
     },
     {
       "team": "Globo Gym King Cobras D",
@@ -378,6 +568,216 @@
       "pims": 2
     },
     {
+      "date": "2026-04-16",
+      "game_id": 5811,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "FLs Bar and Lounge",
+      "season_label": "WSpring 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-04-26",
+      "game_id": 6511,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Narwhals C3",
+      "season_label": "WSpring 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 2,
+      "assists": 0,
+      "pts": 2,
+      "pims": 0
+    },
+    {
+      "date": "2026-05-03",
+      "game_id": 6470,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Motorboatin' Joes",
+      "season_label": "WSpring 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-05-20",
+      "game_id": 6532,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Wolves",
+      "season_label": "WSpring 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-05-23",
+      "game_id": 5986,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Ice Dogs",
+      "season_label": "WSpring 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 1,
+      "pts": 2,
+      "pims": 2
+    },
+    {
+      "date": "2026-05-27",
+      "game_id": 7397,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Underdawgs C3",
+      "season_label": "WSpring 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-06-18",
+      "game_id": 7570,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Narwhals C3",
+      "season_label": "WSummer 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 2,
+      "assists": 0,
+      "pts": 2,
+      "pims": 12
+    },
+    {
+      "date": "2026-06-25",
+      "game_id": 7603,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "FLs Bar and Lounge",
+      "season_label": "WSummer 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 1,
+      "pts": 2,
+      "pims": 0
+    },
+    {
+      "date": "2026-07-12",
+      "game_id": 7707,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Oathe HC C3",
+      "season_label": "WSummer 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-08-13",
+      "game_id": 8630,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Mighty Schmucks",
+      "season_label": "WSummer 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-08-16",
+      "game_id": 7873,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Narwhals C3",
+      "season_label": "WSummer 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-08-23",
+      "game_id": 7907,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Mighty Schmucks",
+      "season_label": "WSummer 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-08-26",
+      "game_id": 8596,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Oathe HC C3",
+      "season_label": "WSummer 2026",
+      "level_label": "Adult C3 Lower",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 4
+    },
+    {
+      "date": "2026-09-19",
+      "game_id": 8755,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Fire Truck Club C3",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 0
+    },
+    {
       "date": "2026-09-19",
       "game_id": 8757,
       "team": "Skateful Dead",
@@ -408,6 +808,81 @@
       "pims": 0
     },
     {
+      "date": "2026-10-04",
+      "game_id": 8829,
+      "team": "Mid Ice Crisis",
+      "opponent": "Oathe HC D",
+      "season_label": "WFall 2026",
+      "level_label": "Adult D1",
+      "tier": "D",
+      "league_label": "BH Adult",
+      "is_us": true,
+      "goals": 2,
+      "assists": 0,
+      "pts": 2,
+      "pims": 0
+    },
+    {
+      "date": "2026-10-07",
+      "game_id": 8846,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Dynamo Miami",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-10-14",
+      "game_id": 8878,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Lobos",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 1,
+      "pts": 1,
+      "pims": 4
+    },
+    {
+      "date": "2026-10-21",
+      "game_id": 9650,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Fire Truck Club C3",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
+      "pims": 0
+    },
+    {
+      "date": "2026-11-04",
+      "game_id": 8971,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Hockers",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
+    },
+    {
       "date": "2026-11-08",
       "game_id": 8990,
       "team": "Skateful Dead",
@@ -423,6 +898,21 @@
       "pims": 4
     },
     {
+      "date": "2026-11-15",
+      "game_id": 9666,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Broward Benders",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 2,
+      "pts": 2,
+      "pims": 0
+    },
+    {
       "date": "2026-11-21",
       "game_id": 9047,
       "team": "Skateful Dead",
@@ -435,6 +925,36 @@
       "goals": 3,
       "assists": 0,
       "pts": 3,
+      "pims": 0
+    },
+    {
+      "date": "2026-11-23",
+      "game_id": 9677,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Lobos",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 1,
+      "assists": 0,
+      "pts": 1,
+      "pims": 0
+    },
+    {
+      "date": "2026-12-13",
+      "game_id": 9690,
+      "team": "Globo Gym King Cobras C3",
+      "opponent": "Fire Truck Club C3",
+      "season_label": "WFall 2026",
+      "level_label": "Adult C3 Upper",
+      "tier": "C3",
+      "league_label": "BH Adult",
+      "is_us": false,
+      "goals": 0,
+      "assists": 0,
+      "pts": 0,
       "pims": 0
     },
     {
@@ -471,45 +991,55 @@
   "position": "F",
   "teams": [
     "Globo Gym King Cobras C2",
+    "Globo Gym King Cobras C3",
     "Globo Gym King Cobras D",
+    "Mid Ice Crisis",
     "Skateful Dead"
   ],
   "division_teams": [
-    "Globo Gym King Cobras D"
+    "Globo Gym King Cobras D",
+    "Mid Ice Crisis"
   ],
   "tenure": {
     "first_date": "2025-10-19",
     "last_date": "2026-12-15",
     "days": 422,
-    "seasons": 2
+    "seasons": 4
   },
   "league_mix": {
-    "games": 13,
+    "games": 35,
     "our_league_pct": 100,
-    "d_pct": 54,
+    "d_pct": 23,
     "by_league": {
-      "BH Adult": 13
+      "BH Adult": 35
     }
   },
   "vs_us": null,
   "situational": {
     "points_by_period": {
-      "1": 3,
-      "2": 3,
+      "1": 4,
+      "2": 5,
       "3": 4,
       "OT": 0
     },
     "late_close_points": 2,
     "pp_points": 0,
-    "game_winners": 1
+    "game_winners": 2
   },
   "wowy": {
-    "with_diff": 2.71,
-    "without_diff": -1.44,
-    "with_gp": 7,
-    "without_gp": 9,
-    "swing": 4.15
+    "with_diff": 2.88,
+    "without_diff": 0.7,
+    "with_gp": 8,
+    "without_gp": 20,
+    "swing": 2.18
   },
-  "plus_minus": null,
-  "division_teams_now": []
+  "plus_minus": {
+    "plus": 3,
+    "minus": 2,
+    "plus_minus": 1,
+    "goals_tagged": 5
+  },
+  "division_teams_now": [
+    "Mid Ice Crisis"
+  ]
 }

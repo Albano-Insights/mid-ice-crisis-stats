@@ -65,31 +65,45 @@ const TIPS = {
   A1: "Primary assist -- the pass immediately before the goal.",
   A2: "Secondary assist -- the pass before that. Awarded less often than a primary assist.",
   "P/GP": "Points per game played. The rate stat that's fair to compare across players who've missed games.",
-  PIM: "Penalty minutes. League median is modest -- 20+ for a season is a real habit, not bad luck.",
+  PIM: "Penalty minutes. Most players finish a season with few, so 20 or more is a habit rather than bad luck.",
   Hat: "Hat tricks -- games with 3+ goals by that player.",
   GP: "Games played.",
-  Momentum: "Half-split trend (2nd half of the window minus 1st half) in Points, plus a lower-weighted "
-    + "trend in Goals. This is the default sort: positive means heating up lately, negative means cooling off, "
-    + "near zero means steady.",
-  "SV%": "Save Percentage = saves / shots faced. .900 is a rough replacement level in this league; .910+ is strong.",
+  Momentum: "Are they scoring more or less than usual lately? Compares their last 10 games this season "
+    + "with how much they normally score. Hot = better than usual for them, Cold = worse, Steady = about the same. "
+    + "Everyone is measured against themselves, so a 0.4-a-game defenceman can be Hot and a 2-a-game scorer can be Cold. "
+    + "Needs at least 6 games this season before it will say anything.",
+  MomentumInactive: "They haven't played in over 45 days, so there's nothing current to judge. "
+    + "Their old streak isn't shown because it's over.",
+  "SV%": "Save percentage — the share of shots the goalie stopped. About .900 is par for this league; .910 or better is strong.",
   GAA: "Goals Against Average -- goals allowed per 60 minutes. Lower is better.",
   "W-L": "Goalie win-loss record in games they started.",
   Streak: "Consecutive games with the same result (win, loss, or tie), most recent first.",
   "Goal Diff": "Goals for minus goals against, cumulative across all tracked seasons.",
-  Form: "Recent points-pace trend: 2 points for a win, 1 for a tie, 0 for a loss, half-split over the last games.",
-  Caliber: "Caliber grade, from every team and league this player has played in. Each stint is placed on the "
-    + "D→C3→C2→C1→B→A ladder by its division, pulled up or down by where the player's P/GP ranked in that division, "
-    + "then averaged by games played. 'Top-end D' ≈ 'Entry-level C3'.",
-  Confidence: "How many graded games back the grade: L = under 10, M = 10-29, H = 30+.",
-  Fit: "Grade vs. the division they're in right now: 'plays up' = grading at least half a rung above it, "
-    + "'depth' = at least half a rung below, 'level' = in between.",
-  "Div. Rank": "Percentile of this player's P/GP among every skater with 3+ GP in that division that season "
-    + "(higher is better), and their rank in it.",
+  Form: "How the team has been doing lately. A win counts 2, a tie 1, a loss 0, and it compares the back half "
+    + "of their recent games with the front half.",
+  Caliber: "How good a player this is, judged across every team and league they've played in. "
+    + "Divisions go D (lowest), C3, C2, C1, B, A. Each spell with a team starts at its division, then moves up or "
+    + "down depending on how they scored against everyone else in it. The spells are averaged, with the longer "
+    + "and more recent ones counting more — hockey from two years ago counts about half as much as this month's. "
+    + "Being the best player in D grades about the same as holding your own in C3.",
+  Confidence: "How much hockey the grade is based on. H = 30 games or more, M = 10 to 29, L = under 10. "
+    + "A low one means treat the grade as a first impression.",
+  Fit: "How they're doing against the division they're in right now. 'plays up' = good enough for a higher "
+    + "division, 'depth' = a role player at this one, 'level' = right where they belong. "
+    + "This is about which division suits them, not whether they're on a hot streak.",
+  "Div. Rank": "Where their scoring ranked against everyone else in that division that season. "
+    + "90th means they outscored 90 out of every 100 skaters in it. Only players with 3 or more games are counted. "
+    + "Where enough of a division has positions filled in, defencemen are ranked against defencemen instead of "
+    + "against forwards — the chip says which.",
   Tenure: "Time in the league site's system: first game anywhere to now, and how many seasons (any league) they've been rostered in.",
   "D %": "Share of all their games played in a D division (either adult league). Low = most of their hockey is at a higher level.",
-  Trajectory: "Caliber over the last 12 months vs. everything before: rising / fading if it moved a quarter rung or more.",
-  WOWY: "With-or-without-you: the team's goal differential per game with this player dressed minus without (game grain, our division only). Feeds the grade at up to ±0.25 rungs.",
-  Persistence: "Being kept on a roster at your top level season after season is evidence a points-only grade can't see. +0.15 per extra season, capped at +0.30.",
+  Trajectory: "Which DIVISION they've been playing in lately, compared with earlier in their career — not how much they score. "
+    + "Moving down a level is usually a roster choice, not a decline.",
+  WOWY: "How the team does with this player in the lineup compared with without them — goals scored minus goals "
+    + "allowed per game, from our division only. It nudges the grade slightly, never more than a quarter of a division.",
+  Persistence: "Getting asked back to the same level season after season says something a points total can't — "
+    + "checkers and stay-at-home defencemen keep their spot by being useful. Worth a small bump to the grade, "
+    + "and a small one only.",
   "vs Us": "This player's line against our team specifically, and our record in those games.",
   Clutch: "Points on third-period or OT goals while the game was within one — 'late & close'.",
   "+/-": "True plus/minus from on-ice tags: +1 on the ice for an even-strength or shorthanded goal for, −1 against; power-play goals count for nobody. Only goals someone has tagged from the film count — hover for coverage. For opponents it comes from our games only, i.e. their +/− against us.",
@@ -134,9 +148,17 @@ function tipTh(label, tipKey) {
 
 function momentumBadge(momentum, { compact = false } = {}) {
   if (!momentum) return null;
-  const band = momentum.direction === "hot" ? "mb-hi" : momentum.direction === "cold" ? "mb-lo" : "mb-md";
-  const arrow = momentum.direction === "hot" ? "▲" : momentum.direction === "cold" ? "▼" : "►";
-  return el("span", { class: `mb ${band}`, "data-tip": TIPS.Momentum }, compact ? arrow : `${arrow} ${momentum.label}`);
+  // "inactive" is not a fourth flavour of hot/cold -- it means the window has closed and we are
+  // deliberately declining to call a direction, so it gets the muted band and a pause glyph
+  // rather than the steady arrow, which would read as "measured, and flat".
+  const band = momentum.direction === "hot" ? "mb-hi"
+    : momentum.direction === "cold" ? "mb-lo"
+    : momentum.direction === "inactive" ? "mb-off" : "mb-md";
+  const arrow = momentum.direction === "hot" ? "▲"
+    : momentum.direction === "cold" ? "▼"
+    : momentum.direction === "inactive" ? "⏸" : "►";
+  const tip = momentum.direction === "inactive" ? TIPS.MomentumInactive : TIPS.Momentum;
+  return el("span", { class: `mb ${band}`, "data-tip": tip }, compact ? arrow : `${arrow} ${momentum.label}`);
 }
 
 // ---------------------------------------------------------------------------
@@ -636,11 +658,12 @@ function lowdownLeagueBody(league) {
 async function renderOverview() {
   const view = document.getElementById("view-overview");
   view.innerHTML = "";
-  const [summary, ourLb, standings, insights, outliers, teamPace, outlook, lowdown] = await Promise.all([
+  const [summary, ourLb, standings, insights, outliers, teamPace, outlook, lowdown, playoffs] = await Promise.all([
     loadJSON("team_summary.json"), loadJSON("player_leaderboards.json"), loadJSON("standings.json"),
     loadJSON("league_insights.json"), loadJSON("league_outliers.json"), loadJSON("team_pace.json"),
     loadJSON("outlook.json").catch(() => ({})),
     loadJSON("league_lowdown.json").catch(() => ({ week: {}, league: null })),
+    loadJSON("playoffs.json").catch(() => ({})),
   ]);
   await ensureSpotlightIds();
   const o = summary.overall;
@@ -693,6 +716,16 @@ async function renderOverview() {
     outlookBody,
   ]));
 
+  // Playoffs. The card is absent, not empty, for a season with no tree posted -- the league books
+  // the ice midway through, so for the first half of a season there is genuinely nothing to show,
+  // and an empty "Playoffs" card every October would read as missing data.
+  const playoffCard = el("div", { class: "card", hidden: true }, [
+    el("div", { class: "sec", id: "ov-playoff-title" }, "Playoffs"),
+    el("p", { class: "muted small", id: "ov-playoff-note" }),
+    el("div", { id: "ov-playoff-body" }),
+  ]);
+  view.appendChild(playoffCard);
+
   // Trends + pace share one card: the same grains, and the division's cumulative goal diff sits
   // beside ours so "are we on pace" is one look.
   await renderTrendsCard(view);
@@ -722,6 +755,21 @@ async function renderOverview() {
     );
     standingsBody.replaceChildren(standingsCard(standings, seasonId) || el("p", { class: "empty-state" }, "No standings for this season."));
 
+    const po = playoffs[seasonId];
+    playoffCard.hidden = !po;
+    if (po) {
+      document.getElementById("ov-playoff-title").replaceChildren(...[
+        po.title,
+        el("span", { class: "lowdown-scope" },
+          po.complete ? `Final · ${po.games_played} games`
+            : `${po.games_played} of ${po.games_total} played`),
+      ]);
+      document.getElementById("ov-playoff-note").replaceChildren(po.projected_seeding
+        ? "The league posts the bracket -- dates, rinks and game numbers -- before the seeding is settled. Dotted names are this page filling the blanks from the table above, and are replaced the moment the league names them."
+        : "The league's own bracket for this season.");
+      document.getElementById("ov-playoff-body").replaceChildren(bracket(po));
+    }
+
     outlookBody.replaceChildren(el("p", { class: "muted small" }, "Loading…"));
     const week = (lowdown.week || {})[seasonId];
     // The window label rides in the title row, the way the league card carries its scope, so the
@@ -749,8 +797,13 @@ async function renderOverview() {
     const items = [];
     for (const i of (insights[seasonId] || {}).insights || []) items.push({ icon: INSIGHT_ICON[i.kind] || "•", head: i.headline, detail: i.detail });
     const lb = ourLb.by_season[seasonId] || [];
-    for (const r of [...lb].filter((r) => r.games_played >= 3 && r.momentum.value > 0.3).sort((a, b) => b.momentum.value - a.momentum.value).slice(0, 3))
-      items.push({ icon: "📈", head: `${r.name} is rising`, detail: `Momentum +${r.momentum.value.toFixed(2)}/gm · ${r.points} pts in ${r.games_played} GP`, pid: r.player_id });
+    // Ask the engine, don't re-derive. This used to filter on `games_played >= 3 && value > 0.3`,
+    // a third definition of "rising" alongside the badge's and the builder's -- so 44 players were
+    // announced here as rising while the badge on their own row read steady, because 0.3 is below
+    // most players' own bar. The direction already encodes the window, the sample minimum and the
+    // per-player threshold; anything else here will drift away from it again.
+    for (const r of [...lb].filter((r) => r.momentum.direction === "hot").sort((a, b) => b.momentum.value - a.momentum.value).slice(0, 3))
+      items.push({ icon: "📈", head: `${r.name} is rising`, detail: `+${r.momentum.value.toFixed(2)}/gm vs their own ${r.momentum.threshold?.toFixed(2) ?? "0.50"} bar · ${r.points} pts in ${r.games_played} GP`, pid: r.player_id });
     for (const r of [...lb].filter((r) => r.plus_minus_tagged != null && r.plus_minus_tagged > 0).sort((a, b) => b.plus_minus_tagged - a.plus_minus_tagged).slice(0, 2))
       items.push({ icon: "🛡️", head: `${r.name} is +${r.plus_minus_tagged} in tagged goals`, detail: "Best on the team where someone has tagged the film.", pid: r.player_id });
     const seen = new Set();
@@ -860,6 +913,70 @@ function divisionUpcomingStrip(block, todayIso) {
     el("div", { class: "rstrip" }, rows.map(card)),
   ]);
 }
+
+// ----------------------------------------------------------------------
+// Playoff bracket
+// ----------------------------------------------------------------------
+// One column per round, straight off the league's own tree page (see lib/playoff_tree.py). The
+// bracket is NOT drawn with connector lines on purpose: this league's trees are not clean ladders
+// -- the top seeds get byes, a consolation game is scheduled alongside and feeds nothing, and the
+// field has been seven teams some seasons and eight others -- so a slot says in words where its
+// team comes from, which holds for any shape and still reads on a phone.
+function bracketTeam(t) {
+  const lost = t.score != null && !t.winner;
+  const cls = ["bracket-team", t.winner ? "won" : "", lost ? "lost" : "", t.projected ? "projected" : ""].filter(Boolean).join(" ");
+  const who = t.name
+    ? el("span", { class: "who" }, [t.name, t.is_us ? " " : null, t.is_us ? el("span", { class: "muted small" }, "· us") : null].filter(Boolean))
+    : el("span", { class: "who awaiting" }, t.awaiting || "To be decided");
+  return el("div", { class: cls, ...(t.projected ? { "data-tip": "Projected from the current standings, not yet announced by the league." } : {}) }, [
+    el("span", { class: "seed" }, t.seed ? `#${t.seed}` : ""),
+    who,
+    el("span", { class: "score" }, t.score == null ? "" : String(t.score)),
+  ]);
+}
+
+function bracketGame(g) {
+  const cls = ["bracket-game", g.involves_us ? "is-us" : "", g.is_consolation ? "is-cons" : ""].filter(Boolean).join(" ");
+  return el("div", { class: cls }, [
+    ...g.teams.map(bracketTeam),
+    el("div", { class: "bracket-when" }, [
+      g.is_consolation ? el("span", {}, "Consolation · ") : null,
+      g.when || g.label || "",
+    ].filter(Boolean)),
+  ]);
+}
+
+function bracket(po) {
+  const wrap = el("div");
+  if (po.champion) {
+    wrap.appendChild(el("div", { class: "bracket-champ" }, [
+      el("strong", {}, `${po.champion} won ${po.season_label}`),
+      el("span", { class: "muted small" }, po.we_won ? "That is us." : "We did not."),
+    ]));
+  }
+  const cols = el("div", { class: "bracket" });
+  // Round indexes start at 1 (column 0 of the tree page is the seed list), and a season can skip a
+  // round label, so group by the round_index the parser recorded rather than by position.
+  const byRound = new Map();
+  for (const g of po.games) {
+    if (!byRound.has(g.round_index)) byRound.set(g.round_index, []);
+    byRound.get(g.round_index).push(g);
+  }
+  for (const ri of [...byRound.keys()].sort((a, b) => a - b)) {
+    const games = byRound.get(ri);
+    cols.appendChild(el("div", { class: "bracket-round" }, [
+      el("div", { class: "label" }, games[0].round || `Round ${ri}`),
+      ...games.map(bracketGame),
+    ]));
+  }
+  wrap.appendChild(cols);
+  if (po.byes.length) {
+    wrap.appendChild(el("p", { class: "muted small", style: "margin:0.5rem 0 0" },
+      `Bye to ${po.byes.length === 1 ? "seed" : "seeds"} ${po.byes.map((b) => `#${b}`).join(" and ")}.`));
+  }
+  return wrap;
+}
+
 
 function outlookTable(o, recaps) {
   if (!o || !o.teams.length) return el("p", { class: "empty-state" }, "No schedule for this season yet.");
@@ -2105,10 +2222,57 @@ function caliberBadge(caliber, { compact = false } = {}) {
   ]);
 }
 
+// The caliber-LEVEL arrow. It belongs only beside the caliber grade, and it says "level" out loud:
+// as a bare "rising"/"fading" chip next to a points sparkline it read as a claim about scoring and
+// was frequently the opposite of one.
 function trajectoryBadge(traj) {
   if (!traj || traj.direction === "flat") return null;
-  const up = traj.direction === "rising";
-  return el("span", { class: `mb ${up ? "mb-hi" : "mb-lo"}`, "data-tip": `${TIPS.Trajectory} Here: ${traj.earlier.toFixed(2)} → ${traj.recent.toFixed(2)}.` }, up ? "↗ rising" : "↘ fading");
+  const up = traj.direction === "up a level";
+  return el("span", { class: `mb ${up ? "mb-hi" : "mb-md"}`, "data-tip":
+    `${TIPS.Trajectory} Here: ${traj.earlier.toFixed(2)} → ${traj.recent.toFixed(2)} on the division scale.` },
+    up ? "↗ up a level" : "↘ down a level");
+}
+
+// ONE badge for "how is this player doing", in points, at both time scales people actually ask
+// about: this stretch, and this season against their past. They used to be three separate chips
+// built from two different units -- a points sparkline, a points momentum arrow, and a caliber-rung
+// "fading" -- so a hot scorer could be shown green, ▲ and "fading" at the same time.
+function formBadge(momentum, pointsTrend) {
+  if (!momentum) return null;
+  const dir = momentum.direction;
+  const band = dir === "hot" ? "mb-hi" : dir === "cold" ? "mb-lo" : dir === "inactive" ? "mb-off" : "mb-md";
+  const face = dir === "hot" ? "▲ Hot" : dir === "cold" ? "▼ Cold"
+    : dir === "inactive" ? "⏸ Not playing" : "► Steady";
+
+  // Plain English, with the numbers that produced it. No jargon, no formula names.
+  const lines = [];
+  if (dir === "inactive") {
+    lines.push(`Hasn't played in ${momentum.days_since} days, so there's nothing current to judge.`);
+  } else if (momentum.baseline_rate != null) {
+    // baseline_rate is only set when the builder actually judged the window. Without it the
+    // window exists but was too short to call, and the old branch produced "last 1 games this
+    // season are about usual for them".
+    const rate = momentum.baseline_rate;
+    const verdict = dir === "hot" ? "better than usual for them"
+      : dir === "cold" ? "worse than usual for them" : "about usual for them";
+    lines.push(`Right now: last ${momentum.window_games} games this season are ${verdict}.`);
+    if (rate != null) lines.push(`They normally score ${rate.toFixed(2)} points a game.`);
+  } else if (momentum.window_games) {
+    const g = momentum.window_games;
+    lines.push(`Only ${g} game${g === 1 ? "" : "s"} this season so far \u2014 not enough to call a direction yet.`);
+  } else {
+    lines.push(momentum.label);
+  }
+  if (pointsTrend) {
+    const w = pointsTrend.direction === "up" ? "more" : pointsTrend.direction === "down" ? "less" : "about the same";
+    lines.push(pointsTrend.direction === "same"
+      ? `Season to season: ${pointsTrend.now.toFixed(2)} a game this season, ${pointsTrend.before.toFixed(2)} before — about the same.`
+      : `Season to season: scoring ${w} than they used to — ${pointsTrend.before.toFixed(2)} a game before, ${pointsTrend.now.toFixed(2)} now.`);
+  }
+
+  const arc = pointsTrend && pointsTrend.direction !== "same"
+    ? (pointsTrend.direction === "up" ? " · ↗ up on past seasons" : " · ↘ down on past seasons") : "";
+  return el("span", { class: `mb ${band}`, "data-tip": lines.join(" ") }, face + arc);
 }
 
 function vsUsLine(v) {
@@ -2202,7 +2366,7 @@ function playerCard(r, fromView, rank) {
       strong(`${r.is_ours ? "+/−" : "+/− vs us"}: `), `${r.plus_minus.plus_minus > 0 ? "+" : ""}${r.plus_minus.plus_minus}`,
       el("span", { class: "muted" }, ` (${r.plus_minus.plus} for / ${r.plus_minus.minus} against, ${r.plus_minus.goals_tagged} tagged)`),
     ]) : null,
-    el("div", { class: "spark-wrap" }, [sparkSpan(r.spark_svg), " ", momentumBadge(r.momentum, { compact: true }), " ", fitBadge(r.fit), " ", trajectoryBadge(r.trajectory)]),
+    el("div", { class: "spark-wrap" }, [sparkSpan(r.spark_svg), " ", formBadge(r.momentum, r.points_trend), " ", fitBadge(r.fit)]),
   ]);
   return card;
 }
@@ -3104,11 +3268,13 @@ const METRIC_GROUPS = [
     title: "Trend & Momentum",
     note: "The analytical core. Every trend on the site is self-referential — a player is measured against their own recent self, never against a league baseline.",
     rows: [
-      { name: "Window", means: "How far back every trend on this site looks.", formula: "last 10 completed games", read: "Under 3 games it says “not enough games yet”." },
-      { name: "Sparkline", means: "The little line next to a name.", formula: "the same 10-game window", read: "Green rising, red falling, grey flat." },
-      { name: "Half-split", means: "Is this player improving inside that window?", formula: "mean(2nd half) − mean(1st half)", read: "Needs no baseline and no model." },
+      { name: "Window", means: "How far back every trend on this site looks.", formula: "last 10 games of the current season", read: "It stops at the season break — never averages two seasons, or two divisions, into one trend." },
+      { name: "Sparkline", means: "The little line next to a name.", formula: "the same window", read: "Green rising, red falling, grey flat." },
+      { name: "Half-split", means: "Is this player improving inside that window?", formula: "mean(2nd half) − mean(1st half)", read: "Needs no baseline and no model. Blind to order inside each half, so a spike early in the second half still counts." },
       { name: "Momentum", means: "The composite that sorts every leaderboard by default.", formula: "half-split(PTS) + 0.25 × half-split(G)", read: "Points lead; finishing is a lower-weight support signal." },
-      { name: "Hot / Steady / Cold", means: "The three badge bands.", formula: "≥ +0.50 hot · ≤ −0.50 cold · between = steady", read: "Half a point per game is a real swing at this level." },
+      { name: "Hot / Steady / Cold", means: "The three badge bands.", formula: "swing ≥ max(0.50, half the player’s own P/GP)", read: "Judged against themselves: a 2.0/gm scorer has to move a full point, a 0.4/gm skater half of one." },
+      { name: "Enough games", means: "When it refuses to call a direction.", formula: "3 games on each side of the split", read: "Under 6 games in the window it says so instead of publishing a number off one or two nights." },
+      { name: "Inactive ⏸", means: "The window has closed.", formula: "last game > 45 days before the division’s most recent one", read: "Shown instead of a direction — the old stretch is over, so no claim is made." },
     ],
   },
   {

@@ -26,7 +26,7 @@
       "recent": 1.46,
       "earlier": 2.13,
       "delta": -0.67,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.76,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Top-end D (high confidence): 0.48 P/GP in C3 (22nd pct over 23 GP); 1.12 P/GP in D (78th pct over 24 GP); 2.33 P/GP in C4 (99th pct over 6 GP). Adjustments: -0.09 with-vs-without (-0.21 goal diff/game dressed vs +0.50 without). Trajectory: fading (2.13 \u2192 1.46). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Top-end D (high confidence): 0.48 P/GP in C3 (22nd pct over 23 GP); 1.12 P/GP in D (78th pct over 24 GP); 2.33 P/GP in C4 (99th pct over 6 GP). Adjustments: -0.09 with-vs-without (-0.21 goal diff/game dressed vs +0.50 without). Lately playing down a level from where they used to (2.13 \u2192 1.46 on the division scale). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "Fire Truck Club C3",
@@ -120,10 +120,24 @@
     ],
     "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,9.0 L 13.3,12.5 L 20.0,12.5 L 26.7,2.0 L 33.3,16.0 L 40.0,16.0 L 46.7,12.5 L 53.3,2.0 L 60.0,12.5\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
+      "direction": "steady",
       "value": -0.6,
-      "label": "-0.60/gm"
+      "label": "steady",
+      "threshold": 0.71,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 1.42
     }
+  },
+  "points_trend": {
+    "now": 1.42,
+    "before": 0.85,
+    "delta": 0.57,
+    "bar": 0.21,
+    "direction": "up",
+    "now_gp": 12,
+    "before_gp": 41,
+    "season": "WFall 2026"
   },
   "levels": [
     {

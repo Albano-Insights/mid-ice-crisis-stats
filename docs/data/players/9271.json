@@ -93,9 +93,14 @@
     "momentum": {
       "direction": "cold",
       "value": -0.85,
-      "label": "-0.85/gm"
+      "label": "-0.85/gm",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.4
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

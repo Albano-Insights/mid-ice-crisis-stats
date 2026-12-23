@@ -158,8 +158,22 @@
     "momentum": {
       "direction": "cold",
       "value": -0.6,
-      "label": "-0.60/gm"
+      "label": "-0.60/gm",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.45
     }
+  },
+  "points_trend": {
+    "now": 0.45,
+    "before": 0.67,
+    "delta": -0.22,
+    "bar": 0.2,
+    "direction": "down",
+    "now_gp": 20,
+    "before_gp": 102,
+    "season": "WFall 2026"
   },
   "levels": [
     {

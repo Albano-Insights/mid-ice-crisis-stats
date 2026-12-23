@@ -26,7 +26,7 @@
       "recent": 1.08,
       "earlier": 0.25,
       "delta": 0.83,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.01,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (high confidence): 0.00 P/GP in C2 (0th pct over 10 GP); 0.19 P/GP in D (3rd pct over 26 GP); 0.00 P/GP in C4 (0th pct over 6 GP). Adjustments: +0.25 with-vs-without (+2.27 goal diff/game dressed vs +0.14 without). Trajectory: rising (0.25 \u2192 1.08). Right where the numbers say they belong.",
+  "verdict": "Solid D (high confidence): 0.00 P/GP in C2 (0th pct over 10 GP); 0.19 P/GP in D (3rd pct over 26 GP); 0.00 P/GP in C4 (0th pct over 6 GP). Adjustments: +0.25 with-vs-without (+2.27 goal diff/game dressed vs +0.14 without). Lately playing up a level from where they used to (0.25 \u2192 1.08 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Fire Truck Club",
@@ -108,7 +108,7 @@
   },
   "trend": {
     "sparkline": [
-      0,
+      2,
       0,
       0,
       0,
@@ -119,12 +119,26 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "steady",
-      "value": 0.0,
-      "label": "steady"
+      "value": -0.45,
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "ID Fall 2026",
+      "baseline_rate": 0.13
     }
+  },
+  "points_trend": {
+    "now": 0.0,
+    "before": 0.14,
+    "delta": -0.14,
+    "bar": 0.2,
+    "direction": "same",
+    "now_gp": 6,
+    "before_gp": 36,
+    "season": "WFall 2026"
   },
   "levels": [
     {

@@ -92,9 +92,14 @@
     "momentum": {
       "direction": "steady",
       "value": -0.262,
-      "label": "steady"
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 9,
+      "season": "WFall 2026",
+      "baseline_rate": 0.89
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

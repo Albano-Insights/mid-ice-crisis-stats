@@ -1,0 +1,200 @@
+{
+  "title": "Adult D1 Playoffs",
+  "rounds": [
+    "Round 1",
+    "Round 2",
+    "Championship"
+  ],
+  "seed_order": [
+    1,
+    4,
+    5,
+    2,
+    3,
+    6,
+    7,
+    8
+  ],
+  "byes": [
+    1,
+    2
+  ],
+  "games": [
+    {
+      "game_id": 9866,
+      "label": "Adult D1 2",
+      "when": "Sun Jan 31st 8:30PM Baptist Health Iceplex Rink 1",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        },
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        3,
+        6
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 9899,
+      "played": false,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 9867,
+      "label": "Adult D1 1",
+      "when": "Sun Jan 31st 10:00PM Baptist Health Iceplex Rink 1",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        },
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        4,
+        5
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": 9898,
+      "played": false,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 9893,
+      "label": "Adult D1 3",
+      "when": "Sat Feb 6th 10:45PM Baptist Health Iceplex Rink 2",
+      "round_index": 1,
+      "round": "Round 1",
+      "teams": [
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        },
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        }
+      ],
+      "seeds": [
+        7,
+        8
+      ],
+      "feeders": [],
+      "bye_seeds": [],
+      "advances_to": null,
+      "played": false,
+      "is_final": false,
+      "is_consolation": true
+    },
+    {
+      "game_id": 9898,
+      "label": "Adult D1 4",
+      "when": "Sun Feb 7th 6:45PM Baptist Health Iceplex Rink 2",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        },
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        9867
+      ],
+      "bye_seeds": [
+        1
+      ],
+      "advances_to": 9910,
+      "played": false,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 9899,
+      "label": "Adult D1 5",
+      "when": "Sun Feb 7th 8:15PM Baptist Health Iceplex Rink 2",
+      "round_index": 2,
+      "round": "Round 2",
+      "teams": [
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        },
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        9866
+      ],
+      "bye_seeds": [
+        2
+      ],
+      "advances_to": 9910,
+      "played": false,
+      "is_final": false,
+      "is_consolation": false
+    },
+    {
+      "game_id": 9910,
+      "label": "Adult D1 Championship",
+      "when": "Thu Feb 11th 9:00PM Baptist Health Iceplex Rink 1",
+      "round_index": 3,
+      "round": "Championship",
+      "teams": [
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        },
+        {
+          "name": null,
+          "score": null,
+          "winner": false
+        }
+      ],
+      "seeds": [],
+      "feeders": [
+        9898,
+        9899
+      ],
+      "bye_seeds": [],
+      "advances_to": null,
+      "played": false,
+      "is_final": true,
+      "is_consolation": false
+    }
+  ]
+}

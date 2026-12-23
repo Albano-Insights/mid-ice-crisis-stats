@@ -26,7 +26,7 @@
       "recent": 1.44,
       "earlier": 1.8,
       "delta": -0.36,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.2,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level C3 (medium confidence): 0.58 P/GP in C3 (33rd pct over 12 GP); 0.70 P/GP in D (75th pct over 10 GP); 0.88 P/GP in C4 (70th pct over 8 GP). Trajectory: fading (1.80 \u2192 1.44). Right where the numbers say they belong.",
+  "verdict": "Entry-level C3 (medium confidence): 0.58 P/GP in C3 (33rd pct over 12 GP); 0.70 P/GP in D (75th pct over 10 GP); 0.88 P/GP in C4 (70th pct over 8 GP). Lately playing down a level from where they used to (1.80 \u2192 1.44 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "FLs Bar and Lounge",
@@ -104,7 +104,6 @@
   "trend": {
     "sparkline": [
       0,
-      0,
       1,
       1,
       3,
@@ -114,12 +113,26 @@
       1,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,11.3 L 20.0,11.3 L 26.7,2.0 L 33.3,16.0 L 40.0,6.7 L 46.7,16.0 L 53.3,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,11.3 L 15.0,11.3 L 22.5,2.0 L 30.0,16.0 L 37.5,6.7 L 45.0,16.0 L 52.5,11.3 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.45,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.738,
+      "label": "-0.74/gm",
+      "threshold": 0.5,
+      "window_games": 9,
+      "season": "WFall 2026",
+      "baseline_rate": 0.89
     }
+  },
+  "points_trend": {
+    "now": 0.89,
+    "before": 0.6,
+    "delta": 0.29,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 9,
+    "before_gp": 25,
+    "season": "WFall 2026"
   },
   "levels": [
     {

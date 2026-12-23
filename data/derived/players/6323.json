@@ -134,8 +134,22 @@
     "momentum": {
       "direction": "steady",
       "value": 0.25,
-      "label": "steady"
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.65
     }
+  },
+  "points_trend": {
+    "now": 0.65,
+    "before": 0.76,
+    "delta": -0.11,
+    "bar": 0.2,
+    "direction": "same",
+    "now_gp": 20,
+    "before_gp": 42,
+    "season": "WFall 2026"
   },
   "levels": [
     {

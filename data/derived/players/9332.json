@@ -92,21 +92,24 @@
   "trend": {
     "sparkline": [
       1,
-      1,
-      1,
       0,
       3,
       1,
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 8.6,11.3 L 17.1,11.3 L 25.7,16.0 L 34.3,2.0 L 42.9,11.3 L 51.4,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 12.0,16.0 L 24.0,2.0 L 36.0,11.3 L 48.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.25,
-      "label": "steady"
+      "direction": "cold",
+      "value": -1.167,
+      "label": "-1.17/gm",
+      "threshold": 0.5,
+      "window_games": 6,
+      "season": "WFall 2026",
+      "baseline_rate": 0.83
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

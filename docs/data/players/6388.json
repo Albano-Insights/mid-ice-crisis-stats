@@ -96,10 +96,23 @@
     ],
     "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": 0.25,
-      "label": "steady"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 204 days",
+      "window_games": 10,
+      "season": "WSpring 2026",
+      "days_since": 204
     }
+  },
+  "points_trend": {
+    "now": 0.07,
+    "before": 0.25,
+    "delta": -0.18,
+    "bar": 0.2,
+    "direction": "same",
+    "now_gp": 15,
+    "before_gp": 12,
+    "season": "WSpring 2026"
   },
   "levels": [
     {

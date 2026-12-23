@@ -442,6 +442,7 @@ def build_team_game_log(season: SeasonData, team_id: int) -> tuple[dict[int, lis
     page = season.division_team_pages.get(team_id)
     if page is None:
         return {}, []
+    _season_tag = season_label(season.season_id)  # resolved once, not per player-game
     name_map = season.name_to_player_id.get(team_id, {})
     team_name = season.team_name_by_id.get(team_id)
 
@@ -498,6 +499,11 @@ def build_team_game_log(season: SeasonData, team_id: int) -> tuple[dict[int, lis
             points = stats["goals"] + stats["primary_assists"] + stats["secondary_assists"]
             player_logs[pid].append({
                 "game_id": game["game_id"], "date": game["date"], "iso_date": game["iso_date"],
+                # Carried so a trend window can refuse to span a season break. Our own leaderboard
+                # has a CAREER section built from these same rows across every season, so without
+                # this the clamp in trend_from_log silently does nothing there and the "last 10
+                # games" quietly becomes "the last 10 games of two different seasons".
+                "season_label": _season_tag,
                 # Which bench this entry was earned on. A player can appear for two teams in one
                 # division in one season, so "whose leaderboard does this game belong on" cannot be
                 # answered from the player id alone -- see build_leaderboards.
@@ -509,26 +515,96 @@ def build_team_game_log(season: SeasonData, team_id: int) -> tuple[dict[int, lis
     return dict(player_logs), team_log
 
 
-def trend_block(values: list[float], secondary: list[float] | None = None) -> dict:
+def trend_block(values: list[float], secondary: list[float] | None = None,
+                baseline_rate: float | None = None) -> dict:
     """Builds the {sparkline, spark_svg, momentum} block used everywhere in the dashboard, from a
     chronological numeric series (design template section 4: half-split trend + momentum score +
     Python-rendered sparkline, all precomputed here so the client does zero aggregation).
     `secondary` (e.g. goals, when `values` is points) feeds the momentum score's lower-weight term;
     defaults to `values` itself when not given.
+
+    This is the bare-series form, kept for team series (goal differential, points pace) which have
+    no per-entity scoring rate to judge against. Player trends go through trend_from_log, which
+    knows the dates and so can bound the window properly.
     """
     window = values[-TREND_WINDOW:]
-    if len(window) < MIN_GAMES_FOR_TREND:
-        momentum = {"direction": "steady", "value": 0.0, "label": "not enough games yet"}
+    if len(window) < 2 * analytics.MIN_HALF_GAMES:
+        momentum = {"direction": "steady", "value": 0.0,
+                    "label": f"needs {2 * analytics.MIN_HALF_GAMES} games in the window"}
     else:
         secondary_window = (secondary or values)[-TREND_WINDOW:]
-        momentum = analytics.trend_label(analytics.momentum_score(window, secondary_window))
+        score = analytics.momentum_score(window, secondary_window)
+        momentum = analytics.trend_label(score, analytics.momentum_threshold(baseline_rate))
     return {"sparkline": window, "spark_svg": analytics.line_spark_svg(window), "momentum": momentum}
 
 
-def trend_from_log(games: list[dict], key: str = "points", secondary_key: str | None = "goals") -> dict:
-    """Same as trend_block, but pulled from a chronological per-game log of dicts."""
-    secondary = [g[secondary_key] for g in games] if secondary_key else None
-    return trend_block([g[key] for g in games], secondary)
+def _season_of(g: dict) -> str | None:
+    return g.get("season_label")
+
+
+def trend_from_log(games: list[dict], key: str = "points", secondary_key: str | None = "goals",
+                   window: int = TREND_WINDOW, as_of: str | None = None,
+                   date_key: str = "iso_date") -> dict:
+    """Momentum over a bounded window of a player's game log.
+
+    Three things the old bare-series version could not do, because it was handed a list of numbers
+    with the dates already thrown away:
+
+    * **The window stops at the season boundary.** "The last 10 rows of the log" is not a window.
+      On the Dec 2026 player profiles it crossed a season for 61% of players and mixed two tiers
+      for 44%, averaging C3 and C2 games into one "trend" -- and the profile log spans every league
+      the player has ever appeared in, so a summer break just closed over silently.
+    * **Both halves need real evidence** (analytics.MIN_HALF_GAMES), instead of calling game 1 vs
+      games 2-3 a trend.
+    * **A window that stopped is reported as inactive**, not frozen hot. Staleness is measured
+      against `as_of` -- the most recent game in the dataset, not today -- so rebuilding old data
+      gives the same answer every time.
+
+    The hot/cold cutoff is the player's own (analytics.momentum_threshold), computed from their rate
+    across the clamped season rather than from a flat league-wide number.
+    """
+    games = [g for g in games if g.get(key) is not None]
+    if not games:
+        return {"sparkline": [], "spark_svg": "", "momentum":
+                {"direction": "steady", "value": 0.0, "label": "no games"}}
+
+    # Clamp to the most recent season present: a window may not span a break or a tier change.
+    latest_season = _season_of(games[-1])
+    season_games = [g for g in games if _season_of(g) == latest_season] if latest_season else games
+
+    values = [g[key] for g in season_games]
+    secondary = [g[secondary_key] or 0 for g in season_games] if secondary_key else None
+    win = values[-window:]
+    spark = {"sparkline": win, "spark_svg": analytics.line_spark_svg(win)}
+
+    def steady(why):
+        return {**spark, "momentum": {"direction": "steady", "value": 0.0, "label": why,
+                                      "window_games": len(win), "season": latest_season}}
+
+    if len(win) < 2 * analytics.MIN_HALF_GAMES:
+        return steady(f"needs {2 * analytics.MIN_HALF_GAMES} games this season")
+
+    # Has this window actually stopped? Measured against the dataset's latest game.
+    last_played = (season_games[-1].get(date_key) or season_games[-1].get("date"))
+    if as_of and last_played:
+        try:
+            gap = (datetime.strptime(as_of, "%Y-%m-%d") - datetime.strptime(last_played, "%Y-%m-%d")).days
+        except ValueError:
+            gap = 0
+        if gap > analytics.STALE_DAYS:
+            return {**spark, "momentum": {
+                "direction": "inactive", "value": 0.0, "label": f"no games in {gap} days",
+                "window_games": len(win), "season": latest_season, "days_since": gap}}
+
+    # Baseline = this player's own rate across the clamped season, which is what the window is
+    # judged against. Using the season rather than the window itself means a player who has been
+    # hot all season does not keep re-clearing their own bar.
+    baseline = sum(values) / len(values) if values else 0.0
+    score = analytics.momentum_score(win, (secondary or values)[-window:])
+    momentum = analytics.trend_label(score, analytics.momentum_threshold(baseline))
+    momentum.update({"window_games": len(win), "season": latest_season,
+                     "baseline_rate": round(baseline, 2)})
+    return {**spark, "momentum": momentum}
 
 
 def collect_division_logs(season: SeasonData) -> dict:
@@ -570,6 +646,12 @@ def collect_division_logs(season: SeasonData) -> dict:
 
 def _finalize_leaderboard(logs: dict[int, list[dict]], names: dict[int, str],
                            reported_extra: dict[int, dict], plus_minus: dict[int, dict] | None = None) -> list[dict]:
+    # "Has this player stopped playing?" is only answerable against the division's own clock, not
+    # the wall clock: the most recent game ANYONE in this division played. A player whose last game
+    # was in October is stale in a division still playing in December, and not stale at all in one
+    # that finished in October.
+    as_of = max((e["iso_date"] for entries in logs.values() for e in entries if e.get("iso_date")),
+                default=None)
     out = []
     for pid, entries in logs.items():
         entries = sorted(entries, key=lambda e: (e["iso_date"], e["game_id"]))
@@ -589,7 +671,7 @@ def _finalize_leaderboard(logs: dict[int, list[dict]], names: dict[int, str],
             "pims": pims, "hat_tricks": hat_tricks,
             "shots_as_reported": extra.get("shots"), "plus_minus_as_reported": extra.get("plus_minus"),
             "plus_minus_tagged": (plus_minus or {}).get(pid),
-            **trend_from_log(entries, "points", "goals"),
+            **trend_from_log(entries, "points", "goals", as_of=as_of),
         })
     # Momentum (not raw points) is the default sort everywhere, per the design template -- it surfaces
     # "who's heating up that you weren't watching" instead of just restating the standings.
@@ -821,6 +903,108 @@ def build_outlook(seasons: list[SeasonData], ctx: "LeagueContext", franchises: d
                                             f"{OUTLOOK_PRIOR_GAMES} games' worth, plus a goal-differential nudge. Each remaining "
                                             "game is a win probability from the two ratings; projected points add 2 x that. "
                                             "Division games only; OT losses count as a point.")}
+    return out
+
+
+def _franchise_alias_groups(franchises: dict) -> dict[str, set[str]]:
+    """Team name -> every name that franchise has gone by, so a rename still reads as "us"."""
+    aliases: dict[str, set[str]] = {}
+    for f in franchises.values():
+        group = {f["name"], *f.get("aka", []), *(t["name"] for t in f.get("team_ids", {}).values())}
+        for n in group:
+            aliases[n] = group
+    return aliases
+
+
+def build_playoffs(seasons: list[SeasonData], standings: dict, franchises: dict) -> dict:
+    """The division's playoff bracket for every season, ours seeded from the live table.
+
+    Two things are joined here. The league publishes the bracket's SHAPE on its own page (see
+    lib/playoff_tree) -- rounds, byes, which game feeds which, real dates and game ids -- and posts
+    it as soon as the ice is booked, weeks before seeding is settled, with every team name blank.
+    The standings say who those blanks will be. So each round-1 slot gets a `projected` name from
+    the table's current order, which the league's own names overwrite the moment they appear. That
+    is what makes the panel honest during the run-in instead of either empty or invented: the dates
+    and the structure are the league's, only the names are ours, and they are labelled as such.
+
+    Seeds come from the standings table, which is already sorted by the league's tiebreak
+    (lib/lowdown.rank_key), rather than from the outlook's projected finish -- the user asked for
+    the bracket "for the current standings", and a projection that reshuffles the bracket every
+    night would read as noise.
+    """
+    our_names = _franchise_alias_groups(franchises)
+    out = {}
+    for season in seasons:
+        block = standings.get(season.season_id)
+        if not block or not block["rows"]:
+            continue
+        level_id = next((r.get("level_id") for r in block["rows"] if r.get("level_id") is not None), None)
+        if level_id is None:
+            continue
+        tree = _load_json(season.dir / f"playoff_level_{level_id}.json")
+        if not tree or not tree.get("games"):
+            continue
+
+        us = next((set(our_names.get(r["name"], {r["name"]})) for r in block["rows"] if r.get("is_us")), set())
+
+        def is_us(name):
+            return bool(name) and name in us
+
+        seeds = []
+        for i, r in enumerate(block["rows"], start=1):
+            seeds.append({"seed": i, "name": r["name"], "is_us": bool(r.get("is_us")),
+                          "gp": r.get("gp"), "pts": r.get("pts"), "diff": r.get("diff"),
+                          "record": "-".join(str(r.get(k) or 0) for k in ("w", "l", "t")),
+                          "otl": r.get("otl") or 0})
+        seed_name = {sd["seed"]: sd["name"] for sd in seeds}
+
+        label_of = {g["game_id"]: g["label"] for g in tree["games"]}
+        games = []
+        for g in tree["games"]:
+            # What fills this cell's blank slots, in the order the site lists them. Round 1 is its
+            # two seeds. A later round is its bye seeds -- already known from the table, and the
+            # whole point of the panel for a top seed -- and then the winners of the games that
+            # feed it, which nobody can name yet and which say so.
+            if g["seeds"]:
+                fillers = [{"name": seed_name.get(sd), "seed": sd} for sd in g["seeds"]]
+            else:
+                fillers = [{"name": seed_name.get(sd), "seed": sd} for sd in g["bye_seeds"]]
+                fillers += [{"awaiting": f"Winner of {label_of.get(fid, fid)}"} for fid in g["feeders"]]
+            teams = []
+            for idx, t in enumerate(g["teams"]):
+                fill = fillers[idx] if idx < len(fillers) else {}
+                name, projected, seed, awaiting = t["name"], False, None, None
+                if name:
+                    seed = next((sd["seed"] for sd in seeds if sd["name"] == name), None)
+                else:
+                    name = fill.get("name")
+                    seed = fill.get("seed")
+                    projected = name is not None
+                    awaiting = None if name else fill.get("awaiting")
+                teams.append({**t, "name": name, "seed": seed, "projected": projected,
+                              "awaiting": awaiting, "is_us": is_us(name)})
+            games.append({**g, "teams": teams,
+                          "involves_us": any(t["is_us"] for t in teams)})
+
+        played = [g for g in games if g["played"]]
+        final = next((g for g in games if g.get("is_final")), None)
+        champion = next((t["name"] for t in final["teams"] if t.get("winner")), None) if final and final["played"] else None
+        out[season.season_id] = {
+            "season_label": season_label(season.season_id),
+            "level_label": block["level_label"],
+            "title": tree["title"],
+            "rounds": tree["rounds"],
+            "seed_order": tree["seed_order"],
+            "byes": tree["byes"],
+            "seeds": seeds,
+            "games": games,
+            "games_total": len(games),
+            "games_played": len(played),
+            "complete": len(played) == len(games),
+            "champion": champion,
+            "we_won": bool(champion) and is_us(champion),
+            "projected_seeding": any(t["projected"] for g in games for t in g["teams"]),
+        }
     return out
 
 
@@ -1959,7 +2143,7 @@ def _is_placeholder_player(raw: dict) -> bool:
 
 def build_player_spotlight(raw: dict, ctx: LeagueContext, our_team_names: set[str], is_ours: bool,
                            position: str | None = None, positions: dict[int, str] | None = None,
-                           wowy: dict | None = None) -> dict | None:
+                           wowy: dict | None = None, as_of: str | None = None) -> dict | None:
     """One skater's cross-league profile: every stint placed in its division and percentile-ranked,
     a caliber grade rolled up from those, trailing-window KPIs over the merged game log, and
     per-level / per-season aggregates for the charts."""
@@ -2076,7 +2260,11 @@ def build_player_spotlight(raw: dict, ctx: LeagueContext, our_team_names: set[st
 
     windows = {f"L{n}": sp.window_stats(log, n) for n in sp.TREND_WINDOWS}
     windows["All"] = sp.window_stats(log, None)
-    trend = trend_block([g["pts"] for g in log], [g["goals"] for g in log])
+    # The profile log spans every league and season this player has ever appeared in, so it is the
+    # one series that MUST be clamped before it is trended -- see trend_from_log. Trending it whole
+    # averaged C3 and C2 games together for 44% of players and let a stint from a year ago keep
+    # someone flagged as heating up.
+    trend = trend_from_log(log, "pts", "goals", as_of=as_of, date_key="date")
 
     # Per-level rollup (the "production by level" chart): the player's P/GP vs the GP-weighted
     # average of the divisions they did it in.
@@ -2113,6 +2301,19 @@ def build_player_spotlight(raw: dict, ctx: LeagueContext, our_team_names: set[st
     for b in sorted(by_season.values(), key=lambda b: b["first_date"] or "0000"):
         seasons_out.append({**b, "points_per_game": round(b["points"] / b["gp"], 2) if b["gp"] else 0.0})
 
+    # The scoring arc, in points: this season against everything before it. This is the signal the
+    # player cards show. It replaced a caliber-rung "rising/fading" badge that sat beside a points
+    # sparkline and was read -- reasonably -- as a statement about scoring, which it never was.
+    points_trend = None
+    if len(seasons_out) >= 2:
+        cur, prior = seasons_out[-1], seasons_out[:-1]
+        pgp = sum(b["gp"] for b in prior)
+        ppts = sum(b["points"] for b in prior)
+        points_trend = sp.points_trajectory(cur["points_per_game"], (ppts / pgp) if pgp else None,
+                                            cur["gp"], pgp)
+        if points_trend:
+            points_trend["season"] = cur["season_label"]
+
     verdict = _caliber_verdict(name, caliber, levels, fit)
 
     return {
@@ -2123,7 +2324,7 @@ def build_player_spotlight(raw: dict, ctx: LeagueContext, our_team_names: set[st
         "current_teams": current_teams, "past_teams": past_teams_list,
         "latest_season_label": latest_label,
         "on_our_roster_now": any(s["is_us"] for s in current),
-        "windows": windows, "trend": trend,
+        "windows": windows, "trend": trend, "points_trend": points_trend,
         "levels": levels, "seasons": seasons_out, "stints": stints, "log": log,
     }
 
@@ -2175,7 +2376,10 @@ def _caliber_verdict(name: str, caliber: dict | None, levels: list[dict], fit: d
         sentence += " Adjustments: " + "; ".join(extras) + "."
     tr = caliber.get("trajectory")
     if tr and tr["direction"] != "flat":
-        sentence += f" Trajectory: {tr['direction']} ({tr['earlier']:.2f} → {tr['recent']:.2f})."
+        # Says "level", not "rising/fading": this compares divisions played in, not scoring.
+        moved = "up" if tr["direction"] == "up a level" else "down"
+        sentence += (f" Lately playing {moved} a level from where they used to "
+                     f"({tr['earlier']:.2f} → {tr['recent']:.2f} on the division scale).")
     if fit:
         sentence += " " + fit["text"]
     return sentence
@@ -2285,6 +2489,11 @@ def build_player_spotlights(seasons: list[SeasonData], franchises: dict, divisio
     # reused team id was corrected there.) So the roster of record is the scraped division pages
     # for the configured seasons, and a career page outside it is left on disk as a cache without
     # being indexed.
+    # The league's own clock, for the staleness check on every profile's trend.
+    league_as_of = max((e["iso_date"] for dl in division_logs.values()
+                        for entries in dl["player_logs"].values()
+                        for e in entries if e.get("iso_date")), default=None)
+
     in_scope: set[int] = set()
     for season in seasons:
         for page in season.division_team_pages.values():
@@ -2302,7 +2511,8 @@ def build_player_spotlights(seasons: list[SeasonData], franchises: dict, divisio
         if in_scope and raw["player_id"] not in in_scope:
             continue
         prof = build_player_spotlight(raw, ctx, our_team_names, raw["player_id"] in our_pids,
-                                      positions.get(raw["player_id"]), positions, wowy)
+                                      positions.get(raw["player_id"]), positions, wowy,
+                                      as_of=league_as_of)
         if prof is None:
             continue
         prof["position"] = positions.get(prof["player_id"]) or (
@@ -2323,11 +2533,15 @@ def build_player_spotlights(seasons: list[SeasonData], franchises: dict, divisio
         profiles[prof["player_id"]] = prof
         index.append({
             "player_id": prof["player_id"], "name": prof["name"], "is_ours": prof["is_ours"],
+            "points_trend": prof["points_trend"],
             "position": prof["position"], "teams": prof["teams"],
             "division_teams": prof["division_teams"], "division_teams_now": prof["division_teams_now"],
             "tenure": prof["tenure"], "league_mix": prof["league_mix"],
             "vs_us": ({k: v for k, v in prof["vs_us"].items() if k != "games"} if prof["vs_us"] else None),
             "situational": prof["situational"], "wowy": prof["wowy"], "plus_minus": prof["plus_minus"],
+            # Caliber trajectory is a LEVEL signal and stays with the caliber grade; the cards
+            # read points_trend instead. Keeping both on the index is deliberate -- they answer
+            # different questions and used to be confused for one another.
             "trajectory": prof["caliber"]["trajectory"] if prof["caliber"] else None,
             "caliber": prof["caliber"], "fit": prof["fit"],
             "current_teams": prof["current_teams"], "latest_season_label": prof["latest_season_label"],
@@ -3102,6 +3316,7 @@ def main() -> None:
     _save_json(DERIVED / "standings.json", standings)
     outlook = build_outlook(seasons, league_ctx, franchises)
     _save_json(DERIVED / "outlook.json", outlook)
+    _save_json(DERIVED / "playoffs.json", build_playoffs(seasons, standings, franchises))
     division_recaps = build_division_recaps(seasons, outlook)
     for sid, recaps in division_recaps.items():
         _save_json(DERIVED / "division_recaps" / f"{sid}.json", recaps)

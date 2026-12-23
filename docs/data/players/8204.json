@@ -87,11 +87,15 @@
     ],
     "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 12.0,16.0 L 24.0,16.0 L 36.0,16.0 L 48.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
+      "direction": "inactive",
       "value": 0.0,
-      "label": "steady"
+      "label": "no games in 108 days",
+      "window_games": 6,
+      "season": "WSummer 2026",
+      "days_since": 108
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

@@ -117,7 +117,7 @@ PERSISTENCE_CAP = 0.30         # ...capped, so a lifer doesn't drift up a whole 
 WOWY_WEIGHT = 0.25             # rungs at a +/-2 goals-per-game with-vs-without swing (clamped)
 WOWY_MIN_GAMES = 3             # games dressed AND games missed needed before WOWY says anything
 TRAJECTORY_WINDOW_DAYS = 365   # "recent" = stints ending within this of the player's latest game
-TRAJECTORY_STEP = 0.25         # score delta that earns a rising/fading arrow
+TRAJECTORY_STEP = 0.25         # rung delta that earns an up-a-level / down-a-level arrow
 
 
 def stint_rung(tier_rung: float, pct: float) -> float:
@@ -152,12 +152,48 @@ def wowy_adjustment(with_diff: float | None, without_diff: float | None) -> floa
 
 
 def trajectory(recent: float | None, earlier: float | None) -> dict | None:
-    """Recent-vs-earlier caliber: is the player's level rising, fading, or flat?"""
+    """Recent-vs-earlier CALIBER: has the player's level moved up or down a division?
+
+    This measures rungs, not production, and it belongs only beside the caliber grade. It was once
+    also rendered on the player cards as a bare "rising"/"fading" badge next to a points sparkline,
+    which read as a claim about scoring and was often the exact opposite of one: Matthew Killeen
+    showed a green spark, a hot arrow and "fading" at the same time, because he had taken shifts in
+    D1 (rung 1.78) after a C3 stint (rung 2.6). He had not declined -- he had signed up for a lower
+    division while scoring 1.21 P/GP at the 85th percentile. Dropping a level is a roster decision,
+    so the labels say "level" out loud rather than borrowing the words a scoring trend uses.
+    """
     if recent is None or earlier is None:
         return None
     delta = round(recent - earlier, 2)
-    direction = "rising" if delta >= TRAJECTORY_STEP else "fading" if delta <= -TRAJECTORY_STEP else "flat"
+    direction = "up a level" if delta >= TRAJECTORY_STEP else "down a level" if delta <= -TRAJECTORY_STEP else "flat"
     return {"recent": round(recent, 2), "earlier": round(earlier, 2), "delta": delta, "direction": direction}
+
+
+# A scoring trend is judged like momentum is: against the player's own rate, with a floor so a
+# low-scoring skater is not declared improved by one extra point.
+POINTS_TREND_FRACTION = 0.25
+POINTS_TREND_FLOOR = 0.20
+POINTS_TREND_MIN_GP = 5   # games needed on EACH side before a career arc is claimed
+
+
+def points_trajectory(this_season: float | None, before: float | None,
+                      this_gp: int = 0, before_gp: int = 0) -> dict | None:
+    """Is the player scoring MORE OR LESS than they used to -- in points, which is the only unit
+    anyone reads off these cards.
+
+    `this_season` / `before` are points per game. Both sides need real games behind them, or the
+    answer is None and nothing is shown: a two-game sample is not a career arc.
+    """
+    if this_season is None or before is None:
+        return None
+    if this_gp < POINTS_TREND_MIN_GP or before_gp < POINTS_TREND_MIN_GP:
+        return None
+    delta = round(this_season - before, 2)
+    bar = max(POINTS_TREND_FLOOR, POINTS_TREND_FRACTION * before)
+    direction = "up" if delta >= bar else "down" if delta <= -bar else "same"
+    return {"now": round(this_season, 2), "before": round(before, 2), "delta": delta,
+            "bar": round(bar, 2), "direction": direction,
+            "now_gp": this_gp, "before_gp": before_gp}
 
 
 def caliber_label(score: float) -> dict:

@@ -26,7 +26,7 @@
       "recent": 0.39,
       "earlier": 1.28,
       "delta": -0.89,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.22,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (medium confidence): 0.61 P/GP in D (41st pct over 18 GP). Trajectory: fading (1.28 \u2192 0.39). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.61 P/GP in D (41st pct over 18 GP). Lately playing down a level from where they used to (1.28 \u2192 0.39 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Ice Conies",
@@ -96,24 +96,26 @@
   },
   "trend": {
     "sparkline": [
-      1,
-      1,
       4,
       0,
       1,
       0,
       0,
       3,
-      0,
       1
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,12.5 L 6.7,12.5 L 13.3,2.0 L 20.0,16.0 L 26.7,12.5 L 33.3,16.0 L 40.0,16.0 L 46.7,5.5 L 53.3,16.0 L 60.0,12.5\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 10.0,16.0 L 20.0,12.5 L 30.0,16.0 L 40.0,16.0 L 50.0,5.5 L 60.0,12.5\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
       "direction": "cold",
-      "value": -0.65,
-      "label": "-0.65/gm"
+      "value": -0.667,
+      "label": "-0.67/gm",
+      "threshold": 0.64,
+      "window_games": 7,
+      "season": "WFall 2026",
+      "baseline_rate": 1.29
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

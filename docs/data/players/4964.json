@@ -26,7 +26,7 @@
       "recent": 0.64,
       "earlier": 0.95,
       "delta": -0.31,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.46,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.41 P/GP in D (40th pct over 34 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.10 with-vs-without (-1.35 goal diff/game dressed vs -2.12 without). Trajectory: fading (0.95 \u2192 0.64). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.41 P/GP in D (40th pct over 34 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.10 with-vs-without (-1.35 goal diff/game dressed vs -2.12 without). Lately playing down a level from where they used to (0.95 \u2192 0.64 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -83,9 +83,6 @@
   },
   "trend": {
     "sparkline": [
-      1,
-      0,
-      0,
       0,
       3,
       1,
@@ -94,12 +91,26 @@
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,11.3 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,11.3 L 40.0,11.3 L 46.7,11.3 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 10.0,2.0 L 20.0,11.3 L 30.0,11.3 L 40.0,11.3 L 50.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.25,
-      "label": "steady"
+      "direction": "cold",
+      "value": -0.937,
+      "label": "-0.94/gm",
+      "threshold": 0.5,
+      "window_games": 7,
+      "season": "WFall 2026",
+      "baseline_rate": 0.86
     }
+  },
+  "points_trend": {
+    "now": 0.86,
+    "before": 0.3,
+    "delta": 0.56,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 7,
+    "before_gp": 27,
+    "season": "WFall 2026"
   },
   "levels": [
     {

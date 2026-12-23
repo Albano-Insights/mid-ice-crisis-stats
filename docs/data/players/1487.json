@@ -163,10 +163,24 @@
     ],
     "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,11.3 L 20.0,2.0 L 26.7,16.0 L 33.3,11.3 L 40.0,16.0 L 46.7,6.7 L 53.3,2.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
+      "direction": "steady",
       "value": 0.5,
-      "label": "+0.50/gm"
+      "label": "steady",
+      "threshold": 0.69,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 1.38
     }
+  },
+  "points_trend": {
+    "now": 1.38,
+    "before": 1.05,
+    "delta": 0.33,
+    "bar": 0.26,
+    "direction": "up",
+    "now_gp": 29,
+    "before_gp": 171,
+    "season": "WFall 2026"
   },
   "levels": [
     {

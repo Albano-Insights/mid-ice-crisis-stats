@@ -26,7 +26,7 @@
       "recent": 1.01,
       "earlier": 1.46,
       "delta": -0.45,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.25,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid D (medium confidence): 1.50 P/GP in D (74th pct over 22 GP). Adjustments: -0.25 with-vs-without (-1.25 goal diff/game dressed vs +1.90 without). Trajectory: fading (1.46 \u2192 1.01). Right where the numbers say they belong.",
+  "verdict": "Solid D (medium confidence): 1.50 P/GP in D (74th pct over 22 GP). Adjustments: -0.25 with-vs-without (-1.25 goal diff/game dressed vs +1.90 without). Lately playing down a level from where they used to (1.46 \u2192 1.01 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Rink Ratz D1",
@@ -122,8 +122,22 @@
     "momentum": {
       "direction": "hot",
       "value": 2.25,
-      "label": "+2.25/gm"
+      "label": "+2.25/gm",
+      "threshold": 1.21,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 2.42
     }
+  },
+  "points_trend": {
+    "now": 2.42,
+    "before": 0.4,
+    "delta": 2.02,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 12,
+    "before_gp": 10,
+    "season": "WFall 2026"
   },
   "levels": [
     {

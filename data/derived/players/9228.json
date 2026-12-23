@@ -92,9 +92,14 @@
     "momentum": {
       "direction": "hot",
       "value": 1.15,
-      "label": "+1.15/gm"
+      "label": "+1.15/gm",
+      "threshold": 0.5,
+      "window_games": 9,
+      "season": "WFall 2026",
+      "baseline_rate": 0.56
     }
   },
+  "points_trend": null,
   "levels": [
     {
       "tier": "D",

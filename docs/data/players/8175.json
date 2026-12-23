@@ -26,7 +26,7 @@
       "recent": 1.2,
       "earlier": 0.52,
       "delta": 0.68,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.42,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Entry-level D (medium confidence): 0.38 P/GP in D (31st pct over 24 GP). Trajectory: rising (0.52 \u2192 1.20). Right where the numbers say they belong.",
+  "verdict": "Entry-level D (medium confidence): 0.38 P/GP in D (31st pct over 24 GP). Lately playing up a level from where they used to (0.52 \u2192 1.20 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Rink Ratz D2",
@@ -109,8 +109,22 @@
     "momentum": {
       "direction": "steady",
       "value": 0.05,
-      "label": "steady"
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.23
     }
+  },
+  "points_trend": {
+    "now": 0.23,
+    "before": 0.55,
+    "delta": -0.32,
+    "bar": 0.2,
+    "direction": "down",
+    "now_gp": 13,
+    "before_gp": 11,
+    "season": "WFall 2026"
   },
   "levels": [
     {

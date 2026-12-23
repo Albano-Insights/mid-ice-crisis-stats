@@ -26,7 +26,7 @@
       "recent": 1.18,
       "earlier": 1.7,
       "delta": -0.52,
-      "direction": "fading"
+      "direction": "down a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.16,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Top-end D (high confidence): 0.20 P/GP in C3 (16th pct over 20 GP); 0.53 P/GP in D (37th pct over 15 GP); 0.80 P/GP in C4 (63rd pct over 10 GP). Trajectory: fading (1.70 \u2192 1.18). Right where the numbers say they belong.",
+  "verdict": "Top-end D (high confidence): 0.20 P/GP in C3 (16th pct over 20 GP); 0.53 P/GP in D (37th pct over 15 GP); 0.80 P/GP in C4 (63rd pct over 10 GP). Lately playing down a level from where they used to (1.70 \u2192 1.18 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Zambronies",
@@ -123,8 +123,22 @@
     "momentum": {
       "direction": "steady",
       "value": 0.45,
-      "label": "steady"
+      "label": "steady",
+      "threshold": 0.5,
+      "window_games": 10,
+      "season": "WFall 2026",
+      "baseline_rate": 0.8
     }
+  },
+  "points_trend": {
+    "now": 0.8,
+    "before": 0.34,
+    "delta": 0.46,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 10,
+    "before_gp": 35,
+    "season": "WFall 2026"
   },
   "levels": [
     {

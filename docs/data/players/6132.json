@@ -26,7 +26,7 @@
       "recent": 1.59,
       "earlier": 0.73,
       "delta": 0.86,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.64,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Entry-level C3 (medium confidence): 0.92 P/GP in D (68th pct over 24 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.06 with-vs-without (-1.55 goal diff/game dressed vs -2.05 without). Trajectory: rising (0.73 \u2192 1.59). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (medium confidence): 0.92 P/GP in D (68th pct over 24 GP). Adjustments: +0.30 for 4 seasons kept at their top level; +0.06 with-vs-without (-1.55 goal diff/game dressed vs -2.05 without). Lately playing up a level from where they used to (0.73 \u2192 1.59 on the division scale). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -83,23 +83,30 @@
   },
   "trend": {
     "sparkline": [
-      0,
-      3,
-      0,
-      4,
-      0,
       2,
       0,
       0,
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,5.5 L 13.3,16.0 L 20.0,2.0 L 26.7,16.0 L 33.3,9.0 L 40.0,16.0 L 46.7,16.0 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 15.0,16.0 L 30.0,16.0 L 45.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "cold",
-      "value": -1.2,
-      "label": "-1.20/gm"
+      "direction": "steady",
+      "value": 0.0,
+      "label": "needs 6 games this season",
+      "window_games": 5,
+      "season": "WSummer 2026"
     }
+  },
+  "points_trend": {
+    "now": 0.4,
+    "before": 1.05,
+    "delta": -0.65,
+    "bar": 0.26,
+    "direction": "down",
+    "now_gp": 5,
+    "before_gp": 19,
+    "season": "WSummer 2026"
   },
   "levels": [
     {

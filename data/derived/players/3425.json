@@ -26,7 +26,7 @@
       "recent": 1.2,
       "earlier": 0.92,
       "delta": 0.28,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": -0.65,
     "text": "Producing below this division's median so far -- a depth role at this level."
   },
-  "verdict": "Solid D (medium confidence): 0.80 P/GP in C3 (45th pct over 5 GP); 0.29 P/GP in D (34th pct over 14 GP). Trajectory: rising (0.92 \u2192 1.20). Producing below this division's median so far -- a depth role at this level.",
+  "verdict": "Solid D (medium confidence): 0.80 P/GP in C3 (45th pct over 5 GP); 0.29 P/GP in D (34th pct over 14 GP). Lately playing up a level from where they used to (0.92 \u2192 1.20 on the division scale). Producing below this division's median so far -- a depth role at this level.",
   "current_teams": [
     {
       "team": "AlliBladers",
@@ -107,10 +107,6 @@
   },
   "trend": {
     "sparkline": [
-      0,
-      0,
-      0,
-      0,
       2,
       0,
       1,
@@ -118,12 +114,25 @@
       1,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,16.0 L 13.3,16.0 L 20.0,16.0 L 26.7,2.0 L 33.3,16.0 L 40.0,9.0 L 46.7,16.0 L 53.3,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,2.0 L 12.0,16.0 L 24.0,9.0 L 36.0,16.0 L 48.0,9.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
+      "direction": "inactive",
       "value": 0.0,
-      "label": "steady"
+      "label": "no games in 116 days",
+      "window_games": 6,
+      "season": "WSummer 2026",
+      "days_since": 116
     }
+  },
+  "points_trend": {
+    "now": 0.67,
+    "before": 0.31,
+    "delta": 0.36,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 6,
+    "before_gp": 13,
+    "season": "WSummer 2026"
   },
   "levels": [
     {

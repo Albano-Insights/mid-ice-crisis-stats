@@ -26,7 +26,7 @@
       "recent": 1.69,
       "earlier": 0.72,
       "delta": 0.97,
-      "direction": "rising"
+      "direction": "up a level"
     }
   },
   "fit": {
@@ -34,7 +34,7 @@
     "gap": 0.59,
     "text": "Producing above this division -- a candidate to play up."
   },
-  "verdict": "Entry-level C3 (medium confidence): 1.19 P/GP in D (72nd pct over 16 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.14 with-vs-without (+1.00 goal diff/game dressed vs -0.11 without). Trajectory: rising (0.72 \u2192 1.69). Producing above this division -- a candidate to play up.",
+  "verdict": "Entry-level C3 (medium confidence): 1.19 P/GP in D (72nd pct over 16 GP). Adjustments: +0.15 for 2 seasons kept at their top level; +0.14 with-vs-without (+1.00 goal diff/game dressed vs -0.11 without). Lately playing up a level from where they used to (0.72 \u2192 1.69 on the division scale). Producing above this division -- a candidate to play up.",
   "current_teams": [
     {
       "team": "Oathe HC C3",
@@ -84,22 +84,31 @@
   "trend": {
     "sparkline": [
       0,
-      4,
-      0,
-      0,
-      0,
       0,
       2,
       1,
       0,
       0
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 6.7,2.0 L 13.3,16.0 L 20.0,16.0 L 26.7,16.0 L 33.3,16.0 L 40.0,9.0 L 46.7,12.5 L 53.3,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#f85149\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 12.0,16.0 L 24.0,2.0 L 36.0,9.0 L 48.0,16.0 L 60.0,16.0\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "steady",
-      "value": -0.25,
-      "label": "steady"
+      "direction": "inactive",
+      "value": 0.0,
+      "label": "no games in 329 days",
+      "window_games": 6,
+      "season": "WM Fall 2025",
+      "days_since": 329
     }
+  },
+  "points_trend": {
+    "now": 0.5,
+    "before": 1.6,
+    "delta": -1.1,
+    "bar": 0.4,
+    "direction": "down",
+    "now_gp": 6,
+    "before_gp": 10,
+    "season": "WM Fall 2025"
   },
   "levels": [
     {

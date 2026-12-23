@@ -4,14 +4,14 @@
   "is_ours": false,
   "merged_from": [],
   "caliber": {
-    "score": 1.87,
+    "score": 1.86,
     "tier": "C3",
     "descriptor": "Solid",
     "label": "Solid C3",
     "graded_gp": 24,
     "graded_stints": 3,
     "confidence": "medium",
-    "base_score": 1.83,
+    "base_score": 1.82,
     "persistence_bonus": 0.0,
     "seasons_at_top_tier": 1,
     "wowy_adjustment": 0.04,
@@ -24,17 +24,17 @@
     },
     "trajectory": {
       "recent": 1.53,
-      "earlier": 2.22,
-      "delta": -0.69,
-      "direction": "fading"
+      "earlier": 2.2,
+      "delta": -0.67,
+      "direction": "down a level"
     }
   },
   "fit": {
     "direction": "level",
-    "gap": 0.37,
+    "gap": 0.36,
     "text": "Right where the numbers say they belong."
   },
-  "verdict": "Solid C3 (medium confidence): 1.00 P/GP in C3 (60th pct over 11 GP); 0.25 P/GP in D (18th pct over 4 GP); 2.22 P/GP in C4 (98th pct over 9 GP). Adjustments: +0.04 with-vs-without (+0.50 goal diff/game dressed vs +0.18 without). Trajectory: fading (2.22 \u2192 1.53). Right where the numbers say they belong.",
+  "verdict": "Solid C3 (medium confidence): 1.00 P/GP in C3 (60th pct over 11 GP); 0.25 P/GP in D (18th pct over 4 GP); 2.11 P/GP in C4 (97th pct over 9 GP). Adjustments: +0.04 with-vs-without (+0.50 goal diff/game dressed vs +0.18 without). Lately playing down a level from where they used to (2.20 \u2192 1.53 on the division scale). Right where the numbers say they belong.",
   "current_teams": [
     {
       "team": "Bandits",
@@ -67,36 +67,35 @@
   "windows": {
     "L5": {
       "gp": 5,
-      "goals": 8,
+      "goals": 7,
       "assists": 5,
-      "points": 13,
-      "points_per_game": 2.6
+      "points": 12,
+      "points_per_game": 2.4
     },
     "L10": {
       "gp": 10,
-      "goals": 14,
+      "goals": 13,
       "assists": 9,
-      "points": 23,
-      "points_per_game": 2.3
+      "points": 22,
+      "points_per_game": 2.2
     },
     "L20": {
       "gp": 20,
-      "goals": 18,
+      "goals": 17,
       "assists": 13,
-      "points": 31,
-      "points_per_game": 1.55
+      "points": 30,
+      "points_per_game": 1.5
     },
     "All": {
       "gp": 24,
-      "goals": 19,
+      "goals": 18,
       "assists": 13,
-      "points": 32,
-      "points_per_game": 1.33
+      "points": 31,
+      "points_per_game": 1.29
     }
   },
   "trend": {
     "sparkline": [
-      3,
       0,
       3,
       3,
@@ -105,25 +104,39 @@
       5,
       2,
       0,
-      5
+      4
     ],
-    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,7.6 L 6.7,16.0 L 13.3,7.6 L 20.0,7.6 L 26.7,13.2 L 33.3,13.2 L 40.0,2.0 L 46.7,10.4 L 53.3,16.0 L 60.0,2.0\" fill=\"none\" stroke=\"#3fb950\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+    "spark_svg": "<svg width=\"60\" height=\"18\" style=\"display:inline-block;vertical-align:middle;\"><path d=\"M 0.0,16.0 L 7.5,7.6 L 15.0,7.6 L 22.5,13.2 L 30.0,13.2 L 37.5,2.0 L 45.0,10.4 L 52.5,16.0 L 60.0,4.8\" fill=\"none\" stroke=\"#8b949e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
     "momentum": {
-      "direction": "hot",
-      "value": 0.7,
-      "label": "+0.70/gm"
+      "direction": "steady",
+      "value": 0.75,
+      "label": "steady",
+      "threshold": 1.06,
+      "window_games": 9,
+      "season": "WFall 2026",
+      "baseline_rate": 2.11
     }
+  },
+  "points_trend": {
+    "now": 2.11,
+    "before": 0.8,
+    "delta": 1.31,
+    "bar": 0.2,
+    "direction": "up",
+    "now_gp": 9,
+    "before_gp": 15,
+    "season": "WFall 2026"
   },
   "levels": [
     {
       "tier": "C4",
       "gp": 9,
-      "goals": 12,
+      "goals": 11,
       "assists": 8,
-      "points": 20,
-      "points_per_game": 2.22,
+      "points": 19,
+      "points_per_game": 2.11,
       "division_avg_ppg": 0.74,
-      "pct": 97.8
+      "pct": 96.7
     },
     {
       "tier": "D",
@@ -175,13 +188,13 @@
       "season_label": "WFall 2026",
       "first_date": "2026-09-27",
       "gp": 9,
-      "points": 20,
-      "goals": 12,
+      "points": 19,
+      "goals": 11,
       "assists": 8,
       "teams": [
         "Bandits (Adult C4)"
       ],
-      "points_per_game": 2.22
+      "points_per_game": 2.11
     }
   ],
   "stints": [
@@ -198,14 +211,14 @@
       },
       "is_us": false,
       "gp": 9,
-      "goals": 12,
+      "goals": 11,
       "assists": 8,
-      "points": 20,
+      "points": 19,
       "pims": 39,
-      "points_per_game": 2.22,
+      "points_per_game": 2.11,
       "rank": {
-        "pct": 97.8,
-        "rank": 3,
+        "pct": 96.7,
+        "rank": 4,
         "of": 91,
         "division_avg_ppg": 0.74,
         "peers": "all skaters"
@@ -213,7 +226,7 @@
       "first_date": "2026-09-27",
       "last_date": "2026-12-15",
       "graded": true,
-      "rung": 2.22,
+      "rung": 2.2,
       "weight": 9.0
     },
     {
@@ -635,9 +648,9 @@
       "tier": "C4",
       "league_label": "BH Adult",
       "is_us": false,
-      "goals": 3,
+      "goals": 2,
       "assists": 2,
-      "pts": 5,
+      "pts": 4,
       "pims": 0
     }
   ],
